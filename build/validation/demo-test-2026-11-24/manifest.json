@@ -1,0 +1,26 @@
+{
+  "gateway": "gateway-1.8.0-demo-test",
+  "mac": "ac:a7:04:e4:14:a8",
+  "transport": "native USB-Serial/JTAG",
+  "uploaded_hash_verified": true,
+  "binary_sha256": "81e98bba4cfb496ba0cd36a98de7595f202e5ba3b1ec6b1e8f438523bb3e5b58",
+  "binary_bytes": 1227472,
+  "fleet_tests": "PASS",
+  "final_ui_tests": "PASS",
+  "native_trial_steps": 13,
+  "selected_robot_cases": 4,
+  "worst_representative_request_bytes": 215,
+  "inbound_limit_bytes": 384,
+  "physical_motor_trials_run": 0,
+  "robots_requiring_firmware_update": [],
+  "browser_qa": {
+    "fixture": "SYNTHETIC single robot online, three offline",
+    "desktop_px": 1440,
+    "mobile_px": 390,
+    "horizontal_overflow": false,
+    "console_errors": 0,
+    "mobile_stop_visible_while_running": true
+  },
+  "live_report": "live.json",
+  "profile_storage": "per MAC, browser localStorage, explicit JSON export"
+}

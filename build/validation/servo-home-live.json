@@ -1,0 +1,1080 @@
+{
+  "source": "physical BB-001 and ESP32-S3 gateway",
+  "motor_commands_sent": 0,
+  "samples": [
+    {
+      "stage": "center_before",
+      "server_ms": 330075,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2867,
+        "light_right": 3112,
+        "servo_deg": 0,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 330472,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2818,
+        "light_right": 3093,
+        "servo_deg": -5,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 330613,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2827,
+        "light_right": 3098,
+        "servo_deg": -8,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 330757,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2821,
+        "light_right": 3095,
+        "servo_deg": -13,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 330893,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2807,
+        "light_right": 3093,
+        "servo_deg": -15,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 331030,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2800,
+        "light_right": 3175,
+        "servo_deg": -18,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 331183,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2802,
+        "light_right": 3129,
+        "servo_deg": -23,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 331331,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2806,
+        "light_right": 3135,
+        "servo_deg": -25,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 331474,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2815,
+        "light_right": 3152,
+        "servo_deg": -30,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 331631,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2817,
+        "light_right": 3158,
+        "servo_deg": -30,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 331774,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2815,
+        "light_right": 3125,
+        "servo_deg": -30,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 331915,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2827,
+        "light_right": 3143,
+        "servo_deg": -30,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 332055,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2832,
+        "light_right": 3153,
+        "servo_deg": -30,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 332195,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2831,
+        "light_right": 3173,
+        "servo_deg": -30,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 332336,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2847,
+        "light_right": 3210,
+        "servo_deg": -30,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "left",
+      "server_ms": 332474,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2838,
+        "light_right": 3238,
+        "servo_deg": -30,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 332869,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2831,
+        "light_right": 3248,
+        "servo_deg": -25,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 333014,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2848,
+        "light_right": 3248,
+        "servo_deg": -22,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 333151,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2851,
+        "light_right": 3253,
+        "servo_deg": -20,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 333297,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2864,
+        "light_right": 3250,
+        "servo_deg": -15,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 333456,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2886,
+        "light_right": 3247,
+        "servo_deg": -10,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 333599,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2895,
+        "light_right": 3244,
+        "servo_deg": -7,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 333743,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2899,
+        "light_right": 3220,
+        "servo_deg": -3,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 333881,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2882,
+        "light_right": 3247,
+        "servo_deg": 0,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 334024,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2891,
+        "light_right": 3247,
+        "servo_deg": 0,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 334168,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2897,
+        "light_right": 3279,
+        "servo_deg": 0,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 334307,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2877,
+        "light_right": 3248,
+        "servo_deg": 0,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 334450,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2893,
+        "light_right": 3282,
+        "servo_deg": 0,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 334594,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2895,
+        "light_right": 3247,
+        "servo_deg": 0,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 334733,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2893,
+        "light_right": 3247,
+        "servo_deg": 0,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "return_from_left",
+      "server_ms": 334872,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2891,
+        "light_right": 3248,
+        "servo_deg": 0,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 335273,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2896,
+        "light_right": 3248,
+        "servo_deg": 5,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 335412,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2902,
+        "light_right": 3251,
+        "servo_deg": 8,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 335551,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2901,
+        "light_right": 3248,
+        "servo_deg": 10,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 335692,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2923,
+        "light_right": 3242,
+        "servo_deg": 15,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 335829,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2929,
+        "light_right": 3246,
+        "servo_deg": 18,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 335966,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2970,
+        "light_right": 3246,
+        "servo_deg": 23,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 336108,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2986,
+        "light_right": 3242,
+        "servo_deg": 25,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 336246,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3002,
+        "light_right": 3241,
+        "servo_deg": 28,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 336388,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3013,
+        "light_right": 3245,
+        "servo_deg": 30,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 336527,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3007,
+        "light_right": 3243,
+        "servo_deg": 30,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 336667,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3014,
+        "light_right": 3243,
+        "servo_deg": 30,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 336809,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3013,
+        "light_right": 3238,
+        "servo_deg": 30,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 336949,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3013,
+        "light_right": 3243,
+        "servo_deg": 30,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 337087,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3009,
+        "light_right": 3245,
+        "servo_deg": 30,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 337233,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3018,
+        "light_right": 3243,
+        "servo_deg": 30,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "right",
+      "server_ms": 337375,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3039,
+        "light_right": 3242,
+        "servo_deg": 30,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 337792,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2992,
+        "light_right": 3246,
+        "servo_deg": 25,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 337929,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2976,
+        "light_right": 3245,
+        "servo_deg": 23,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 338073,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2944,
+        "light_right": 3247,
+        "servo_deg": 18,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 338226,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2942,
+        "light_right": 3248,
+        "servo_deg": 15,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 338369,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2912,
+        "light_right": 3245,
+        "servo_deg": 10,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 338509,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2907,
+        "light_right": 3246,
+        "servo_deg": 8,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 338649,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2903,
+        "light_right": 3246,
+        "servo_deg": 5,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 338789,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2898,
+        "light_right": 3243,
+        "servo_deg": 0,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 338929,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2898,
+        "light_right": 3250,
+        "servo_deg": 0,
+        "servo_settled": false
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 339068,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2899,
+        "light_right": 3247,
+        "servo_deg": 0,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 339208,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2899,
+        "light_right": 3246,
+        "servo_deg": 0,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 339348,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2896,
+        "light_right": 3245,
+        "servo_deg": 0,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 339488,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2896,
+        "light_right": 3248,
+        "servo_deg": 0,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 339624,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2896,
+        "light_right": 3246,
+        "servo_deg": 0,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "return_from_right",
+      "server_ms": 339760,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2896,
+        "light_right": 3248,
+        "servo_deg": 0,
+        "servo_settled": true
+      }
+    },
+    {
+      "stage": "center_final",
+      "server_ms": 339900,
+      "online": true,
+      "firmware": "bfcs-1.2.8-home",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2895,
+        "light_right": 3179,
+        "servo_deg": 0,
+        "servo_settled": true
+      }
+    }
+  ],
+  "gateway_assets_verified": true,
+  "pass": true,
+  "previous_network_restored": true
+}

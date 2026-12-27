@@ -1,0 +1,6 @@
+In file included from /home/deepdevjose/Downloads/BeetleBot_IoT_Fleet/BeetleBot_IoT_Fleet.ino:19:
+/home/deepdevjose/Arduino/libraries/IRremote/src/IRremote.hpp:252:2: warning: #warning INFO: No definition for LED_BUILTIN found -> default LED feedback is disabled. [-Wcpp]
+  252 | #warning INFO: No definition for LED_BUILTIN found -> default LED feedback is disabled.
+      |  ^~~~~~~
+Sketch uses 1020040 bytes (77%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 68128 bytes (20%) of dynamic memory, leaving 259552 bytes for local variables. Maximum is 327680 bytes.

@@ -1,0 +1,19 @@
+BASELINE
+USB:
+Distance/mode: []
+FOLLOW
+USB:
+Distance/mode: []
+AVOID
+USB:
+Distance/mode: []
+MANUAL_80
+USB:
+Distance/mode: []
+MANUAL_150
+USB:
+Distance/mode: []
+STOP
+USB:
+Distance/mode: []
+{'physical_hardware': True, 'robot': 'BB-001', 'error': "URLError(TimeoutError('timed out'))"}

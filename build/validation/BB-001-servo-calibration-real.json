@@ -1,0 +1,413 @@
+{
+  "motor_test_requested": false,
+  "wheels_raised_confirmed_by_user": true,
+  "samples": [
+    {
+      "stage": "CONNECT",
+      "elapsed_ms": 468,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "routine": 0,
+      "sensors": {
+        "ready": true,
+        "distance_cm": 44,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 3095,
+        "light_right": 3266,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 1006,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 3094,
+        "light_right": 3266,
+        "servo_deg": -1
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 4
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 1460,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 3036,
+        "light_right": 3298,
+        "servo_deg": -10
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 9
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 2024,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 3039,
+        "light_right": 3323,
+        "servo_deg": -21
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 14
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 2493,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 3110,
+        "light_right": 3287,
+        "servo_deg": -28
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 18
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 2974,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 3112,
+        "light_right": 3262,
+        "servo_deg": -29
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 24
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 3478,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 3121,
+        "light_right": 3259,
+        "servo_deg": -20
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 29
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 3982,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 3105,
+        "light_right": 3253,
+        "servo_deg": -9
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 34
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 4487,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 3109,
+        "light_right": 3265,
+        "servo_deg": -2
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 39
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 4990,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": 147,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 3091,
+        "light_right": 3134,
+        "servo_deg": 1
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 44
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 5486,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 2899,
+        "light_right": 2907,
+        "servo_deg": 10
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 49
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 5989,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 2903,
+        "light_right": 2892,
+        "servo_deg": 21
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 54
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 6489,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 2918,
+        "light_right": 2997,
+        "servo_deg": 29
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 59
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 6992,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": 147,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 2926,
+        "light_right": 2997,
+        "servo_deg": 29
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 64
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 7497,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 2932,
+        "light_right": 2999,
+        "servo_deg": 20
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 69
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 7993,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 2668,
+        "light_right": 3049,
+        "servo_deg": 10
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 73
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 8498,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 2778,
+        "light_right": 3019,
+        "servo_deg": 2
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 78
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 8992,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": 124,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 2672,
+        "light_right": 2832,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 83
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 9480,
+      "mode": "MANUAL",
+      "movement": "ROUTINE",
+      "routine": 5,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 2909,
+        "light_right": 2768,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 88
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 9950,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "routine": 0,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 2893,
+        "light_right": 2817,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 90
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "elapsed_ms": 10491,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "routine": 0,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": true,
+        "light_left": 2901,
+        "light_right": 2829,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 90
+    }
+  ],
+  "results": [
+    {
+      "stage": "CONNECT",
+      "action": "CLAIM",
+      "result": "OK"
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "action": "ROUTINE",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "action": "STOP",
+      "result": "STOP_REQUESTED"
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "action": "STOP",
+      "result": "STOP_REQUESTED"
+    },
+    {
+      "stage": "CALIBRATED_RADAR",
+      "action": "RELEASE",
+      "result": "STOP_REQUESTED"
+    }
+  ],
+  "commands_completed": true,
+  "previous_network_restored": true
+}

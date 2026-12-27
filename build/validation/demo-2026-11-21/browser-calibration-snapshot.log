@@ -1,0 +1,380 @@
+### Page
+- Page URL: http://127.0.0.1:8765/
+- Page Title: BFCS · Control de flota
+### Snapshot
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - link "BeetleBot Fleet" [ref=e3] [cursor=pointer]:
+      - /url: /
+      - img "XJTLU — Escuela de Internet de las Cosas" [ref=e67]
+      - generic [ref=e130]:
+        - text: BEETLEBOT (QA)
+        - generic [ref=e131]: CONTROL DE FLOTA
+    - generic [ref=e132]: Control conectado
+    - generic [ref=e5]:
+      - generic [ref=e6]: Idioma
+      - combobox "Idioma" [ref=e68]:
+        - option "English"
+        - option "Español" [selected]
+        - option "简体中文"
+      - button "Cambiar a tema oscuro" [ref=e69] [cursor=pointer]
+    - generic [ref=e135]:
+      - generic [ref=e136]: admin
+      - generic [ref=e137]: Administrador
+      - button "Salir del control" [ref=e138] [cursor=pointer]
+  - main [ref=e14]:
+    - region "Acceso a controles" [ref=e139]:
+      - generic [ref=e140]:
+        - generic [ref=e141]: ACCESO LOCAL
+        - heading "Todo el laboratorio, a tu alcance." [level=2] [ref=e142]
+        - paragraph [ref=e143]: Supervisa las sesiones y gestiona el acceso de cada dispositivo.
+    - generic [ref=e15]:
+      - generic [ref=e144]:
+        - generic [ref=e145]:
+          - generic [ref=e146]: CENTRO DE OPERACIONES
+          - heading "Estado de la flota" [level=1] [ref=e147]
+          - paragraph [ref=e148]: Supervisión en tiempo real · control independiente por robot.
+        - generic [ref=e149]:
+          - generic [ref=e150]: 4 / 4 online
+          - button "■ STOP ALL" [ref=e151] [cursor=pointer]
+      - region "Resumen de flota" [ref=e152]:
+        - generic [ref=e153]:
+          - generic [ref=e154]: Disponibilidad
+          - strong [ref=e155]: 4 / 4
+          - generic [ref=e156]: Robots conectados
+        - generic [ref=e157]:
+          - generic [ref=e158]: En operación
+          - strong [ref=e159]: "0"
+          - generic [ref=e160]: Asignaciones activas
+        - generic [ref=e161]:
+          - generic [ref=e162]: Acceso
+          - strong [ref=e163]: Admin
+          - text: Controles según tu rol
+        - generic [ref=e164]:
+          - generic [ref=e165]: Red local
+          - strong [ref=e166]: 2.4 GHz
+          - generic [ref=e167]: Sin conexión a Internet
+      - navigation "Funciones del robot" [ref=e168]:
+        - button "Mando" [pressed] [ref=e169] [cursor=pointer]
+        - button "Automático" [ref=e170] [cursor=pointer]
+        - button "Personalizar" [ref=e171] [cursor=pointer]
+        - button "Sensores" [ref=e172] [cursor=pointer]
+      - generic [ref=e16]:
+        - region "Robots" [ref=e17]:
+          - generic "Selector de robot" [ref=e72]:
+            - article [ref=e597]:
+              - generic [ref=e598]:
+                - generic [ref=e599]:
+                  - text: UNIDAD 01
+                  - heading "BB-001" [level=2] [ref=e600]
+                - generic [ref=e601]: Disponible en red
+              - generic [ref=e604]: KS5002-v1
+              - generic [ref=e605]:
+                - generic [ref=e606]:
+                  - generic [ref=e607]: Operador
+                  - strong [ref=e608]: Sin asignar
+                - generic [ref=e609]:
+                  - generic [ref=e610]: Estado / rutina
+                  - strong [ref=e611]: STOP
+                - generic [ref=e612]:
+                  - generic [ref=e613]: Último contacto
+                  - strong [ref=e614]: 20 ms
+                - generic [ref=e615]:
+                  - generic [ref=e616]: ACK de comando
+                  - strong [ref=e617]: 12 ms
+              - generic [ref=e618]:
+                - generic [ref=e619]: CONTROL EXCLUSIVO
+                - button "Solicitar control ↗" [ref=e620] [cursor=pointer]
+            - article [ref=e621]:
+              - generic [ref=e622]:
+                - generic [ref=e623]:
+                  - text: UNIDAD 02
+                  - heading "BB-002" [level=2] [ref=e624]
+                - generic [ref=e625]: Disponible en red
+              - generic [ref=e628]: KE3059-v1
+              - generic [ref=e629]:
+                - generic [ref=e630]:
+                  - generic [ref=e631]: Operador
+                  - strong [ref=e632]: Sin asignar
+                - generic [ref=e633]:
+                  - generic [ref=e634]: Estado / rutina
+                  - strong [ref=e635]: STOP
+                - generic [ref=e636]:
+                  - generic [ref=e637]: Último contacto
+                  - strong [ref=e638]: 20 ms
+                - generic [ref=e639]:
+                  - generic [ref=e640]: ACK de comando
+                  - strong [ref=e641]: 12 ms
+              - generic [ref=e642]:
+                - generic [ref=e643]: CONTROL EXCLUSIVO
+                - button "Solicitar control ↗" [ref=e644] [cursor=pointer]
+            - article [ref=e645]:
+              - generic [ref=e646]:
+                - generic [ref=e647]:
+                  - text: UNIDAD 03
+                  - heading "BB-003" [level=2] [ref=e648]
+                - generic [ref=e649]: Disponible en red
+              - generic [ref=e652]: KE3059-v1
+              - generic [ref=e653]:
+                - generic [ref=e654]:
+                  - generic [ref=e655]: Operador
+                  - strong [ref=e656]: Sin asignar
+                - generic [ref=e657]:
+                  - generic [ref=e658]: Estado / rutina
+                  - strong [ref=e659]: STOP
+                - generic [ref=e660]:
+                  - generic [ref=e661]: Último contacto
+                  - strong [ref=e662]: 20 ms
+                - generic [ref=e663]:
+                  - generic [ref=e664]: ACK de comando
+                  - strong [ref=e665]: 12 ms
+              - generic [ref=e666]:
+                - generic [ref=e667]: CONTROL EXCLUSIVO
+                - button "Solicitar control ↗" [ref=e668] [cursor=pointer]
+            - article [ref=e669]:
+              - generic [ref=e670]:
+                - generic [ref=e671]:
+                  - text: UNIDAD 04
+                  - heading "BB-004" [level=2] [ref=e672]
+                - generic [ref=e673]: Disponible en red
+              - generic [ref=e676]: KE3059-v1
+              - generic [ref=e677]:
+                - generic [ref=e678]:
+                  - generic [ref=e679]: Operador
+                  - strong [ref=e680]: Sin asignar
+                - generic [ref=e681]:
+                  - generic [ref=e682]: Estado / rutina
+                  - strong [ref=e683]: STOP
+                - generic [ref=e684]:
+                  - generic [ref=e685]: Último contacto
+                  - strong [ref=e686]: 20 ms
+                - generic [ref=e687]:
+                  - generic [ref=e688]: ACK de comando
+                  - strong [ref=e689]: 12 ms
+              - generic [ref=e690]:
+                - generic [ref=e691]: CONTROL EXCLUSIVO
+                - button "Solicitar control ↗" [ref=e692] [cursor=pointer]
+          - status [ref=e57]: BB-001 · Libre
+          - generic [ref=e269]:
+            - generic [ref=e270]: Comunicación saludable
+            - generic [ref=e273]: Sin confirmar
+            - generic [ref=e276]: STOP requiere confirmación del robot
+        - complementary [ref=e278]:
+          - generic [ref=e279]:
+            - generic [ref=e280]: CONTROL MANUAL
+            - generic [ref=e281]: VISTA PREVIA
+          - heading "Selecciona un robot" [level=2] [ref=e282]
+          - paragraph [ref=e283]: Elige un robot libre para comenzar.
+          - generic [ref=e284]:
+            - generic [ref=e285]: Velocidad
+            - status [ref=e286]: 100 / 160
+          - slider "Velocidad" [disabled] [ref=e287]: "100"
+          - generic [ref=e288]:
+            - button "Avanzar" [disabled] [ref=e289]: ↑
+            - button "Girar a la izquierda" [disabled] [ref=e290]: ←
+            - button "Detener robot" [disabled] [ref=e291]:
+              - text: ■
+              - generic [ref=e292]: STOP
+            - button "Girar a la derecha" [disabled] [ref=e293]: →
+            - button "Retroceder" [disabled] [ref=e294]: ↓
+          - paragraph [ref=e295]: Mantén pulsado para mover.Al soltar, el robot se detiene.
+          - generic [ref=e297]:
+            - heading "Rutinas" [level=3] [ref=e298]
+            - generic [ref=e299]: Originales del robot
+          - generic [ref=e300]:
+            - button "1 Saludo" [disabled] [ref=e301]:
+              - generic [ref=e302]: "1"
+              - generic [ref=e303]: Saludo
+            - button "2 Giro" [disabled] [ref=e304]:
+              - generic [ref=e305]: "2"
+              - generic [ref=e306]: Giro
+            - button "3 Baile" [disabled] [ref=e307]:
+              - generic [ref=e308]: "3"
+              - generic [ref=e309]: Baile
+            - button "4 Ola de robots" [disabled] [ref=e310]:
+              - generic [ref=e311]: "4"
+              - generic [ref=e312]: Ola de robots
+            - button "5 Radar" [disabled] [ref=e313]:
+              - generic [ref=e314]: "5"
+              - generic [ref=e315]: Radar
+            - button "6 Presentación del laboratorio" [disabled] [ref=e316]:
+              - generic [ref=e317]: "6"
+              - generic [ref=e318]: Presentación del laboratorio
+          - button "Dejar de conducir" [disabled] [ref=e319]
+      - generic [ref=e320]:
+        - generic [ref=e321]:
+          - heading "Administración" [level=2] [ref=e322]
+          - generic [ref=e323]: SUPERVISIÓN DE LA FLOTA
+        - generic [ref=e324]:
+          - generic [ref=e325]:
+            - generic [ref=e326]:
+              - generic [ref=e327]: I · O · T · ♥
+              - heading "Demo" [level=3] [ref=e328]
+            - generic [ref=e329]: Solo administrador
+          - paragraph [ref=e330]: Cuatro robots, una presentación.
+          - list [ref=e331]:
+            - listitem [ref=e332]:
+              - generic [ref=e333]: "01"
+              - generic [ref=e334]: Reversa y saludo por parejas
+            - listitem [ref=e335]:
+              - generic [ref=e336]: "02"
+              - generic [ref=e337]: Saludo al público
+            - listitem [ref=e338]:
+              - generic [ref=e339]: "03"
+              - generic [ref=e340]: Cuatro solos con melodías distintas
+            - listitem [ref=e341]:
+              - generic [ref=e342]: "04"
+              - generic [ref=e343]: Relevo I · O · T · ♥ y final respiración
+          - generic "Demo robots" [ref=e344]:
+            - generic [ref=e693]:
+              - strong [ref=e694]: I
+              - generic [ref=e695]: BB-001
+              - generic [ref=e696]: Listo
+            - generic [ref=e697]:
+              - strong [ref=e698]: O
+              - generic [ref=e699]: BB-002
+              - generic [ref=e700]: Listo
+            - generic [ref=e701]:
+              - strong [ref=e702]: T
+              - generic [ref=e703]: BB-003
+              - generic [ref=e704]: Listo
+            - generic [ref=e705]:
+              - strong [ref=e706]: ♥
+              - generic [ref=e707]: BB-004
+              - generic [ref=e708]: Listo
+          - generic [ref=e361]:
+            - checkbox "Incluir movimiento calibrado" [checked] [active] [ref=e362]
+            - generic [ref=e363]: Incluir movimiento calibrado
+          - paragraph [ref=e364]: "Sin movimiento: luces, matrices y música. Con movimiento: reversa de 2 s, giros y regreso aproximado a la fila."
+          - generic [ref=e709]:
+            - paragraph [ref=e710]: Introduce tiempos medidos para 90° a potencia 90/255, sobre el suelo de la demo. No hay medición automática de ángulo.
+            - generic [ref=e711]:
+              - group "BB-001" [ref=e712]:
+                - generic [ref=e714]:
+                  - generic [ref=e715]: Izquierda 90° (ms)
+                  - spinbutton "Izquierda 90° (ms)" [ref=e716]
+                - generic [ref=e717]:
+                  - generic [ref=e718]: Derecha 90° (ms)
+                  - spinbutton "Derecha 90° (ms)" [ref=e719]
+              - group "BB-002" [ref=e720]:
+                - generic [ref=e722]:
+                  - generic [ref=e723]: Izquierda 90° (ms)
+                  - spinbutton "Izquierda 90° (ms)" [ref=e724]
+                - generic [ref=e725]:
+                  - generic [ref=e726]: Derecha 90° (ms)
+                  - spinbutton "Derecha 90° (ms)" [ref=e727]
+              - group "BB-003" [ref=e728]:
+                - generic [ref=e730]:
+                  - generic [ref=e731]: Izquierda 90° (ms)
+                  - spinbutton "Izquierda 90° (ms)" [ref=e732]
+                - generic [ref=e733]:
+                  - generic [ref=e734]: Derecha 90° (ms)
+                  - spinbutton "Derecha 90° (ms)" [ref=e735]
+              - group "BB-004" [ref=e736]:
+                - generic [ref=e738]:
+                  - generic [ref=e739]: Izquierda 90° (ms)
+                  - spinbutton "Izquierda 90° (ms)" [ref=e740]
+                - generic [ref=e741]:
+                  - generic [ref=e742]: Derecha 90° (ms)
+                  - spinbutton "Derecha 90° (ms)" [ref=e743]
+            - paragraph [ref=e744]: Coloca 1 · 2 · 3 · 4 de izquierda a derecha desde el público, mirando al frente, con espacio libre detrás. Mantén apagadas las unidades con ID duplicado.
+          - generic [ref=e365]:
+            - progressbar [ref=e366]
+            - status [ref=e367]: Lista
+          - status [ref=e368]: Faltan los tiempos medidos de giro.
+          - generic [ref=e369]:
+            - button "Iniciar demo" [disabled] [ref=e370]
+            - button "Detener demo" [disabled] [ref=e371]
+          - paragraph [ref=e372]: STOP ALL u OK en cualquier mando detiene toda la demo. Para empezar, los cuatro robots deben estar actualizados, conectados y libres.
+        - generic [ref=e373]:
+          - generic [ref=e374]:
+            - generic [ref=e375]:
+              - heading "Sesiones y propiedad" [level=3] [ref=e376]
+              - generic [ref=e377]: 1 conectadas
+            - table [ref=e379]:
+              - rowgroup [ref=e380]:
+                - row [ref=e381]:
+                  - columnheader "Usuario" [ref=e382]
+                  - columnheader "Estado / heartbeat" [ref=e383]
+                  - columnheader "Robot" [ref=e384]
+              - rowgroup [ref=e385]:
+                - row [ref=e745]:
+                  - cell "device-1" [ref=e746]
+                  - cell "Desconectado Heartbeat 208155 ms · 29 min de sesión" [ref=e747]:
+                    - text: Desconectado
+                    - generic [ref=e748]: Heartbeat 208155 ms · 29 min de sesión
+                  - cell "—" [ref=e749]
+                - row [ref=e750]:
+                  - cell "admin" [ref=e751]
+                  - cell "Conectado Heartbeat 60 ms · 29 min de sesión" [ref=e752]:
+                    - text: Conectado
+                    - generic [ref=e753]: Heartbeat 60 ms · 29 min de sesión
+                  - cell "—" [ref=e754]
+            - generic [ref=e396]:
+              - generic [ref=e397]:
+                - text: Robot
+                - combobox "Robot" [ref=e398]:
+                  - option "BB-001" [selected]
+                  - option "BB-002"
+                  - option "BB-003"
+                  - option "BB-004"
+              - generic [ref=e399]:
+                - text: Sesión
+                - combobox "Sesión" [ref=e400]:
+                  - option "admin" [selected]
+              - button "Asignar" [ref=e401] [cursor=pointer]
+            - paragraph [ref=e402]: Libera una asignación antes de transferirla a otro operador.
+          - generic [ref=e403]:
+            - generic [ref=e404]:
+              - heading "Salud del gateway" [level=3] [ref=e405]
+              - generic [ref=e406]: ESP32-WROOM-32
+            - generic [ref=e407]:
+              - generic [ref=e755]:
+                - generic [ref=e756]: Estaciones
+                - strong [ref=e757]: 9 / 10
+              - generic [ref=e758]:
+                - generic [ref=e759]: Heap libre
+                - strong [ref=e760]: 146 KB
+              - generic [ref=e761]:
+                - generic [ref=e762]: RTT WebSocket
+                - strong [ref=e763]: 3 ms
+              - generic [ref=e764]:
+                - generic [ref=e765]: Stack router
+                - strong [ref=e766]: 5000 B
+              - generic [ref=e767]:
+                - generic [ref=e768]: Loop máximo
+                - strong [ref=e769]: 1100 µs
+              - generic [ref=e770]:
+                - generic [ref=e771]: ACK sin confirmar
+                - strong [ref=e772]: "0"
+            - generic [ref=e426]:
+              - button "Registrar mediciones" [ref=e427] [cursor=pointer]
+              - button "Descargar informe" [ref=e428] [cursor=pointer]
+            - paragraph [ref=e429]: Sin campaña de medición. Las lecturas aparecen al conectar el gateway.
+            - link "Descargar QR de acceso" [ref=e430] [cursor=pointer]:
+              - /url: /assets/control-qr.svg
+          - generic [ref=e431]:
+            - generic [ref=e432]:
+              - heading "Acceso de dispositivos" [level=3] [ref=e433]
+              - generic [ref=e434]: SIN CONTRASEÑA
+            - paragraph [ref=e435]: Bloquear un dispositivo libera y detiene su robot.
+            - generic [ref=e437] [cursor=pointer]:
+              - generic [ref=e438]: "01"
+              - generic [ref=e439]:
+                - text: device-1
+                - generic [ref=e440]: Habilitado para conducir
+              - checkbox "Habilitar device-1" [checked] [ref=e442]
+            - status [ref=e444]
+          - generic [ref=e445]:
+            - generic [ref=e446]:
+              - heading "Registro de eventos" [level=3] [ref=e447]
+              - generic [ref=e448]: Últimos 12
+            - list [ref=e449]:
+              - listitem [ref=e773]:
+                - time [ref=e774]: +0s
+                - text: Datos simulados para revisar la interfaz.
+      - generic [ref=e452]:
+        - generic [ref=e453]: BFCS · CONTROL LOCAL DE ROBÓTICA
+        - generic [ref=e454]: Actualizado 20:49:58 · Red local
+```

@@ -1,0 +1,7 @@
+Fleet core: ownership races, authorization, disconnects, expiry, replay, deadlines and routine watchdog passed
+Wire protocol: HMAC, tampering, wrong keys, truncation, version and strict numeric validation passed
+Robot network adapter: signed registration, motor polarity, IR arbitration, routines, lease loss, STOP, replay and Wi-Fi loss passed ID=1
+Robot network adapter: signed registration, motor polarity, IR arbitration, routines, lease loss, STOP, replay and Wi-Fi loss passed ID=2
+Robot network adapter: signed registration, motor polarity, IR arbitration, routines, lease loss, STOP, replay and Wi-Fi loss passed ID=3
+Robot network adapter: signed registration, motor polarity, IR arbitration, routines, lease loss, STOP, replay and Wi-Fi loss passed ID=4
+Dashboard auth: unauthenticated discovery, timeout, invalid credentials, malformed response and button recovery passed

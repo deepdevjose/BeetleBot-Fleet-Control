@@ -1,0 +1,26 @@
+### Result
+{"title":"Thriller · Michael Jackson","fileCount":0,"channel":4,"notes":886,"firstFrequency":233,"playingConfirmed":true,"released":true}
+### Ran Playwright code
+```js
+await (async (page) => {
+  await page.getByRole('button',{name:'Drive BB-001',exact:true}).click();
+  await page.getByRole('button',{name:'Customize',exact:true}).click();
+  await page.getByRole('button',{name:'Play Thriller · Michael Jackson',exact:true}).click();
+  await page.waitForFunction(()=>document.querySelector('#midi-title').textContent==='Thriller · Michael Jackson');
+  await page.waitForFunction(()=>document.querySelector('#midi-status').textContent.startsWith('Playing on the robot'),{},{timeout:50000});
+  const data=await page.evaluate(()=>({title:document.querySelector('#midi-title').textContent,fileCount:document.querySelector('#midi-file').files.length,selectedChannel:midiTracks[Number(document.querySelector('#midi-track').value)].channel,firstFrequency:midiSong.notes[0][0],eventCount:midiSong.notes.length,robot:fleet.robots.find(r=>r.id===owned)}));
+  if(data.fileCount!==0||data.firstFrequency===0||data.selectedChannel!==4||!data.robot.midi_playing)throw Error('Preset did not play correctly');
+  await page.locator('#midi-preset').scrollIntoViewIfNeeded();
+  await page.screenshot({path:'output/playwright/thriller-preset-live.png'});
+  await page.getByRole('button',{name:'Stop music',exact:true}).click();
+  await page.waitForFunction(()=>!fleet.robots.find(r=>r.id===owned)?.midi_playing);
+  await page.getByRole('button',{name:'Finish driving',exact:true}).first().click();
+  await page.waitForFunction(()=>document.body.getAttribute('data-view')==='gallery');
+  return {title:data.title,fileCount:data.fileCount,channel:data.selectedChannel,notes:data.eventCount,firstFrequency:data.firstFrequency,playingConfirmed:data.robot.midi_playing,released:true};
+})(page);
+```
+### Page
+- Page URL: http://192.168.4.1/#
+- Page Title: BFCS · Fleet Control
+
+{"source": "physical S3 gateway", "motor_commands_sent": 0, "asset_hashes": {"app.js": "da5cdf1c50105e74f948760b2917c07298e7fd4d590cf03e3fb4a18c5f200632", "index.html": "8133407bfa177cddc506b8736ad1d52b45e3510f52e06752d4346148271fe768", "i18n.js": "0434eae1214bbad964cbaa3e5265cf834f376b737176a8f2781f5298e543bbef", "assets/music/thriller.mid": "23dea848baac885122b49896e5caa9846fa81dc11f00dd9a8dd9b8e0f1cc660a"}, "firmware": "gateway-1.4.1-thriller", "preset_persisted_on_gateway": true, "browser_preset_playback_passed": true, "pass": true, "previous_network_restored": true}

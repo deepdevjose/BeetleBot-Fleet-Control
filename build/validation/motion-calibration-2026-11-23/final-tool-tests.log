@@ -1,0 +1,14 @@
+test_connect_only_queries_identity_and_starts_from_firmware_trial (__main__.MotionTests.test_connect_only_queries_identity_and_starts_from_firmware_trial) ... ok
+test_done_and_visual_confirmation_required_and_actual_ms_exported (__main__.MotionTests.test_done_and_visual_confirmation_required_and_actual_ms_exported) ... ok
+test_firmware_trial_rewind_cancels_without_saving (__main__.MotionTests.test_firmware_trial_rewind_cancels_without_saving) ... ok
+test_gateway_is_not_a_robot (__main__.MotionTests.test_gateway_is_not_a_robot) ... ok
+test_http_origin_guard_and_identity_only_connection (__main__.MotionTests.test_http_origin_guard_and_identity_only_connection) ... ok
+test_invalid_parameters_and_foreign_identity_do_not_move (__main__.MotionTests.test_invalid_parameters_and_foreign_identity_do_not_move) ... ok
+test_lost_browser_stops_and_stale_heartbeat_cannot_revive (__main__.MotionTests.test_lost_browser_stops_and_stale_heartbeat_cannot_revive) ... ok
+test_stop_disconnect_and_reconnect_preserve_trial_barrier (__main__.MotionTests.test_stop_disconnect_and_reconnect_preserve_trial_barrier) ... ok
+test_wrong_vector_or_duration_done_cannot_be_saved (__main__.MotionTests.test_wrong_vector_or_duration_done_cannot_be_saved) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.998s
+
+OK

@@ -1,0 +1,4 @@
+Fleet core: ownership races, authorization, disconnects, expiry, replay, deadlines and routine watchdog passed
+Wire protocol: HMAC, tampering, wrong keys, truncation, version and strict numeric validation passed
+robot: tests/robot_network_test.cpp:66: int main(): Assertion `servoStatus["s"]["angle"]==25&&!servoStatus["s"]["ok"].as<bool>()' failed.
+tests/run_fleet_tests.sh: line 19:    34 Aborted                    (core dumped) "$bfcs_test_dir/robot"

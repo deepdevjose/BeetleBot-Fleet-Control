@@ -1,0 +1,18 @@
+{
+  "pass": true,
+  "checks": {
+    "gateway_version": "gateway-1.6.0-demo",
+    "deployed_assets_match_sources": true,
+    "operator_rejected": [
+      "ADMIN_REQUIRED",
+      "ADMIN_REQUIRED"
+    ],
+    "admin_preflight": [
+      "DEMO_CALIBRATION_REQUIRED",
+      "DEMO_UPDATE_REQUIRED",
+      "STOP_REQUESTED"
+    ],
+    "demo_remained_idle": true
+  },
+  "previous_network_restored": true
+}

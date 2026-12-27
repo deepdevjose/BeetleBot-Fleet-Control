@@ -1,0 +1,9 @@
+test_connection_queries_only_and_never_centers (__main__.BridgeTests.test_connection_queries_only_and_never_centers) ... ok
+test_http_origin_guard_and_existing_console_protocol (__main__.BridgeTests.test_http_origin_guard_and_existing_console_protocol) ... ok
+test_manual_pulse_bounds_and_off_cancel_delayed_commands (__main__.BridgeTests.test_manual_pulse_bounds_and_off_cancel_delayed_commands) ... ok
+test_usb_loss_and_reconnection (__main__.BridgeTests.test_usb_loss_and_reconnection) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.536s
+
+OK

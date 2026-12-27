@@ -1,0 +1,41 @@
+{
+  "source": "real ESP32 open AP",
+  "motor_commands_sent": 0,
+  "association_password_supplied": false,
+  "open_association": true,
+  "assets": {
+    "/": {
+      "identical_to_source": true,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 12416,
+      "sha256": "4bca3cc201b69696cb6f906edfd333de5e6070ce81133bd5d535ec76b2b29888"
+    },
+    "/style.css": {
+      "identical_to_source": true,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 21647,
+      "sha256": "24260a5bbdbca305881ce66790e028f861a53e170becffb1ccca622ec2c826cf"
+    },
+    "/app.js": {
+      "identical_to_source": true,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 22719,
+      "sha256": "62dc133c0843d7b13354c9a1e20bc92c3288357687272305d6b6d04bd1ff22c6"
+    },
+    "/i18n.js": {
+      "identical_to_source": true,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 29101,
+      "sha256": "4e028f0434a661520cfe2cf2935c8d56b67c17d2d8b72763fe8cd22a64a7d52b"
+    },
+    "/iot.png": {
+      "identical_to_source": true,
+      "content_type": "image/png",
+      "bytes": 24969,
+      "sha256": "4aa0d6a24374be041fb1dd5684462ecedd0a51a95d0227479f40ffc1a7d1bc21"
+    }
+  },
+  "access_suite_pass": true,
+  "pass": true,
+  "previous_network_restored": true
+}

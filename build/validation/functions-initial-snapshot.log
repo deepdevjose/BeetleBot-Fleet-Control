@@ -1,0 +1,78 @@
+### Page
+- Page URL: http://127.0.0.1:8765/
+- Page Title: BFCS · Fleet Control
+### Snapshot
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "BeetleBot Fleet" [ref=e3] [cursor=pointer]:
+      - /url: /
+      - img "XJTLU — School of Internet of Things" [ref=e4]
+    - generic [ref=e5]:
+      - generic [ref=e6]: Language
+      - combobox "Language" [ref=e7]:
+        - option "English" [selected]
+        - option "Español"
+        - option "简体中文"
+      - button "Switch to dark theme" [ref=e8] [cursor=pointer]
+    - button "Access" [ref=e11] [cursor=pointer]:
+      - generic [aria-hidden] [ref=e12]: ↗
+  - main [ref=e14]:
+    - region "Robots" [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]: CHOOSE YOUR ROBOT
+        - heading "Your next adventure." [level=1] [ref=e20]
+      - generic "Robot selector" [ref=e21]:
+        - button "BB-001 · Available" [pressed] [ref=e22] [cursor=pointer]:
+          - generic [ref=e23]:
+            - strong [ref=e24]: BB-001
+            - generic [ref=e25]: Available
+          - generic [ref=e29]:
+            - generic [ref=e30]: ··
+            - generic [ref=e31]: I
+          - generic [ref=e32]:
+            - strong [ref=e33]: Ready to explore
+            - generic [ref=e34]: Swipe to choose
+        - button "BB-002 · Available" [ref=e35] [cursor=pointer]:
+          - generic [ref=e36]:
+            - strong [ref=e37]: BB-002
+            - generic [ref=e38]: Available
+          - generic [ref=e42]:
+            - generic [ref=e43]: ··
+            - generic [ref=e44]: O
+          - generic [ref=e45]:
+            - strong [ref=e46]: Ready to explore
+            - generic [ref=e47]: Swipe to choose
+        - button "BB-003 · Available" [ref=e48] [cursor=pointer]:
+          - generic [ref=e49]:
+            - strong [ref=e50]: BB-003
+            - generic [ref=e51]: Available
+          - generic [ref=e55]:
+            - generic [ref=e56]: ··
+            - generic [ref=e57]: T
+          - generic [ref=e58]:
+            - strong [ref=e59]: Ready to explore
+            - generic [ref=e60]: Swipe to choose
+        - button "BB-004 · Available" [ref=e61] [cursor=pointer]:
+          - generic [ref=e62]:
+            - strong [ref=e63]: BB-004
+            - generic [ref=e64]: Available
+          - generic [ref=e68]:
+            - generic [ref=e69]: ··
+            - generic [ref=e70]: ♥
+          - generic [ref=e71]:
+            - strong [ref=e72]: Ready to explore
+            - generic [ref=e73]: Swipe to choose
+      - status [ref=e74]: BB-001 · Available
+      - generic [ref=e75]:
+        - button "Previous robot" [ref=e76] [cursor=pointer]: ‹
+        - generic "Robots" [ref=e77]:
+          - button "Choose BB-001" [ref=e78] [cursor=pointer]
+          - button "Choose BB-002" [ref=e79] [cursor=pointer]
+          - button "Choose BB-003" [ref=e80] [cursor=pointer]
+          - button "Choose BB-004" [ref=e81] [cursor=pointer]
+        - button "Next robot" [ref=e82] [cursor=pointer]: ›
+      - button "Navigate to BB-001" [ref=e83] [cursor=pointer]:
+        - generic [ref=e84]: Navigate
+        - generic [aria-hidden] [ref=e85]: ↗
+```

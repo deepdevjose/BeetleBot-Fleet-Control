@@ -1,0 +1,17 @@
+{
+  "http_status": 200,
+  "state": {
+    "instance": "b65148fdce9db6ac",
+    "revision": 3,
+    "connected": true,
+    "port": "/dev/ttyUSB0",
+    "current_us": 1500,
+    "target_us": 1500,
+    "output_enabled": false,
+    "error": "",
+    "pulse_available": false,
+    "stable": false,
+    "age_ms": 0
+  },
+  "motion_commands_sent": 0
+}

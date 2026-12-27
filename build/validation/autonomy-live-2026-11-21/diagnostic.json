@@ -1,0 +1,1198 @@
+{
+  "physical_hardware": true,
+  "robot": "BB-001",
+  "samples": [
+    {
+      "stage": "BASELINE",
+      "elapsed_ms": 460,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3174,
+        "light_right": 3312,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1,
+      "online": true
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 848,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3178,
+        "light_right": 3312,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1,
+      "online": true
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 1417,
+      "mode": "FOLLOW",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3178,
+        "light_right": 3312,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 6,
+      "online": true
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 1830,
+      "mode": "FOLLOW",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3201,
+        "light_right": 3312,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 11,
+      "online": true
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 2441,
+      "mode": "FOLLOW",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3174,
+        "light_right": 3311,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 18,
+      "online": true
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 2821,
+      "mode": "FOLLOW",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3175,
+        "light_right": 3311,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 24,
+      "online": true
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 3317,
+      "mode": "FOLLOW",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 81,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3179,
+        "light_right": 3312,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 31,
+      "online": true
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 3820,
+      "mode": "FOLLOW",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3177,
+        "light_right": 3312,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 37,
+      "online": true
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 4322,
+      "mode": "FOLLOW",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3178,
+        "light_right": 3310,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 43,
+      "online": true
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 4819,
+      "mode": "FOLLOW",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3174,
+        "light_right": 3311,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 49,
+      "online": true
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 4999,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3152,
+        "light_right": 3383,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 52,
+      "online": true
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 5490,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3174,
+        "light_right": 3309,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 52,
+      "online": true
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 6033,
+      "mode": "AVOID",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3175,
+        "light_right": 3312,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 57,
+      "online": true
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 6520,
+      "mode": "AVOID",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3170,
+        "light_right": 3312,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 63,
+      "online": true
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 6988,
+      "mode": "AVOID",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3173,
+        "light_right": 3310,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 69,
+      "online": true
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 7504,
+      "mode": "AVOID",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3177,
+        "light_right": 3316,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 75,
+      "online": true
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 8004,
+      "mode": "AVOID",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3174,
+        "light_right": 3312,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 81,
+      "online": true
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 8495,
+      "mode": "AVOID",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3179,
+        "light_right": 3312,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 87,
+      "online": true
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 8989,
+      "mode": "AVOID",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3175,
+        "light_right": 3309,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 94,
+      "online": true
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 9494,
+      "mode": "AVOID",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3178,
+        "light_right": 3311,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 100,
+      "online": true
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 9685,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3178,
+        "light_right": 3310,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 103,
+      "online": true
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 10159,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3174,
+        "light_right": 3312,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 103,
+      "online": true
+    },
+    {
+      "stage": "MANUAL_80",
+      "elapsed_ms": 10660,
+      "mode": "MANUAL",
+      "movement": "DRIVE",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3179,
+        "light_right": 3314,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 107,
+      "online": true
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 11046,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3175,
+        "light_right": 3312,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 112,
+      "online": true
+    },
+    {
+      "stage": "MANUAL_150",
+      "elapsed_ms": 11533,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3177,
+        "light_right": 3312,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 112,
+      "online": true
+    },
+    {
+      "stage": "MANUAL_150",
+      "elapsed_ms": 12031,
+      "mode": "MANUAL",
+      "movement": "DRIVE",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3173,
+        "light_right": 3312,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 119,
+      "online": true
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 12165,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3177,
+        "light_right": 3308,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 121,
+      "online": true
+    },
+    {
+      "stage": "CLEANUP",
+      "elapsed_ms": 12561,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 80,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3181,
+        "light_right": 3307,
+        "servo_deg": 0,
+        "servo_settled": true
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 122,
+      "online": true
+    }
+  ],
+  "results": [
+    {
+      "stage": "BASELINE",
+      "action": "CLAIM",
+      "result": "OK"
+    },
+    {
+      "stage": "FOLLOW",
+      "action": "MODE",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "FOLLOW",
+      "action": "STOP",
+      "result": "STOP_REQUESTED"
+    },
+    {
+      "stage": "AVOID",
+      "action": "MODE",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "AVOID",
+      "action": "STOP",
+      "result": "STOP_REQUESTED"
+    },
+    {
+      "stage": "MANUAL_80",
+      "action": "STOP",
+      "result": "STOP_REQUESTED"
+    },
+    {
+      "stage": "MANUAL_150",
+      "action": "STOP",
+      "result": "STOP_REQUESTED"
+    },
+    {
+      "stage": "CLEANUP",
+      "action": "STOP",
+      "result": "STOP_REQUESTED"
+    },
+    {
+      "stage": "CLEANUP",
+      "action": "RELEASE",
+      "result": "STOP_REQUESTED"
+    }
+  ],
+  "usb": [
+    {
+      "stage": "BASELINE",
+      "elapsed_ms": 223,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "BASELINE",
+      "elapsed_ms": 223,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=30 pings=606 echoes=606 timeouts=0 width_us=4656 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "BASELINE",
+      "elapsed_ms": 429,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "BASELINE",
+      "elapsed_ms": 429,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=17 pings=607 echoes=607 timeouts=0 width_us=4660 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "BASELINE",
+      "elapsed_ms": 629,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "BASELINE",
+      "elapsed_ms": 629,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=5 pings=608 echoes=608 timeouts=0 width_us=4628 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 848,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 848,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=214 pings=609 echoes=608 timeouts=0 width_us=4628 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 1056,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 1056,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=204 pings=609 echoes=609 timeouts=0 width_us=4658 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 1266,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 1266,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=190 pings=610 echoes=610 timeouts=0 width_us=4659 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 1475,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 1475,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=181 pings=611 echoes=611 timeouts=0 width_us=4658 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 1682,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 1682,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=167 pings=612 echoes=612 timeouts=0 width_us=4658 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 1888,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 1888,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=153 pings=613 echoes=613 timeouts=0 width_us=4657 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 2096,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 2096,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=144 pings=614 echoes=614 timeouts=0 width_us=4658 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 2305,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 2305,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=129 pings=615 echoes=615 timeouts=0 width_us=4631 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 2510,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 2510,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=116 pings=616 echoes=616 timeouts=0 width_us=4631 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 2718,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 2718,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=103 pings=617 echoes=617 timeouts=0 width_us=4657 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 2925,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 2925,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=85 pings=618 echoes=618 timeouts=0 width_us=4659 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 3134,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 3134,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=74 pings=619 echoes=619 timeouts=0 width_us=4630 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 3324,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=93 right_dir=0 right_pwm=93"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 3324,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=81 age=54 pings=620 echoes=620 timeouts=0 width_us=4682 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 3528,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 3528,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=38 pings=621 echoes=621 timeouts=0 width_us=4657 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 3740,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 3740,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=20 pings=622 echoes=622 timeouts=0 width_us=4656 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 3942,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 3942,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=2 pings=623 echoes=623 timeouts=0 width_us=4657 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 4145,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 4145,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=203 pings=623 echoes=623 timeouts=0 width_us=4657 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 4336,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 4336,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=183 pings=624 echoes=624 timeouts=0 width_us=4657 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 4549,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 4549,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=166 pings=625 echoes=625 timeouts=0 width_us=4655 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 4740,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 4740,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=148 pings=626 echoes=626 timeouts=0 width_us=4654 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 4951,
+      "line": "[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92"
+    },
+    {
+      "stage": "FOLLOW",
+      "elapsed_ms": 4951,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=129 pings=627 echoes=627 timeouts=0 width_us=4657 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 5143,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 5143,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=110 pings=628 echoes=628 timeouts=0 width_us=4659 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 5353,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 5353,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=91 pings=629 echoes=629 timeouts=0 width_us=4654 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 5553,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 5553,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=71 pings=630 echoes=630 timeouts=0 width_us=4658 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 5765,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 5765,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=66 pings=631 echoes=631 timeouts=0 width_us=4630 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 5972,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 5972,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=50 pings=632 echoes=632 timeouts=0 width_us=4658 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 6178,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 6178,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=37 pings=633 echoes=633 timeouts=0 width_us=4654 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 6377,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 6377,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=25 pings=634 echoes=634 timeouts=0 width_us=4655 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 6596,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 6596,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=15 pings=635 echoes=635 timeouts=0 width_us=4633 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 6806,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 6806,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=225 pings=636 echoes=635 timeouts=0 width_us=4633 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 7014,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 7014,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=212 pings=636 echoes=636 timeouts=0 width_us=4626 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 7221,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 7221,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=188 pings=637 echoes=637 timeouts=0 width_us=4656 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 7422,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 7422,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=169 pings=638 echoes=638 timeouts=0 width_us=4658 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 7622,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 7622,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=150 pings=639 echoes=639 timeouts=0 width_us=4654 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 7813,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 7813,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=81 age=130 pings=640 echoes=640 timeouts=0 width_us=4680 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 8031,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 8031,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=119 pings=641 echoes=641 timeouts=0 width_us=4653 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 8238,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 8238,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=105 pings=642 echoes=642 timeouts=0 width_us=4657 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 8445,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 8445,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=93 pings=643 echoes=643 timeouts=0 width_us=4635 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 8645,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 8645,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=81 pings=644 echoes=644 timeouts=0 width_us=4653 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 8862,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 8862,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=70 pings=645 echoes=645 timeouts=0 width_us=4658 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 9070,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 9070,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=58 pings=646 echoes=646 timeouts=0 width_us=4657 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 9280,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 9280,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=47 pings=647 echoes=647 timeouts=0 width_us=4658 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 9486,
+      "line": "[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100"
+    },
+    {
+      "stage": "AVOID",
+      "elapsed_ms": 9486,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=35 pings=648 echoes=648 timeouts=0 width_us=4654 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 9687,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 9687,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=25 pings=649 echoes=649 timeouts=0 width_us=4633 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 9907,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 9907,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=15 pings=650 echoes=650 timeouts=0 width_us=4657 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 10105,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 10105,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=3 pings=651 echoes=651 timeouts=0 width_us=4656 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "MANUAL_80",
+      "elapsed_ms": 10324,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "MANUAL_80",
+      "elapsed_ms": 10324,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=212 pings=651 echoes=651 timeouts=0 width_us=4656 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "MANUAL_80",
+      "elapsed_ms": 10533,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=80 right_dir=0 right_pwm=80"
+    },
+    {
+      "stage": "MANUAL_80",
+      "elapsed_ms": 10533,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=194 pings=652 echoes=652 timeouts=0 width_us=4633 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "MANUAL_80",
+      "elapsed_ms": 10744,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=80 right_dir=0 right_pwm=80"
+    },
+    {
+      "stage": "MANUAL_80",
+      "elapsed_ms": 10744,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=182 pings=653 echoes=653 timeouts=0 width_us=4654 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "MANUAL_80",
+      "elapsed_ms": 10955,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=80 right_dir=0 right_pwm=80"
+    },
+    {
+      "stage": "MANUAL_80",
+      "elapsed_ms": 10955,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=166 pings=654 echoes=654 timeouts=0 width_us=4657 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 11145,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 11145,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=142 pings=655 echoes=655 timeouts=0 width_us=4656 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 11356,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 11356,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=124 pings=656 echoes=656 timeouts=0 width_us=4659 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "MANUAL_150",
+      "elapsed_ms": 11549,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=150 right_dir=0 right_pwm=150"
+    },
+    {
+      "stage": "MANUAL_150",
+      "elapsed_ms": 11549,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=105 pings=657 echoes=657 timeouts=0 width_us=4656 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "MANUAL_150",
+      "elapsed_ms": 11760,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=150 right_dir=0 right_pwm=150"
+    },
+    {
+      "stage": "MANUAL_150",
+      "elapsed_ms": 11760,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=88 pings=658 echoes=658 timeouts=0 width_us=4653 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "MANUAL_150",
+      "elapsed_ms": 11963,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=150 right_dir=0 right_pwm=150"
+    },
+    {
+      "stage": "MANUAL_150",
+      "elapsed_ms": 11963,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=71 pings=659 echoes=659 timeouts=0 width_us=4629 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 12165,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 12165,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=53 pings=660 echoes=660 timeouts=0 width_us=4653 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 12365,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "STOP",
+      "elapsed_ms": 12365,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=34 pings=661 echoes=661 timeouts=0 width_us=4656 echo_pin=0 line=1,1"
+    },
+    {
+      "stage": "CLEANUP",
+      "elapsed_ms": 12564,
+      "line": "[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0"
+    },
+    {
+      "stage": "CLEANUP",
+      "elapsed_ms": 12564,
+      "line": "[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=22 pings=662 echoes=662 timeouts=0 width_us=4656 echo_pin=0 line=1,1"
+    }
+  ],
+  "completed": true
+}

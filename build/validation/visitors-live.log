@@ -1,0 +1,54 @@
+{
+  "source": "real ESP32 automatic visitor UI",
+  "motor_commands_sent": 0,
+  "association_password_supplied": false,
+  "open_association": true,
+  "assets": {
+    "/": {
+      "identical_to_source": true,
+      "bytes": 23831,
+      "sha256": "062d0c39f225af7bda5e4b4711275addbc7c4d84099fa7ab1f470a82e6ebc969"
+    },
+    "/style.css": {
+      "identical_to_source": true,
+      "bytes": 49109,
+      "sha256": "b3f1cf671b3cb7846573775656a03755303b192fd92bd10889f0b5b6888c8435"
+    },
+    "/app.js": {
+      "identical_to_source": true,
+      "bytes": 40754,
+      "sha256": "3969d96c2f41a93ba3f4786d34a82daa56445f6a650c175b12e0232f575f7ab7"
+    },
+    "/i18n.js": {
+      "identical_to_source": true,
+      "bytes": 41773,
+      "sha256": "4ebe9d1fba18c263713f679db143421fcec968035c218517bc64d196b2e71bcc"
+    },
+    "/assets/xjtlu-navy.webp": {
+      "identical_to_source": true,
+      "bytes": 23080,
+      "sha256": "11da2877858c1218da0c8b92b5b6cd086f532468c153e22c138ad6b757becf3e"
+    },
+    "/assets/xjtlu-white.webp": {
+      "identical_to_source": true,
+      "bytes": 29962,
+      "sha256": "dbc8903fae32a8d44df6b075268beb4dc49cecbbb90fd18a0fbfc3723f74c186"
+    },
+    "/assets/beetlebot.webp": {
+      "identical_to_source": true,
+      "bytes": 74786,
+      "sha256": "6608c131ac1cd4fcda8e59e775680c6174ff6e83e3cc46400fa75aee6e800877"
+    },
+    "/assets/control-qr.svg": {
+      "identical_to_source": true,
+      "bytes": 7911,
+      "sha256": "054f963adb4b67d002b12f366c8bec96031cdb22933ff62d698a35810fa5a074"
+    }
+  },
+  "configured_robots": 4,
+  "online_robots": 0,
+  "browser_pass": true,
+  "access_suite_pass": true,
+  "pass": true,
+  "previous_network_restored": true
+}

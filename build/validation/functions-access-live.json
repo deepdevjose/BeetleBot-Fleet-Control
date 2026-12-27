@@ -1,0 +1,55 @@
+{
+  "source": "real ESP32 HTTP/WS",
+  "motor_commands_sent": 0,
+  "checks": {
+    "public_dashboard": {
+      "status": 200,
+      "robots": 4,
+      "private_session_data": false
+    },
+    "discovery": {
+      "status": 200,
+      "body": {
+        "authenticated": false
+      },
+      "elapsed_ms": 17
+    },
+    "guest_control_rejected": true,
+    "admin_login": {
+      "status": 200,
+      "body": {
+        "result": "OK",
+        "user": "admin",
+        "role": "ADMIN"
+      },
+      "elapsed_ms": 264
+    },
+    "operator_login": {
+      "status": 200,
+      "body": {
+        "result": "OK",
+        "user": "operator01",
+        "role": "OPERATOR"
+      },
+      "elapsed_ms": 52
+    },
+    "operator_cannot_manage_access": true,
+    "block_revokes_session_and_ws": true,
+    "blocked_can_still_view": true,
+    "unblock_allows_new_session": true,
+    "wrong_admin_password_rejected": true,
+    "websocket_frames": {
+      "admin": {
+        "PONG": 30,
+        "FLEET": 6,
+        "AUTH_OK": 1
+      },
+      "operator": {
+        "PONG": 13,
+        "FLEET": 3,
+        "AUTH_OK": 1
+      }
+    }
+  },
+  "pass": true
+}

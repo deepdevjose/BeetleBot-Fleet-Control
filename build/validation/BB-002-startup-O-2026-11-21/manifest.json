@@ -1,0 +1,15 @@
+{
+  "id": "BB-002",
+  "mac": "1c:c3:ab:cd:f6:9c",
+  "startup_symbol": "O",
+  "startup_policy": "always O on each boot; ignore saved symbol at startup",
+  "firmware": "bfcs-1.4.0-product",
+  "upload_verified": true,
+  "startup_verified_after_resets": 2,
+  "console_response_after_second_reset": true,
+  "network_registration_verified": true,
+  "host_tests_passed": true,
+  "motor_commands_sent": 0,
+  "physical_matrix_visually_verified": false,
+  "firmware_sha256": "ebfc1b733ededefe6c02382160256b5aff9f7d55629760fff5da01be85a2c013"
+}

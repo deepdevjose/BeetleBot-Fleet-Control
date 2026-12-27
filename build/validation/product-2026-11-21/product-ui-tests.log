@@ -1,0 +1,3 @@
+Product UI: toggles/pending cancellation, bounded color queue, busy retry, malformed frames, pointer failure, socket/backpressure, Drive timeout/retry and gateway restart passed
+Ownership UI: 30 claim/release cycles, stale fleet ordering, duplicate session requests, conflicts and socket recovery passed
+I18n: 3 languages, static catalog coverage, dynamic placeholders, translated states, local preference persistence, OS defaults and blocked storage passed

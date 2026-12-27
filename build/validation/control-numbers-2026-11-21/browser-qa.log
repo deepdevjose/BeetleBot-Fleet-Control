@@ -1,0 +1,32 @@
+### Result
+{"synthetic":true,"checks":[{"width":1440,"controllerMovements":6,"automaticFunctions":2,"automaticMovements":0},{"width":390,"controllerMovements":6,"automaticFunctions":2,"automaticMovements":0}],"numberedMovementToggle":true}
+### Ran Playwright code
+```js
+await (async page => {
+ if(await page.locator('#navigate-control').isVisible())await page.locator('#navigate-control').click();
+ await page.waitForFunction(()=>document.body.dataset.view==='control');
+ await page.locator('#language').selectOption('es');
+ const checks=[];
+ try{
+  for(const width of [1440,390]){
+   await page.setViewportSize({width,height:width===390?844:1000});
+   await page.locator('button[data-control-tab="drive"]').click();
+   if(!await page.locator('#joystick').isVisible()||await page.locator('.control-panel [data-routine]:visible').count()!==6)throw Error('Controller missing numbered movements');
+   if(await page.locator('.modes-pane').isVisible())throw Error('Automatic pane appears in Controller');
+   if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Horizontal overflow');
+   await page.evaluate(()=>window.scrollTo(0,0));await page.screenshot({path:'output/playwright/control-numbers-'+width+'.png',fullPage:true});
+   await page.locator('button[data-control-tab="modes"]').click();
+   if(!await page.locator('.modes-pane').isVisible()||await page.locator('[data-routine]:visible').count())throw Error('Automatic contains movements');
+   if(await page.locator('.modes-pane [data-mode]:visible').count()!==2)throw Error('Automatic functions missing');
+   checks.push({width,controllerMovements:6,automaticFunctions:2,automaticMovements:0});
+  }
+  await page.locator('button[data-control-tab="drive"]').click();
+  await page.locator('[data-routine="4"]').click();await page.waitForFunction(()=>running?.id===4&&!running.pending);
+  await page.locator('[data-routine="4"]').click();await page.waitForFunction(()=>running===null&&!fleet.robots.find(r=>r.id===owned)?.routine);
+  return {synthetic:true,checks,numberedMovementToggle:true};
+ }finally{if(await page.locator('#back-to-robots').isVisible())await page.locator('#back-to-robots').click();}
+})(page);
+```
+### Page
+- Page URL: http://127.0.0.1:8765/#
+- Page Title: BFCS · Control de flota

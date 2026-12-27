@@ -1,0 +1,31 @@
+### Result
+{"source":"real ESP32 gateway","combinations":12,"publicMinimal":true,"selectorWorks":true,"consoleErrors":0,"motorCommandsSent":0}
+### Ran Playwright code
+```js
+await (async(page)=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
+ await page.goto('http://192.168.4.1/');await page.waitForFunction(()=>document.querySelectorAll('.fleet-card').length===4&&!document.querySelector('#startup-loader').hidden===false);
+ let checks=0;
+ for(const lang of ['es','en','zh-CN']){
+  await page.locator('#language').selectOption(lang);
+  for(const theme of ['light','dark']){
+   if(await page.locator('html').getAttribute('data-theme')!==theme)await page.locator('#theme-toggle').click();
+   for(const width of [1440,390]){await page.setViewportSize({width,height:width===390?844:1000});
+    if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Overflow');
+    if(await page.locator('.fleet-summary').isVisible()||await page.locator('.dpad').isVisible())throw Error('Unexpected public metrics');checks++;
+    if(lang==='es'&&theme==='light'&&width===1440)await page.screenshot({path:'output/playwright/remote-public-es-light-live.png',fullPage:true});
+    if(lang==='zh-CN'&&theme==='dark'&&width===390)await page.screenshot({path:'output/playwright/remote-public-zh-dark-mobile-live.png',fullPage:true});
+   }
+  }
+ }
+ await page.locator('#gallery-next').click();if(await page.locator('#control-robot').innerText()!=='BB-002')throw Error('Live selector failed');
+ if(errors.length)throw Error(errors.join(';'));
+ return{source:'real ESP32 gateway',combinations:checks,publicMinimal:true,selectorWorks:true,consoleErrors:errors.length,motorCommandsSent:0};
+}
+)(page);
+```
+### Page
+- Page URL: http://192.168.4.1/
+- Page Title: BFCS · 机器人集群控制
+### Events
+- New console entries: .playwright-cli/console-2026-11-16T11-53-12-204Z.log#L4

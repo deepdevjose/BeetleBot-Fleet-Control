@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-21",
+  "changes": {
+    "follow_acquire_cm": [
+      22,
+      100
+    ],
+    "follow_stop_cm": 17,
+    "follow_retain_cm": 120,
+    "avoid_short_pivot_ms": 240,
+    "avoid_min_side_cm": 12,
+    "line_recovery_ms": 300,
+    "echo_timestamp": "ISR capture time"
+  },
+  "validation": {
+    "host_original": "PASS IDs 1-4",
+    "host_fleet": "PASS; autonomy regressions IDs 1-4",
+    "compile": "PASS Wi-Fi firmware IDs 1-4",
+    "uploaded": [
+      "BB-001"
+    ],
+    "upload_verification": "PASS arduino-cli --verify / esptool hashes",
+    "usb_mac": "c0:cd:d6:cb:fc:cc",
+    "boot": "PASS ID1, motor controller ready, saved symbol restored, servo settled",
+    "physical_driving": "NOT TESTED",
+    "physical_sensor_calibration": "NOT TESTED"
+  },
+  "source_sha256": {
+    "RobotConfig.h": "7b4c420fcbbf104b5e8d7f09fead656b8b74f423e3c84335b9d25bf6c5293f93",
+    "src/RobotSensors.h": "a16b302a356d7b233697b880a01f9ddff785c15ffc98c8d16d2c248a7345d372",
+    "src/RobotFunctions.h": "fcd04527e1c77d16d9e54e725ca5d5db12ebb8773f012bb356a422cbf0ee4123",
+    "tests/robot_functions_test.cpp": "10c9245dc555eac241a9e096ede984f1d3deab96d35c886a1f554baf239f9b12",
+    "tests/autonomy_regression_test.cpp": "108e4b86cc2b2063cdd2951839c68bb4ddd07796a5d9019a72274409cdf0ffcf",
+    "tests/run_fleet_tests.sh": "077e6bb9cdd016a3415efbb2b12f4c334d7ea0fbb1e14618550b4aa75e554e35",
+    "docs/bfcs/FEATURES.md": "eaf38c21c429939c356679c32581811b12c2917ed1ee3730a8fbec784e11a470"
+  },
+  "firmware_sha256": {
+    "BB-001": "815ba6fa7f371e11aaf12e70793bae9118c381965518ef0d4373f221052a7e0d",
+    "BB-002": "420f0386147cef1ef14b92eaec42a1f9e15cdfbc3b0ccbdd5deed4f7bd5a6984",
+    "BB-003": "81f454b4fc39f7f8778da0a91874e2f32e2a525daca98fad429a21085eb4d7f4",
+    "BB-004": "b37f3ca340e75158323fbe836fadb746821f248384bbc6ef906a27192af3ffb9"
+  }
+}

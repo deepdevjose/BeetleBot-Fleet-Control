@@ -1,0 +1,44 @@
+{
+  "gateway_firmware": "gateway-1.7.1-trial-profile",
+  "actual_app_matches_prepared_source": true,
+  "index_matches_source": true,
+  "canonical_report_embedded": true,
+  "preset_robot_count": 4,
+  "demo_active": false,
+  "app_sha256": "566dcea733628f85500bce1d01da68101f488c2f238dd2e21f8dcbcf33832022",
+  "robots": [
+    {
+      "id": "BB-001",
+      "mac": "",
+      "online": false,
+      "firmware": "",
+      "demo_version": 0,
+      "movement": "UNKNOWN"
+    },
+    {
+      "id": "BB-002",
+      "mac": "1C:C3:AB:CD:F6:9C",
+      "online": false,
+      "firmware": "bfcs-1.6.0-motion",
+      "demo_version": 2,
+      "movement": "UNKNOWN"
+    },
+    {
+      "id": "BB-003",
+      "mac": "30:76:F5:E8:85:88",
+      "online": true,
+      "firmware": "bfcs-1.5.0-demo",
+      "demo_version": 1,
+      "movement": "STOP"
+    },
+    {
+      "id": "BB-004",
+      "mac": "",
+      "online": false,
+      "firmware": "",
+      "demo_version": 0,
+      "movement": "UNKNOWN"
+    }
+  ],
+  "previous_network_restored": true
+}

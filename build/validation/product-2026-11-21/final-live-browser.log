@@ -1,0 +1,20 @@
+### Result
+{"pass":true,"confirmedModeLease":{"allowLease":true,"mode":"LIGHT","watchdog":0},"toggleOff":true}
+### Ran Playwright code
+```js
+await (async page => {
+ await page.goto('http://192.168.4.1/');await page.locator('#navigate-control').click();await page.waitForFunction(()=>document.body.dataset.view==='control'&&hasControl());
+ try {
+  await page.locator('button[data-control-tab="modes"]').click();
+  for(const [selector,value] of [['#auto-speed','20'],['#light-threshold','4000']])await page.locator(selector).evaluate((e,v)=>{e.value=v;e.dispatchEvent(new Event('change',{bubbles:true}));},value);
+  await page.locator('[data-mode="LIGHT"]').click();await page.waitForFunction(()=>running?.mode==='LIGHT'&&!running.pending&&running.allowLease);
+  await page.waitForTimeout(650);
+  const active=await page.evaluate(()=>({allowLease:running?.allowLease,mode:fleet.robots.find(r=>r.id===owned)?.mode,watchdog:fleet.robots.find(r=>r.id===owned)?.watchdog_stops}));
+  if(active.mode!=='LIGHT'||!active.allowLease)throw Error('Automatic lease did not continue after route confirmation');
+  await page.locator('[data-mode="LIGHT"]').click();await page.waitForFunction(()=>running===null&&fleet.robots.find(r=>r.id===owned)?.mode==='MANUAL');
+  return {pass:true,confirmedModeLease:active,toggleOff:true};
+ }finally{if(await page.locator('#screen-stop').isEnabled())await page.locator('#screen-stop').click();if(await page.locator('#back-to-robots').isVisible())await page.locator('#back-to-robots').click();}
+})(page);
+```
+### Events
+- New console entries: .playwright-cli/console-2026-11-21T08-19-03-619Z.log#L1-L20

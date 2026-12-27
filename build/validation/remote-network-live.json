@@ -1,0 +1,37 @@
+{
+  "source": "real ESP32 remote UI",
+  "motor_commands_sent": 0,
+  "association_password_supplied": false,
+  "open_association": true,
+  "assets": {
+    "/": {
+      "identical_to_source": true,
+      "bytes": 15568,
+      "sha256": "d66c58656c6681593e843c19121bfaadf948d9ea0a846ee2ef4329b79cba5b0d"
+    },
+    "/style.css": {
+      "identical_to_source": true,
+      "bytes": 34950,
+      "sha256": "a2dcbffdf62d74dbb8929b87ce8f1b6dab7ce1c46386c85d75a4686ce31bc8ea"
+    },
+    "/app.js": {
+      "identical_to_source": true,
+      "bytes": 31883,
+      "sha256": "d656a7a704fa1919ffa7e6101443b37ac00cfc21f3066b6389c62e0c8a81a032"
+    },
+    "/i18n.js": {
+      "identical_to_source": true,
+      "bytes": 33290,
+      "sha256": "922dd6cbc627f9b39fde5dac67979d2728d432487600790dd66da3af3bd091cf"
+    },
+    "/iot.png": {
+      "identical_to_source": true,
+      "bytes": 24969,
+      "sha256": "4aa0d6a24374be041fb1dd5684462ecedd0a51a95d0227479f40ffc1a7d1bc21"
+    }
+  },
+  "browser_pass": true,
+  "access_suite_pass": true,
+  "pass": true,
+  "previous_network_restored": true
+}

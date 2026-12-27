@@ -1,0 +1,31 @@
+/home/deepdevjose/Downloads/BeetleBot_IoT_Fleet/build/BB-004/core/WMath.cpp.o: \
+ /home/deepdevjose/.arduino15/packages/esp32/hardware/esp32/3.3.12/cores/esp32/WMath.cpp \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_system/include/esp_system.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_common/include/esp_err.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/newlib/platform_include/stdio.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_common/include/esp_compiler.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_common/include/esp_attr.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_common/include/esp_bit_defs.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_common/include/esp_idf_version.h \
+ /home/deepdevjose/.arduino15/packages/esp32/hardware/esp32/3.3.12/cores/esp32/esp32-hal-log.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_timer/include/esp_timer.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_hw_support/include/esp_etm.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_rom/esp32/include/esp32/rom/ets_sys.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/log/include/esp_log.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_rom/include/esp_rom_sys.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/soc/esp32/include/soc/reset_reasons.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/soc/esp32/include/soc/soc_caps.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/log/include/esp_log_config.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/log/include/esp_log_level.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_common/include/esp_assert.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/log/include/esp_log_color.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/log/include/esp_log_buffer.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/log/include/esp_log_timestamp.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/log/include/esp_log_write.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/log/include/esp_log_format.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/log/include/esp_log_args.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_common/include/esp_macros.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_common/include/esp_assert.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/log/include/esp_log_attr.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/log/include/esp_private/log_attr.h \
+ /home/deepdevjose/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_hw_support/include/esp_random.h

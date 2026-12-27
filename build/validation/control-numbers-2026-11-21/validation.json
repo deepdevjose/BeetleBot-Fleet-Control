@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-21",
+  "controller": "joystick and numbered movements1-6",
+  "automatic": [
+    "LINE",
+    "LIGHT"
+  ],
+  "browser": {
+    "synthetic": true,
+    "checks": [
+      {
+        "width": 1440,
+        "controllerMovements": 6,
+        "automaticFunctions": 2,
+        "automaticMovements": 0
+      },
+      {
+        "width": 390,
+        "controllerMovements": 6,
+        "automaticFunctions": 2,
+        "automaticMovements": 0
+      }
+    ],
+    "numberedMovementToggle": true
+  },
+  "live_assets": {
+    "assets": {
+      "web/index.html": "87ecb04e402f5e5cdc29762b48947d8e463842150a3d694bdb8c2626abcca9c9",
+      "web/style.css": "4e3553503a78921bcf958f4f6f7fd9a904122823503ad2953ffdfe7be6b67cab"
+    },
+    "pass": true,
+    "previous_wifi_restored": "XJTLU"
+  },
+  "gateway_upload_verified": true,
+  "robot_firmware_changed": false
+}

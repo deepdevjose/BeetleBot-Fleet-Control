@@ -1,0 +1,45 @@
+### Result
+{"gallerySwipe":true,"proportionalJoystick":true,"differentialCurves":true,"releaseStops":true,"lockUnlock":true,"reservationSurvivesLogout":true,"otherOperatorBlocked":true,"adminPanelsPreserved":true,"adminRelease":true,"javascriptErrors":0}
+### Ran Playwright code
+```js
+await (async(page)=>{
+ const errors=[],sent=[];page.on('pageerror',e=>errors.push(e.message));page.on('websocket',socket=>socket.on('framesent',f=>{try{sent.push(JSON.parse(f.payload));}catch{}}));
+ await page.setViewportSize({width:390,height:844});await page.reload();await page.waitForFunction(()=>document.querySelectorAll('.fleet-card').length===4);
+ await page.locator('#language').selectOption('es');
+ if(await page.locator('#startup-loader').isVisible())throw Error('Loader did not finish');
+ if(await page.locator('.fleet-summary').isVisible()||await page.locator('#admin-panel').isVisible())throw Error('Public metrics visible');
+ await page.locator('#gallery-next').click();if(await page.locator('#control-robot').innerText()!=='BB-002')throw Error('Next card failed');
+ const deck=page.locator('#fleet'),box=await deck.boundingBox();await page.mouse.move(box.x+box.width*.7,box.y+100);await page.mouse.down();await page.mouse.move(box.x+box.width*.2,box.y+102,{steps:8});await page.mouse.up();await page.waitForTimeout(400);
+ if(await page.locator('#control-robot').innerText()!=='BB-003')throw Error('Swipe selection failed');
+ await page.locator('#gallery-prev').click();await page.locator('#gallery-prev').click();
+ await page.locator('#access-menu').click();await page.locator('#user').selectOption('operator01');await page.locator('#login-submit').click();await page.waitForFunction(()=>document.body.dataset.role==='OPERATOR');
+ await page.locator('#remote-activate').click();await page.waitForFunction(()=>document.querySelector('#joystick').getAttribute('aria-disabled')==='false');
+ const joy=page.locator('#joystick');await joy.scrollIntoViewIfNeeded();const rect=await joy.boundingBox(),cx=rect.x+rect.width/2,cy=rect.y+rect.height/2,radius=rect.width*.34;
+ await page.mouse.move(cx,cy);await page.mouse.down();await page.mouse.move(cx,cy-radius*.35,{steps:5});await page.waitForTimeout(200);const slow=sent.filter(d=>d.action==='DRIVE').at(-1);await page.mouse.move(cx,cy-radius,{steps:8});await page.waitForTimeout(250);const fast=sent.filter(d=>d.action==='DRIVE').at(-1);
+ if(!(fast.left>slow.left&&fast.left===160&&fast.right===160))throw Error('Speed is not proportional '+JSON.stringify({slow,fast}));
+ await page.mouse.move(cx+radius*.8,cy-radius*.8,{steps:8});await page.waitForTimeout(200);const curve=sent.filter(d=>d.action==='DRIVE').at(-1);if(!(curve.left>curve.right&&curve.right===0))throw Error('No differential steering');
+ await page.mouse.up();await page.waitForTimeout(700);if(sent.at(-1).action!=='PING'&&!sent.some(d=>d.action==='STOP'))throw Error('Release did not stop');
+ if(await page.locator('#joystick-speed').innerText()!=='0%')throw Error('Knob did not reset');
+ await page.locator('#remote-lock').click();await page.waitForFunction(()=>document.querySelector('#joystick').getAttribute('aria-disabled')==='true');
+ if(!(await page.locator('.fleet-card.selected .card-state').innerText()).includes('Bloqueado'))throw Error('Lock state not visible');
+ await page.locator('#remote-activate').click();await page.waitForFunction(()=>document.querySelector('#joystick').getAttribute('aria-disabled')==='false');
+ await page.locator('#language').selectOption('zh-CN');if(await page.locator('html').getAttribute('data-theme')!=='dark')await page.locator('#theme-toggle').click();
+ if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Mobile overflow');await page.screenshot({path:'output/playwright/remote-operator-zh-dark-mobile-synthetic.png',fullPage:true});
+ await page.locator('#logout').click();await page.waitForTimeout(700);
+ if(!(await page.locator('.fleet-card.selected .card-state').innerText()).includes('使用中'))throw Error('Logout released reservation');
+ await page.locator('#access-menu').click();await page.locator('#user').selectOption('operator02');await page.locator('#login-submit').click();await page.waitForFunction(()=>document.body.dataset.role==='OPERATOR');await page.waitForTimeout(700);
+ if(!await page.locator('#remote-activate').isDisabled())throw Error('Another operator can claim reserved robot');
+ await page.locator('#logout').click();await page.locator('#access-menu').click();await page.locator('#login-admin-toggle').click();await page.locator('#password').fill('synthetic-only');await page.locator('#login-submit').click();await page.waitForFunction(()=>document.body.dataset.role==='ADMIN');
+ if(!await page.locator('#admin-panel').isVisible()||!await page.locator('.fleet-summary').isVisible())throw Error('Admin panels lost');
+ await page.locator('button[data-release="BB-001"]').click();await page.waitForTimeout(700);if(await page.locator('button[data-release="BB-001"]').count())throw Error('Admin release did not free reservation');
+ await page.setViewportSize({width:1440,height:1100});await page.screenshot({path:'output/playwright/remote-admin-preserved-synthetic.png',fullPage:true});
+ if(errors.length)throw Error(errors.join(';'));
+ return{gallerySwipe:true,proportionalJoystick:true,differentialCurves:true,releaseStops:true,lockUnlock:true,reservationSurvivesLogout:true,otherOperatorBlocked:true,adminPanelsPreserved:true,adminRelease:true,javascriptErrors:errors.length};
+}
+)(page);
+```
+### Page
+- Page URL: http://127.0.0.1:8765/
+- Page Title: BFCS · 机器人集群控制
+### Events
+- New console entries: .playwright-cli/console-2026-11-16T11-53-12-204Z.log#L2

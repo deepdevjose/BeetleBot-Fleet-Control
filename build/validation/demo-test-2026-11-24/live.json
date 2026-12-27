@@ -1,0 +1,73 @@
+{
+  "source": "physical ESP32-S3 gateway",
+  "nonzero_motor_commands_sent": 0,
+  "valid_trials_started": 0,
+  "passed": true,
+  "firmware": "gateway-1.8.0-demo-test",
+  "demo_test_supported": true,
+  "assets_match_prepared_source": {
+    "index.html": "e90b06caa65be16d97c7f43729e227482c79e8a956d829d30fb0f95be00fe4ef",
+    "app.js": "cccffa5dc6e55c400f286d853855912d57edf7e386c00e739a8e974f4c5f6799",
+    "style.css": "8d26b22bb53db4b427722ef866dd3f09663bdfa8e4287b3149e40dfcbc61c6f4",
+    "i18n.js": "119659d83160795b37ccfb72b5ca7bfbeb370c5cfbef7a237ff6580edc3c8ec2"
+  },
+  "operator_actions_rejected": [
+    "ADMIN_REQUIRED",
+    "ADMIN_REQUIRED",
+    "ADMIN_REQUIRED"
+  ],
+  "robots": [
+    {
+      "id": "BB-001",
+      "mac": "",
+      "online": false,
+      "firmware": "",
+      "demo_version": 0,
+      "movement": "UNKNOWN"
+    },
+    {
+      "id": "BB-002",
+      "mac": "",
+      "online": false,
+      "firmware": "",
+      "demo_version": 0,
+      "movement": "UNKNOWN"
+    },
+    {
+      "id": "BB-003",
+      "mac": "",
+      "online": false,
+      "firmware": "",
+      "demo_version": 0,
+      "movement": "UNKNOWN"
+    },
+    {
+      "id": "BB-004",
+      "mac": "",
+      "online": false,
+      "firmware": "",
+      "demo_version": 0,
+      "movement": "UNKNOWN"
+    }
+  ],
+  "health": {
+    "ready": true,
+    "stations": 1,
+    "max_stations": 10,
+    "heap": 167348,
+    "min_heap": 163288,
+    "firmware": "gateway-1.8.0-demo-test",
+    "chip": "ESP32-S3",
+    "reset_reason": 11,
+    "router_stack_bytes": 3852,
+    "auth_stack_bytes": 0,
+    "max_loop_us": 6413,
+    "udp_tx": 0,
+    "udp_invalid": 0,
+    "udp_send_errors": 0,
+    "queue_drops": 0,
+    "retries": 0,
+    "ack_timeouts": 0
+  },
+  "previous_network_restored": true
+}

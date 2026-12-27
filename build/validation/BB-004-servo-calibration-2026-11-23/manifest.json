@@ -1,0 +1,30 @@
+{
+  "robot": "BB-004",
+  "model": "KS5002",
+  "mac": "c0:cd:d6:cb:fb:68",
+  "servo_pin": 4,
+  "automatic_servo_enabled": true,
+  "manual_usb_calibration_enabled": true,
+  "pulse_checks_us": [
+    1500,
+    1510,
+    1500
+  ],
+  "upload_verified": true,
+  "host_firmware_tests": "PASS",
+  "host_network_tests": "PASS",
+  "calibrator_protocol_tests": "PASS",
+  "physical_movement_confirmed": true,
+  "manual_output_at_handoff": true,
+  "calibrator_url": "http://127.0.0.1:8788/",
+  "firmware_sha256": "772d218bf90498519a76770d9e4113dca6f3f26cc3765d079df16fedb008bdda",
+  "physical_confirmation_source": "User confirmed movement and supplied left/center/right pulse measurements",
+  "measured_pulses_us": {
+    "left": 1831,
+    "center": 1430,
+    "right": 1023
+  },
+  "calibration_revision": 2,
+  "measured_upload_verified": true,
+  "measured_boot_center_verified": true
+}

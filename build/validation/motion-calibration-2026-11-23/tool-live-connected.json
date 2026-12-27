@@ -1,0 +1,21 @@
+{
+  "instance": "9c4223bc92165027",
+  "revision": 2,
+  "connected": true,
+  "port": "/dev/ttyUSB1",
+  "reading": {
+    "id": 1,
+    "active": false,
+    "trial": 0,
+    "elapsed_ms": 0,
+    "duration_ms": 0,
+    "left": 0,
+    "right": 0,
+    "mac": "c0:cd:d6:cb:fc:cc",
+    "result": "IDLE"
+  },
+  "running": false,
+  "completed": null,
+  "error": "",
+  "age_ms": 16
+}

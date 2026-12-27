@@ -1,0 +1,3 @@
+/home/deepdevjose/Downloads/BeetleBot_IoT_Fleet/build/neo_test/core/libb64/cdecode.c.o: \
+ /home/deepdevjose/.arduino15/packages/esp32/hardware/esp32/3.3.12/cores/esp32/libb64/cdecode.c \
+ /home/deepdevjose/.arduino15/packages/esp32/hardware/esp32/3.3.12/cores/esp32/libb64/cdecode.h

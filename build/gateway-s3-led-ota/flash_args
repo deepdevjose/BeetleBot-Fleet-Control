@@ -1,0 +1,5 @@
+--flash-mode dio --flash-freq 80m --flash-size 16MB
+0x0 BFCS_Gateway.ino.bootloader.bin
+0x8000 BFCS_Gateway.ino.partitions.bin
+0xe000 boot_app0.bin
+0x10000 BFCS_Gateway.ino.bin

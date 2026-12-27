@@ -1,0 +1,62 @@
+{
+  "robot_firmware": "bfcs-1.5.0-demo",
+  "gateway_firmware": "gateway-1.6.0-demo",
+  "physical_motion_tested": false,
+  "measured_turn_times": "pending",
+  "motor_demo_enabled_by_default": false,
+  "servo_BB004_enabled": false,
+  "artifacts": {
+    "gateway": {
+      "bytes": 1209344,
+      "sha256": "e52ce081151a35beaeb1a6faca0a1122a1de9bafd3e02acecb50f614433e7f44"
+    },
+    "BB-001": {
+      "bytes": 1020544,
+      "sha256": "d486bc2a386eeeb4b527afd7e6b96b287b2fac5a03622e710de0fb921d59a038"
+    },
+    "BB-002": {
+      "bytes": 1020256,
+      "sha256": "24a4557cf4c2dc1532caa9aef93170519f24665dc1a2ced74c1608f9fb8c42d5"
+    },
+    "BB-003": {
+      "bytes": 1020608,
+      "sha256": "14d95a3bf10339c8a66d993e745376626f4faff50e07e0d0455d8df686c6fbb5"
+    },
+    "BB-004": {
+      "bytes": 1020560,
+      "sha256": "f160761c1a966d17b327769f8385a26b39055f765fb50fbc177a0566309c62b3"
+    }
+  },
+  "sources": {
+    "src/fleet/DemoCoordinator.h": "24c8058f5bf7519d94ddaba95f10a7879f0b1bfed33618c64728c7fe07a99c50",
+    "src/fleet/DemoChoreography.h": "385b260554bb6bd5dcfec0ff3d7c6bf47767b40ad2dca693ce6f1f86b33da4fe",
+    "src/fleet/RobotFleetClient.h": "2eb4daa77995ea8ceade06ef78d3b44c20082239ffcf8e15ba21ed43956355c6",
+    "src/fleet/FleetCore.h": "6d7fed6c3beba6a0de6d4062cb9899ab6c0cd698854dccf97e8f90c2079174a0",
+    "src/fleet/WireProtocol.h": "333dfb92ff617e0e08573355551541e0380ff795c5062d6225ac4ae98ccbe300",
+    "src/LightingController.h": "6b7c079f2f274ecc70a56993eff3feeffd5d75d5d374635a651fee4e716a3634",
+    "gateway/BFCS_Gateway/DemoManager.h": "0c66c991988aeed8437c4ba57c7447d1f939b4e532da5d265ff26ccfd52a07f6",
+    "gateway/BFCS_Gateway/CommandRouter.h": "382e69bb8742b0ba4d82b202ea06fbc7cbb5c1376e0b8e3ec95b2137c49c4d8a",
+    "gateway/BFCS_Gateway/WebSocketManager.h": "84138a18337aa3cdce5e02cf8e3ff33dcbd2d1ddcab097722055ca8176d29cf8",
+    "gateway/BFCS_Gateway/FleetTelemetry.h": "d5171a63848850cdb77a3af406e1664b7a083b9e11f0c9a870dcce87add318fb",
+    "gateway/BFCS_Gateway/BFCS_Gateway.ino": "d7ac3405c7c654fd8fe9bf5469ec77c68820cd08b94cf78a7b5377382e4bffa6",
+    "web/index.html": "908caccc54689ec21a2ec2685044fb82adccfc891195636b53c03c022ba97494",
+    "web/style.css": "686b5f3452e7f3dd27fd29f6f26772400811859c7191a77a1e98927d1db2a037",
+    "web/app.js": "1f7075db6ff954ac899a9ced6b7ed7751d0f16b8640e349c012dd4d72d013ac1",
+    "web/i18n.js": "03ffd6d599451081f871127d445129c9f1dc952ce0127adba9ace85f5e6eaedb"
+  },
+  "deployment_verified": {
+    "BB-001": true,
+    "BB-002": true,
+    "BB-003": true,
+    "BB-004": true
+  },
+  "gateway_upload_verified": true,
+  "gateway_live_auth_and_assets_verified": true,
+  "physical_group_test": "pending at user request",
+  "turn_calibration": "pending",
+  "host_ir_tests": "PASS",
+  "host_fleet_tests": "PASS",
+  "host_demo_tests": "PASS",
+  "browser_desktop_and_mobile": "PASS",
+  "visual_preview": "output/playwright/demo-matrices.gif"
+}

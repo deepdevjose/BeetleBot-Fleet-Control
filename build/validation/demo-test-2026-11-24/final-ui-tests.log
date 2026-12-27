@@ -1,0 +1,5 @@
+Demo test UI: single-unit readiness, all real phases, exact MAC/timing payloads, motor-free previews, draft isolation, explicit validated saving, optional cm, bounds, stale identity and active locks passed
+Built-in Demo preset: explicit admin load only, no startup motion, provisional origin preserved and independent measurements retained passed
+Measured Demo import: exact MAC binding, partial merge, absent-angle guard, distinct 45° times, fixed speeds and bounded payload passed
+Demo UI: admin-only controls, four-robot readiness, calibration, replacement MAC isolation and visual-only request passed
+Product UI: toggles/pending cancellation, bounded color queue, busy retry, malformed frames, pointer failure, socket/backpressure, Drive timeout/retry and gateway restart passed

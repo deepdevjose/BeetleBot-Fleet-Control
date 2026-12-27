@@ -1,0 +1,142 @@
+SERVO CENTER 1500
+[SERVO] Command accepted.
+[SERVO] center=1500 current=1500 direction=1 output=1 saved=0 settled=1
+
+SERVO STATUS
+[SERVO] center=1500 current=1500 direction=1 output=1 saved=0 settled=1
+
+SERVO CENTER 1600
+[SERVO] Command accepted.
+[SERVO] center=1600 current=1500 direction=1 output=1 saved=0 settled=0
+
+SERVO STATUS
+[SERVO] center=1600 current=1600 direction=1 output=1 saved=0 settled=1
+
+SERVO DIR -1
+[SERVO] Command accepted.
+[SERVO] center=1600 current=1600 direction=-1 output=1 saved=0 settled=1
+
+SERVO CENTER 1400
+[SERVO] Command accepted.
+[SERVO] center=1400 current=1600 direction=-1 output=1 saved=0 settled=0
+
+SERVO STATUS
+[SERVO] center=1400 current=1400 direction=-1 output=1 saved=0 settled=1
+
+SERVO CENTER 1200
+[SERVO] Command accepted.
+[SERVO] center=1200 current=1400 direction=-1 output=1 saved=0 settled=0
+
+SERVO STATUS
+[SERVO] center=1200 current=1200 direction=-1 output=1 saved=0 settled=1
+
+SERVO CENTER 1000
+[SERVO] Command accepted.
+[SERVO] center=1000 current=1200 direction=-1 output=1 saved=0 settled=0
+
+SERVO STATUS
+[SERVO] center=1000 current=1000 direction=-1 output=1 saved=0 settled=1
+
+SERVO CENTER 850
+[SERVO] Command accepted.
+[SERVO] center=850 current=1000 direction=-1 output=1 saved=0 settled=0
+
+SERVO STATUS
+[SERVO] center=850 current=850 direction=-1 output=1 saved=0 settled=1
+
+SERVO CENTER 833
+[SERVO] Command accepted.
+[SERVO] center=833 current=850 direction=-1 output=1 saved=0 settled=0
+
+SERVO STATUS
+[SERVO] center=833 current=833 direction=-1 output=1 saved=0 settled=1
+
+SERVO CENTER 1500
+[SERVO] Command accepted.
+[SERVO] center=1500 current=833 direction=-1 output=1 saved=0 settled=0
+
+SERVO STATUS
+[SERVO] center=1500 current=1500 direction=-1 output=1 saved=0 settled=1
+
+SERVO OFF
+[SERVO] Command accepted.
+[SERVO] center=1500 current=1500 direction=-1 output=0 saved=0 settled=1
+
+SERVO STATUS
+[SERVO] center=1500 current=1500 direction=1 output=0 saved=0 settled=1
+
+SERVO PULSE 700
+[SERVO] Command accepted.
+[SERVO] center=1500 current=1500 direction=1 output=1 saved=0 settled=0
+
+SERVO STATUS
+[SERVO] center=1500 current=700 direction=1 output=1 saved=0 settled=0
+
+SERVO PULSE 770
+[SERVO] Command accepted.
+[SERVO] center=1500 current=700 direction=1 output=1 saved=0 settled=0
+
+SERVO STATUS
+[SERVO] center=1500 current=770 direction=1 output=1 saved=0 settled=0
+
+SERVO PULSE 805
+[SERVO] Command accepted.
+[SERVO] center=1500 current=770 direction=1 output=1 saved=0 settled=0
+
+SERVO STATUS
+[SERVO] center=1500 current=805 direction=1 output=1 saved=0 settled=0
+
+SERVO PULSE 820
+[SERVO] Command accepted.
+[SERVO] center=1500 current=805 direction=1 output=1 saved=0 settled=0
+
+SERVO STATUS
+[SERVO] center=1500 current=820 direction=1 output=1 saved=0 settled=0
+
+SERVO PULSE 827
+[SERVO] Command accepted.
+[SERVO] center=1500 current=820 direction=1 output=1 saved=0 settled=0
+
+SERVO STATUS
+[SERVO] center=1500 current=827 direction=1 output=1 saved=0 settled=0
+
+SERVO POS -30
+[SERVO] Command accepted.
+[SERVO] center=1205 current=1205 direction=-1 output=1 saved=1 settled=0 limit=30 left=1995 right=500
+
+SERVO POS 0
+[SERVO] Command accepted.
+[SERVO] center=1205 current=1538 direction=-1 output=1 saved=1 settled=0 limit=30 left=1995 right=500
+
+SERVO POS 30
+[SERVO] Command accepted.
+[SERVO] center=1205 current=1205 direction=-1 output=1 saved=1 settled=0 limit=30 left=1995 right=500
+
+SERVO POS 0
+[SERVO] Command accepted.
+[SERVO] center=1205 current=872 direction=-1 output=1 saved=1 settled=0 limit=30 left=1995 right=500
+
+SERVO POS 0
+[SERVO] Command accepted.
+[SERVO] center=1205 current=1205 direction=-1 output=1 saved=1 settled=1 limit=30 left=1995 right=500
+
+SERVO POS -30
+[SERVO] Command accepted.
+[SERVO] center=1205 current=1205 direction=-1 output=1 saved=1 settled=0 limit=30 left=1995 right=500
+
+SERVO POS 0
+[SERVO] Command accepted.
+[SERVO] center=1205 current=1538 direction=-1 output=1 saved=1 settled=0 limit=30 left=1995 right=500
+
+SERVO POS 30
+[SERVO] Command accepted.
+[SERVO] center=1205 current=1205 direction=-1 output=1 saved=1 settled=0 limit=30 left=1995 right=500
+
+SERVO POS 0
+[SERVO] Command accepted.
+[SERVO] center=1205 current=872 direction=-1 output=1 saved=1 settled=0 limit=30 left=1995 right=500
+
+SERVO POS 0
+[SERVO] Command accepted.
+[SERVO] center=1205 current=1205 direction=-1 output=1 saved=1 settled=1 limit=30 left=1995 right=500
+

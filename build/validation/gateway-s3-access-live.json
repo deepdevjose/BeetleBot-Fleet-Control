@@ -1,0 +1,62 @@
+{
+  "source": "real ESP32 HTTP/WS",
+  "motor_commands_sent": 0,
+  "checks": {
+    "public_dashboard": {
+      "status": 200,
+      "robots": 4,
+      "private_session_data": false
+    },
+    "unauthenticated_control_rejected": true,
+    "admin_login": {
+      "status": 200,
+      "body": {
+        "authenticated": true,
+        "user": "admin",
+        "role": "ADMIN",
+        "session_id": 0,
+        "server_ms": 13747
+      },
+      "elapsed_ms": 148
+    },
+    "automatic_session_ms": 25,
+    "distinct_browser_sessions": true,
+    "same_browser_retains_session": true,
+    "live_socket_replacement_close_code": 4001,
+    "active_connection_replaced_without_cookie_reset": true,
+    "visitor_cannot_manage_access": true,
+    "block_rejects_cookie_and_stops_ws": true,
+    "unblock_restores_browser_access": true,
+    "wrong_admin_password_rejected": true,
+    "heartbeat_timeout_allows_same_cookie_reconnection": true,
+    "old_socket_close_preserves_reconnected_session": true,
+    "websocket_frames": {
+      "admin": {
+        "PONG": 60,
+        "FLEET": 12,
+        "AUTH_OK": 1
+      },
+      "visitor": {
+        "PONG": 13,
+        "FLEET": 3,
+        "AUTH_OK": 1
+      },
+      "second": {
+        "PONG": 59,
+        "FLEET": 12,
+        "AUTH_OK": 1
+      },
+      "replacement": {
+        "PONG": 8,
+        "FLEET": 1,
+        "AUTH_OK": 1
+      },
+      "recovered": {
+        "PONG": 10,
+        "FLEET": 2,
+        "AUTH_OK": 1
+      }
+    }
+  },
+  "pass": true
+}

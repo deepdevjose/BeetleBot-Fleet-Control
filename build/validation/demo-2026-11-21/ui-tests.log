@@ -1,0 +1,3 @@
+Demo UI: admin-only controls, four-robot readiness, calibration, replacement MAC isolation and visual-only request passed
+Product UI: toggles/pending cancellation, bounded color queue, busy retry, malformed frames, pointer failure, socket/backpressure, Drive timeout/retry and gateway restart passed
+I18n: 3 languages, static catalog coverage, dynamic placeholders, translated states, local preference persistence, OS defaults and blocked storage passed

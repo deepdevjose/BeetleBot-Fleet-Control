@@ -1,0 +1,42 @@
+{
+  "gateway": "gateway-1.7.0-calibration",
+  "robot": "bfcs-1.6.0-motion",
+  "uploaded_and_verified": [
+    "gateway",
+    "BB-001"
+  ],
+  "remaining_robot_uploads": [
+    "BB-002",
+    "BB-003",
+    "BB-004"
+  ],
+  "physical_trials_run_by_assistant": 0,
+  "physical_measurements": "pending user measurements in calibration tool",
+  "ap_historical_failure_cause_confirmed": false,
+  "readonly_ap_baseline_passed": true,
+  "tool_url": "http://127.0.0.1:8790/",
+  "tool_pty_tests": 9,
+  "test_suites": "PASS: IR, motion console, fleet/watchdog, measured Demo, UI import, i18n, tools",
+  "artifacts": {
+    "gateway": {
+      "bytes": 1214240,
+      "sha256": "209c792c5567ce0be7ba74835aba7813b9dac813d3f0b3afbaf2bf87d4967dc6"
+    },
+    "BB-001": {
+      "bytes": 1021936,
+      "sha256": "095ba3a1e7401f74cded5a8c322eabbc71706b937a178db890a7ce67c2e29cfe"
+    },
+    "BB-002": {
+      "bytes": 1022016,
+      "sha256": "c152af90c477dfc30db00e8a4d6c877ca9b9aeea4d3baf64065b5390b76de513"
+    },
+    "BB-003": {
+      "bytes": 1022032,
+      "sha256": "172d1df0668158d470fa00706cc5257860b268be4b3be2323dd56ca40e737535"
+    },
+    "BB-004": {
+      "bytes": 1022352,
+      "sha256": "9682d7c815a3294b01dc1f09bd0ab35a3520bf019212bfc8e1d0cda184f26858"
+    }
+  }
+}

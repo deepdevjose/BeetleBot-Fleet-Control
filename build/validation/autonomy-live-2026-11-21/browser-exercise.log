@@ -1,0 +1,62 @@
+### Result
+[{"running":{"mode":"FOLLOW","started":828.5},"control":true,"robot":{"id":"BB-001","online":true,"controllable":true,"owner":"device-4","locked":false,"differential":true,"stop_pending":false,"modes":15,"effects":16383,"mode":"FOLLOW","servo_limit":30,"midi_received":0,"midi_count":0,"midi_playing":false,"sensors":{"ready":true,"distance_cm":null,"line_left":true,"line_right":true,"light_left":3175,"light_right":3310,"servo_deg":0,"servo_settled":true},"ir_code":0,"assigned_at_ms":2582475,"last_seen_ms":2584427,"age_ms":48,"movement":"AUTO","routine":0,"routines":63,"profile":"KS5002-v1","firmware":"bfcs-1.3.0-midi","ack_rtt_ms":10,"ack_sequence":144,"rx":8555,"sequence_gaps":0,"heap":197112,"min_heap":192848,"stack_free_bytes":3440,"watchdog_stops":0},"trace":[{"at":828.6000000005588,"action":"MODE","mode":"FOLLOW"},{"at":868.6000000005588,"action":"LEASE"},{"at":968.7000000001863,"action":"LEASE"},{"at":1068.6000000005588,"action":"LEASE"},{"at":1168.800000000745,"action":"LEASE"},{"at":1268.7000000001863,"action":"LEASE"},{"at":1368.6000000005588,"action":"LEASE"},{"at":1468.7000000001863,"action":"LEASE"},{"at":1568.6000000005588,"action":"LEASE"},{"at":1668.7000000001863,"action":"LEASE"},{"at":1768.7000000001863,"action":"LEASE"},{"at":1868.7000000001863,"action":"LEASE"},{"at":1968.800000000745,"action":"LEASE"},{"at":2068.800000000745,"action":"LEASE"},{"at":2168.7000000001863,"action":"LEASE"},{"at":2268.800000000745,"action":"LEASE"},{"at":2368.800000000745,"action":"LEASE"},{"at":2468.7000000001863,"action":"LEASE"},{"at":2568.7000000001863,"action":"LEASE"},{"at":2668.7000000001863,"action":"LEASE"},{"at":2768.600000000559,"action":"LEASE"},{"at":2868.7000000001863,"action":"LEASE"},{"at":2968.7000000001863,"action":"LEASE"}]},{"running":{"mode":"AVOID","started":3512.5},"control":true,"robot":{"id":"BB-001","online":true,"controllable":true,"owner":"device-4","locked":false,"differential":true,"stop_pending":false,"modes":15,"effects":16383,"mode":"AVOID","servo_limit":30,"midi_received":0,"midi_count":0,"midi_playing":false,"sensors":{"ready":true,"distance_cm":80,"line_left":true,"line_right":true,"light_left":3171,"light_right":3314,"servo_deg":0,"servo_settled":true},"ir_code":0,"assigned_at_ms":2582475,"last_seen_ms":2587338,"age_ms":10,"movement":"AUTO","routine":0,"routines":63,"profile":"KS5002-v1","firmware":"bfcs-1.3.0-midi","ack_rtt_ms":14,"ack_sequence":171,"rx":8614,"sequence_gaps":0,"heap":197112,"min_heap":192848,"stack_free_bytes":3440,"watchdog_stops":0},"trace":[{"at":828.6000000005588,"action":"MODE","mode":"FOLLOW"},{"at":868.6000000005588,"action":"LEASE"},{"at":968.7000000001863,"action":"LEASE"},{"at":1068.6000000005588,"action":"LEASE"},{"at":1168.800000000745,"action":"LEASE"},{"at":1268.7000000001863,"action":"LEASE"},{"at":1368.6000000005588,"action":"LEASE"},{"at":1468.7000000001863,"action":"LEASE"},{"at":1568.6000000005588,"action":"LEASE"},{"at":1668.7000000001863,"action":"LEASE"},{"at":1768.7000000001863,"action":"LEASE"},{"at":1868.7000000001863,"action":"LEASE"},{"at":1968.800000000745,"action":"LEASE"},{"at":2068.800000000745,"action":"LEASE"},{"at":2168.7000000001863,"action":"LEASE"},{"at":2268.800000000745,"action":"LEASE"},{"at":2368.800000000745,"action":"LEASE"},{"at":2468.7000000001863,"action":"LEASE"},{"at":2568.7000000001863,"action":"LEASE"},{"at":2668.7000000001863,"action":"LEASE"},{"at":2768.600000000559,"action":"LEASE"},{"at":2868.7000000001863,"action":"LEASE"},{"at":2968.7000000001863,"action":"LEASE"},{"at":3068.600000000559,"action":"LEASE"},{"at":3079.7000000001863,"action":"STOP"},{"at":3512.5,"action":"MODE","mode":"AVOID"},{"at":3568.600000000559,"action":"LEASE"},{"at":3668.600000000559,"action":"LEASE"},{"at":3768.7000000001863,"action":"LEASE"},{"at":3868.600000000559,"action":"LEASE"},{"at":3968.7000000001863,"action":"LEASE"},{"at":4068.7000000001863,"action":"LEASE"},{"at":4168.700000000186,"action":"LEASE"},{"at":4268.700000000186,"action":"LEASE"},{"at":4368.800000000745,"action":"LEASE"},{"at":4468.800000000745,"action":"LEASE"},{"at":4568.800000000745,"action":"LEASE"},{"at":4668.700000000186,"action":"LEASE"},{"at":4768.700000000186,"action":"LEASE"},{"at":4868.700000000186,"action":"LEASE"},{"at":4968.700000000186,"action":"LEASE"},{"at":5068.700000000186,"action":"LEASE"},{"at":5168.700000000186,"action":"LEASE"},{"at":5268.800000000745,"action":"LEASE"},{"at":5368.800000000745,"action":"LEASE"},{"at":5468.700000000186,"action":"LEASE"},{"at":5568.700000000186,"action":"LEASE"},{"at":5668.700000000186,"action":"LEASE"}]}]
+### Ran Playwright code
+```js
+await (async page => {
+    await page.evaluate(() => {
+        window.autonomyTrace = [];
+        const send = WebSocket.prototype.send;
+        WebSocket.prototype.send = function(raw) {
+            try {
+                const d = JSON.parse(raw);
+                if(['MODE','STOP','LEASE','RELEASE'].includes(d.action))
+                    window.autonomyTrace.push({at:performance.now(), action:d.action, mode:d.mode});
+            } catch {}
+            return send.call(this, raw);
+        };
+    });
+    // Reconnect after the workstation returns from its normal Wi-Fi network.
+    await page.reload();
+    await page.getByRole('button', {name:'Drive BB-001'}).click();
+    await page.waitForFunction(() => document.body.dataset.view === 'control');
+    await page.evaluate(() => {
+        window.autonomyTrace = [];
+        const send = WebSocket.prototype.send;
+        WebSocket.prototype.send = function(raw) {
+            try {
+                const d = JSON.parse(raw);
+                if(['MODE','STOP','LEASE','RELEASE'].includes(d.action))
+                    window.autonomyTrace.push({at:performance.now(),action:d.action,mode:d.mode});
+            } catch {}
+            return send.call(this,raw);
+        };
+    });
+    const checks = [];
+    try {
+        for(const [label, mode] of [
+            ['Follow an object Keep a distance from the object ahead.', 'FOLLOW'],
+            ['Avoid obstacles Look for a clear path.', 'AVOID']
+        ]) {
+            await page.getByRole('button', {name:label, exact:true}).click();
+            await page.waitForTimeout(2200);
+            checks.push(await page.evaluate(() => ({running, control:hasControl(),
+                robot:fleet.robots.find(r=>r.id==='BB-001'),trace:window.autonomyTrace})));
+            if(checks.at(-1).robot.mode !== mode) throw Error('Mode did not persist: '+mode);
+            await page.getByRole('button', {name:'Stop', exact:true}).first().click();
+            await page.waitForTimeout(400);
+        }
+        await page.screenshot({path:'output/playwright/autonomy-live-desktop.png', fullPage:true});
+        return checks;
+    } finally {
+        const stop = page.getByRole('button', {name:'Stop', exact:true}).first();
+        if(await stop.isEnabled()) await stop.click();
+        await page.getByRole('button', {name:'Finish driving', exact:true}).first().click();
+    }
+}
+)(page);
+```
+### Page
+- Page URL: http://192.168.4.1/#
+- Page Title: BFCS · Fleet Control
+### Events
+- New console entries: .playwright-cli/console-2026-11-21T07-34-46-986Z.log#L6-L8

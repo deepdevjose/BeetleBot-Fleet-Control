@@ -1,0 +1,11 @@
+{
+  "status": "compiled; USB deployment pending",
+  "gateway_firmware_sha256": "b577e7959ce10cfd8e2290de858fe8f0a71965f07533cb5e8d397f68c5bff95a",
+  "last_verified_deployed_sha256": "925787f5176ee65edf9f3ab075a86d99bf5f921d36ba9d1f874319afa0657673",
+  "source_sha256": {
+    "web/app.js": "a6e3427cddc5a00be11040e9ccdc0f3df3851d14fbd77292cabd27bbde4662f8",
+    "gateway/BFCS_Gateway/AuthenticationManager.h": "10f3c979238ce6e545fb82fe38fcabcd06e234c93e2b8a4f6de227aec4f8f841",
+    "gateway/BFCS_Gateway/WebServerManager.h": "b249f0dba1c02bbc1f8f2b286ce81c26742bd30163d774cdc2e0ef802f4c0993",
+    "gateway/BFCS_Gateway/WebAssets.h": "64de7caaa3d4ec8797f5f660a57fe03f3f427c4e2e690369173df88c66771b48"
+  }
+}

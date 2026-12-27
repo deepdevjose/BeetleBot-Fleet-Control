@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-21",
+  "timezone": "Asia/Shanghai",
+  "release": {
+    "gateway": "gateway-1.5.0-product",
+    "robot": "bfcs-1.4.0-product"
+  },
+  "changes": {
+    "retired_modes": [
+      "AVOID",
+      "FOLLOW"
+    ],
+    "remaining_modes": [
+      "LINE",
+      "LIGHT"
+    ],
+    "separate_tabs": true,
+    "automatic_and_scene_toggles": true,
+    "direct_color_wheel": true,
+    "added_lighting_programs": 6,
+    "added_sound_presets": 9,
+    "coalesced_effect_queue": true,
+    "bounded_activation_and_drive_recovery": true
+  },
+  "validation": {
+    "host_fleet": "PASS IDs1-4; final targeted product UI, ownership and translations PASS",
+    "host_original_firmware": "PASS IDs1-4",
+    "compiled": [
+      "gateway",
+      "BB-001",
+      "BB-002",
+      "BB-003",
+      "BB-004"
+    ],
+    "uploaded_and_hash_verified": [
+      "gateway",
+      "BB-001"
+    ],
+    "synthetic_browser": {
+      "synthetic": true,
+      "combinations": 72,
+      "toggles": true,
+      "colorGestureCommands": 8,
+      "colorAutoApply": true,
+      "sounds": 9,
+      "removedObjectModes": true,
+      "errors": []
+    },
+    "synthetic_touch": {
+      "synthetic": true,
+      "touchPoints": 1,
+      "colorTaps": 3,
+      "joystickTapReleases": 3
+    },
+    "physical_web": {
+      "joystickRelease": true,
+      "modeToggle": true,
+      "sceneToggle": true,
+      "colorGestureCommands": 5,
+      "animations": 6,
+      "soundCommands": [
+        2,
+        4
+      ],
+      "driveReentries": 3
+    },
+    "physical_browser_errors": [],
+    "physical_new_ack_timeouts": 0,
+    "physical_new_queue_drops": 0,
+    "physical_new_motor_watchdog_stops": 0,
+    "user_confirmed_rgb_and_sound": true,
+    "other_robots_uploaded": false,
+    "floor_line_and_light_tracking": "not validated",
+    "motor_rotation_feedback": "motor PWM captured; no encoder-based motion measurement",
+    "final_served_assets_sha256": {
+      "web/index.html": "8172fd388653ed64c23f8102b489e894df25edb2f316a4d27109528c747549f8",
+      "web/app.js": "024f6c2ff12c4113bfbf3cdcd3ba631b6d65f7151af5398c0e00dabdaa69c8bb",
+      "web/style.css": "a0cfaa15f1efca1ba7cf5f283cc80a50f09aade8bf4e664b846d6fa9f11af437",
+      "web/i18n.js": "71a35b0c540cf6c1b461c6c03f7f0e4a74984a8ea067c66888c9249c38792d24",
+      "web/midi.js": "98b3cac489999f363fc13fe6c1af41fd83612dc8a5d4c79ec168063064dd638e",
+      "web/assets/music/thriller.mid": "23dea848baac885122b49896e5caa9846fa81dc11f00dd9a8dd9b8e0f1cc660a"
+    },
+    "final_confirmed_automatic_lease": {
+      "allowLease": true,
+      "mode": "LIGHT",
+      "watchdog": 0
+    },
+    "final_toggle_off": true
+  },
+  "source_sha256": {
+    "web/index.html": "8172fd388653ed64c23f8102b489e894df25edb2f316a4d27109528c747549f8",
+    "web/app.js": "024f6c2ff12c4113bfbf3cdcd3ba631b6d65f7151af5398c0e00dabdaa69c8bb",
+    "web/style.css": "a0cfaa15f1efca1ba7cf5f283cc80a50f09aade8bf4e664b846d6fa9f11af437",
+    "web/i18n.js": "71a35b0c540cf6c1b461c6c03f7f0e4a74984a8ea067c66888c9249c38792d24",
+    "RobotConfig.h": "8ce8598d74107396c25d9a5374665785c74fb9919a43ded2e60497dfd239c67f",
+    "src/RobotFunctions.h": "31f0e12ab4b05ecfe2346dc608767b36c09ba6afafc744f3824ae3b8ad897b69",
+    "src/LightingController.h": "e70498bede802aad24eed1d36cff5d0bacd3bd1cc9ba4aa080b70e28bfc0b47e",
+    "src/SoundPlayer.h": "35ec61ea52ca8037be5d8f1b6b877f56cd87e5d9e7bda7df95f4defbaaef0e5c",
+    "src/fleet/RobotFeatures.h": "1d73d6bdb4e3c9abaa30aa5d395c2e4c0a4fa181825e53db3f854899f0d41e60",
+    "src/fleet/FleetCore.h": "00008b44b63756d7177648650fe41ab2cff184038b9163baccfe60d8964907ea",
+    "src/fleet/RobotFleetClient.h": "3b97f3844e7b4dc47f18fbbdac0660da14bfb531d6d92fbc7c0d1d15f5e90e81",
+    "gateway/BFCS_Gateway/CommandRouter.h": "e214d538f9b1771d634aca80cd292146e10292d77a100fd037f580d485c35e07",
+    "gateway/BFCS_Gateway/FleetTelemetry.h": "da9741dcda6b502897a43725df4a4570c77d5adbea59d9f9fe3f399812a5557b",
+    "gateway/BFCS_Gateway/WebAssets.h": "70e1e916805df198247993495b36c71b93d71d0f782bb21fbe43f4636e8c4fb0",
+    "tests/product_effects_test.cpp": "c1c3081e11cc6788e1b8ccc329b965d4bc8bf50f5e02f0cc7d8f6a6605f9ce20",
+    "tests/product_ui_test.cjs": "449eccaa286a46500c0ea1b975dda7d0b111da6eb96a6ae6da3a22ee77b0c435",
+    "tests/robot_functions_test.cpp": "d70c84a9a4448125271649ce9459c64112f7d80bd27125cbc40b296c6fc9a266",
+    "tests/autonomy_regression_test.cpp": "b263bb3e085c6a4cc4e4bd631f867a206e8cf688cf8413a8c7eece1e8da1b23c",
+    "tests/wire_protocol_test.cpp": "526927811af623876ecfb8625c1727c0b83db2218a1194c44a40f7e84f0a7150",
+    "tests/fakes/Adafruit_NeoPixel.h": "9452a7f7face8065623f9c98027be3be2ed45006e51287aab10d190877004fc1",
+    "tests/mock_gateway.py": "9ade70d2a95213bf5da3ba65543e1767211cfa7ecbd6a5dd745e3a603468f894",
+    "tests/run_fleet_tests.sh": "4687c1db1d0ae657470216f5caafcae3b9b567da4fe16cd72138e16dd2e3d4a3"
+  },
+  "firmware_sha256": {
+    "gateway": "0a110b7beffab8116d4de05dc9ea7915db401b22bec4599a4405290882d6627e",
+    "BB-001": "55f77414f05eec320d0d878f1eafa67150c299fe3105ef205ebbfbb39b348de8",
+    "BB-002": "6f7079545b94b63cd675b28335fcbe7f65d59a8cb3eb8c8d7973dc1ae9c7e473",
+    "BB-003": "a6340fa50ab289cd8788ad4dea446d7a73c71fc42148cd54f1b7fbbb20f1bb7a",
+    "BB-004": "861b30c5a200fe4ff5c4f0a85e6dd4172a087c47da80c19495892622c86e8acf"
+  },
+  "cleanup": {
+    "physical_test_session_released": true,
+    "previous_wifi_restored": "XJTLU",
+    "temporary_wifi_profiles_deleted": true
+  }
+}

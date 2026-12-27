@@ -1,0 +1,11 @@
+{
+  "robot": "BB-001",
+  "mac": "c0:cd:d6:cb:fc:cc",
+  "startup_symbol": "I",
+  "policy": "Always use I at startup, regardless of saved symbol",
+  "upload_hash_verified": true,
+  "reset_checks_passed": 2,
+  "host_tests_passed": true,
+  "physical_display_visually_verified": false,
+  "firmware_sha256": "cbf927bdde646754338f924f4c0a0da5a5cb356bcfdf6f9e2e25084791e7b500"
+}

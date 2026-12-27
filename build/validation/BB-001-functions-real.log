@@ -1,0 +1,694 @@
+{
+  "motor_test_requested": true,
+  "wheels_raised_confirmed_by_user": true,
+  "samples": [
+    {
+      "stage": "SERVO_0",
+      "elapsed_ms": 783,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3234,
+        "light_right": 3359,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 5
+    },
+    {
+      "stage": "SERVO_0",
+      "elapsed_ms": 1270,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3233,
+        "light_right": 3359,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 5
+    },
+    {
+      "stage": "SERVO_25",
+      "elapsed_ms": 1786,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3219,
+        "light_right": 3322,
+        "servo_deg": 4
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 6
+    },
+    {
+      "stage": "SERVO_25",
+      "elapsed_ms": 2287,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3231,
+        "light_right": 3354,
+        "servo_deg": 16
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 6
+    },
+    {
+      "stage": "SERVO_25",
+      "elapsed_ms": 2799,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3233,
+        "light_right": 3354,
+        "servo_deg": 25
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 6
+    },
+    {
+      "stage": "SERVO_-25",
+      "elapsed_ms": 3263,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3233,
+        "light_right": 3357,
+        "servo_deg": 17
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 7
+    },
+    {
+      "stage": "SERVO_-25",
+      "elapsed_ms": 3750,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3234,
+        "light_right": 3399,
+        "servo_deg": 5
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 7
+    },
+    {
+      "stage": "SERVO_-25",
+      "elapsed_ms": 4339,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3237,
+        "light_right": 3357,
+        "servo_deg": -7
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 7
+    },
+    {
+      "stage": "SERVO_0",
+      "elapsed_ms": 4810,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3225,
+        "light_right": 3350,
+        "servo_deg": -17
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 8
+    },
+    {
+      "stage": "SERVO_0",
+      "elapsed_ms": 5277,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3229,
+        "light_right": 3350,
+        "servo_deg": -5
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 8
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 5757,
+      "mode": "LIGHT",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3234,
+        "light_right": 3355,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 10
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 6315,
+      "mode": "LIGHT",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3207,
+        "light_right": 3355,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 15
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 6756,
+      "mode": "LIGHT",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3194,
+        "light_right": 3351,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 19
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 7459,
+      "mode": "LIGHT",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3152,
+        "light_right": 3322,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 24
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 7752,
+      "mode": "LIGHT",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3120,
+        "light_right": 3312,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 29
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 8315,
+      "mode": "LIGHT",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3089,
+        "light_right": 3263,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 34
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 8772,
+      "mode": "LIGHT",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3068,
+        "light_right": 3231,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 39
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 9309,
+      "mode": "LIGHT",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3025,
+        "light_right": 3189,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 44
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 9764,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3101,
+        "light_right": 3245,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 50
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 10344,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3129,
+        "light_right": 3312,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 50
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 10803,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3052,
+        "light_right": 3265,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 55
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 11256,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3214,
+        "light_right": 3395,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 60
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 11787,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3210,
+        "light_right": 3398,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 65
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 12274,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3225,
+        "light_right": 3395,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 70
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 12767,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3083,
+        "light_right": 3299,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 75
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 13253,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3024,
+        "light_right": 3143,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 80
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 13755,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3024,
+        "light_right": 3139,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 85
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 14284,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3040,
+        "light_right": 3162,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 90
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 14768,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3056,
+        "light_right": 3189,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 95
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 15263,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3091,
+        "light_right": 3301,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 99
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 15779,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3121,
+        "light_right": 3328,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 105
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 16273,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3125,
+        "light_right": 3347,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 110
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 16761,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3141,
+        "light_right": 3344,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 114
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 17260,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3147,
+        "light_right": 3329,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 119
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 17765,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3141,
+        "light_right": 3344,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 124
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 18262,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3143,
+        "light_right": 3349,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 129
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 18775,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 3143,
+        "light_right": 3344,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 132
+    }
+  ],
+  "results": [
+    {
+      "stage": "CONNECT",
+      "action": "CLAIM",
+      "result": "OK"
+    },
+    {
+      "stage": "SERVO_0",
+      "action": "EFFECT",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "SERVO_25",
+      "action": "EFFECT",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "SERVO_-25",
+      "action": "EFFECT",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "SERVO_0",
+      "action": "EFFECT",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "LIGHT",
+      "action": "MODE",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "LIGHT",
+      "action": "STOP",
+      "result": "STOP_REQUESTED"
+    },
+    {
+      "stage": "LINE",
+      "action": "MODE",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "LINE",
+      "action": "STOP",
+      "result": "STOP_REQUESTED"
+    },
+    {
+      "stage": "LINE",
+      "action": "STOP",
+      "result": "STOP_REQUESTED"
+    },
+    {
+      "stage": "LINE",
+      "action": "RELEASE",
+      "result": "STOP_REQUESTED"
+    }
+  ],
+  "commands_completed": true,
+  "previous_network_restored": true
+}

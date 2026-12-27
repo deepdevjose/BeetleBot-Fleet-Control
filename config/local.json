@@ -1,0 +1,41 @@
+{
+  "ssid": "BeetleBot-Fleet",
+  "wifi_password": "",
+  "channel": 6,
+  "accounts": [
+    {
+      "name": "admin",
+      "salt": "95a4b3c5212cd4641de12fb70cb829d3",
+      "hash": "06d4123bccf9b2ae9333c67a385bf63868e76cecaec178930507400c0e5d25b5"
+    }
+  ],
+  "robots": [
+    {
+      "id": "BB-001",
+      "profile": "KS5002-v1",
+      "mac": "",
+      "key": "36bed4d1e4a0759728379b6f17a86e2884d5d2a4a06a4dfc320df848b2131e20"
+    },
+    {
+      "id": "BB-002",
+      "profile": "KE3059-v1",
+      "mac": "",
+      "key": "9a6edc45e8e61025c04fa4515697c18e6e761ddca27fd7bd1b4e340dd9aa32a3"
+    },
+    {
+      "id": "BB-003",
+      "profile": "KE3059-v1",
+      "mac": "",
+      "key": "b5fcc66ab8e511562375142c362ddf438d05de3fb28a7984dd468bd777deaccb"
+    },
+    {
+      "id": "BB-004",
+      "profile": "KS5002-v1",
+      "mac": "",
+      "key": "fb31719bbff7e59e1d7b0e99947033eb4aed3e7b16af5b2e2185c911dad85df4",
+      "servo_enabled": true
+    }
+  ],
+  "kdf_iterations": 1000,
+  "wifi_security": "open"
+}

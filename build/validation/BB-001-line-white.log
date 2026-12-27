@@ -1,0 +1,286 @@
+{
+  "motor_commands_sent": 0,
+  "mac": "c0:cd:d6:cb:fc:cc",
+  "samples": [
+    {
+      "online": true,
+      "owner": "",
+      "locked": false,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "age_ms": 57,
+      "sensors": {
+        "ready": true,
+        "distance_cm": 25,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 2877,
+        "light_right": 3183,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1,
+      "ack_rtt_ms": 10
+    },
+    {
+      "online": true,
+      "owner": "",
+      "locked": false,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "age_ms": 67,
+      "sensors": {
+        "ready": true,
+        "distance_cm": 26,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 2880,
+        "light_right": 3184,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1,
+      "ack_rtt_ms": 10
+    },
+    {
+      "online": true,
+      "owner": "",
+      "locked": false,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "age_ms": 79,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 2880,
+        "light_right": 3129,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1,
+      "ack_rtt_ms": 10
+    },
+    {
+      "online": true,
+      "owner": "",
+      "locked": false,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "age_ms": 35,
+      "sensors": {
+        "ready": true,
+        "distance_cm": 26,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 2878,
+        "light_right": 3183,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1,
+      "ack_rtt_ms": 10
+    },
+    {
+      "online": true,
+      "owner": "",
+      "locked": false,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "age_ms": 14,
+      "sensors": {
+        "ready": true,
+        "distance_cm": 24,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 2875,
+        "light_right": 3181,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1,
+      "ack_rtt_ms": 10
+    },
+    {
+      "online": true,
+      "owner": "",
+      "locked": false,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "age_ms": 52,
+      "sensors": {
+        "ready": true,
+        "distance_cm": 24,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 2877,
+        "light_right": 3150,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1,
+      "ack_rtt_ms": 10
+    },
+    {
+      "online": true,
+      "owner": "",
+      "locked": false,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "age_ms": 90,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 2871,
+        "light_right": 3178,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1,
+      "ack_rtt_ms": 10
+    },
+    {
+      "online": true,
+      "owner": "",
+      "locked": false,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "age_ms": 4,
+      "sensors": {
+        "ready": true,
+        "distance_cm": 24,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 2874,
+        "light_right": 3177,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1,
+      "ack_rtt_ms": 10
+    },
+    {
+      "online": true,
+      "owner": "",
+      "locked": false,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "age_ms": 94,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 2873,
+        "light_right": 3181,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1,
+      "ack_rtt_ms": 10
+    },
+    {
+      "online": true,
+      "owner": "",
+      "locked": false,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "age_ms": 17,
+      "sensors": {
+        "ready": true,
+        "distance_cm": 25,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 2867,
+        "light_right": 3156,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1,
+      "ack_rtt_ms": 10
+    },
+    {
+      "online": true,
+      "owner": "",
+      "locked": false,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "age_ms": 65,
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 2866,
+        "light_right": 3173,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1,
+      "ack_rtt_ms": 10
+    },
+    {
+      "online": true,
+      "owner": "",
+      "locked": false,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "age_ms": 67,
+      "sensors": {
+        "ready": true,
+        "distance_cm": 27,
+        "line_left": false,
+        "line_right": false,
+        "light_left": 2865,
+        "light_right": 3175,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 1,
+      "ack_rtt_ms": 10
+    }
+  ],
+  "robot": {
+    "id": "BB-001",
+    "online": true,
+    "controllable": true,
+    "owner": "",
+    "locked": false,
+    "differential": true,
+    "modes": 15,
+    "effects": 2047,
+    "mode": "MANUAL",
+    "sensors": {
+      "ready": true,
+      "distance_cm": 25,
+      "line_left": false,
+      "line_right": false,
+      "light_left": 2877,
+      "light_right": 3183,
+      "servo_deg": 0
+    },
+    "ir_code": 0,
+    "assigned_at_ms": 0,
+    "last_seen_ms": 518123,
+    "age_ms": 13,
+    "movement": "STOP",
+    "routine": 0,
+    "routines": 63,
+    "profile": "KS5002-v1",
+    "firmware": "bfcs-1.2.2-sensors",
+    "ack_rtt_ms": 10,
+    "ack_sequence": 1,
+    "rx": 2155,
+    "sequence_gaps": 0,
+    "heap": 214684,
+    "min_heap": 210500,
+    "stack_free_bytes": 3680,
+    "watchdog_stops": 0
+  },
+  "stations": 2,
+  "registration_verified": true,
+  "previous_network_restored": true
+}

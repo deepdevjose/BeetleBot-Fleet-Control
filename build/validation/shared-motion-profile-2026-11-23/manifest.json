@@ -1,0 +1,52 @@
+{
+  "canonical_profile_sha256": "133f9f809054df0f226665376ec2ca2dd4288fc78f7b45a2eba4dcf207de8b29",
+  "profiles": 4,
+  "measured_robot": "BB-001",
+  "copied_for_trial": [
+    "BB-002",
+    "BB-003",
+    "BB-004"
+  ],
+  "timings_ms": {
+    "left45": 600,
+    "right45": 600,
+    "left90": 1100,
+    "right90": 1100,
+    "reverse": 700,
+    "forward": 700
+  },
+  "straight_cm": 10,
+  "physical_trials_run_by_assistant": 0,
+  "firmware_uploaded_and_boot_verified": [
+    "gateway-1.7.1-trial-profile",
+    "BB-002",
+    "BB-003",
+    "BB-004"
+  ],
+  "remaining_current_firmware_uploads": [],
+  "ui_validation": "Agent verified Product UI opt-in preset, MAC identity, provenance and independent-measurement preservation; i18n, Dashboard and Ownership PASS; build_assets_preset tests PASS.",
+  "BB-001_previously_verified": "build/validation/motion-calibration-2026-11-23/BB-001-boot.log",
+  "servo_BB004_preserved_us": {
+    "left": 1831,
+    "center": 1430,
+    "right": 1023
+  },
+  "artifacts": {
+    "gateway": {
+      "bytes": 1215488,
+      "sha256": "5b5e1335c7c2a75375b30156f0d7d76fa2c6b39fe74e0a18f83830d811b68c18"
+    },
+    "BB-002": {
+      "bytes": 1022016,
+      "sha256": "c152af90c477dfc30db00e8a4d6c877ca9b9aeea4d3baf64065b5390b76de513"
+    },
+    "BB-003": {
+      "bytes": 1022032,
+      "sha256": "172d1df0668158d470fa00706cc5257860b268be4b3be2323dd56ca40e737535"
+    },
+    "BB-004": {
+      "bytes": 1022352,
+      "sha256": "9682d7c815a3294b01dc1f09bd0ab35a3520bf019212bfc8e1d0cda184f26858"
+    }
+  }
+}

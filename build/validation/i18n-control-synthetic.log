@@ -1,0 +1,30 @@
+### Result
+{"languageChangeStopsMotion":true,"ownershipPreserved":true,"wireProtocolUnchanged":true,"sessionPreserved":true,"adminEventsTranslated":true,"adminMobileOverflow":false}
+### Ran Playwright code
+```js
+await (async(page)=>{
+ const sent=[];page.on('websocket',socket=>socket.on('framesent',frame=>{try{const d=JSON.parse(frame.payload);sent.push({action:d.action,direction:d.direction});}catch{}}));
+ await page.locator('#open-operator').click();await page.locator('#user').selectOption('operator01');await page.locator('#login-submit').click();
+ await page.waitForFunction(()=>document.body.dataset.role==='OPERATOR'&&document.querySelectorAll('button[data-claim]').length===4);
+ await page.locator('button[data-claim="BB-001"]').click();await page.waitForFunction(()=>document.querySelectorAll('.robot-card.mine').length===1);
+ const forward=page.locator('[data-direction="FORWARD"]');await forward.hover();await page.mouse.down();await page.waitForTimeout(650);
+ await page.locator('#language').selectOption('zh-CN');await page.mouse.up();await page.waitForTimeout(600);
+ if(!(await page.locator('.robot-card.mine').innerText()).includes('停止'))throw Error('Language change must stop held movement');
+ if(await page.locator('#control-robot').innerText()!=='BB-001')throw Error('Ownership lost on language change');
+ await forward.hover();await page.mouse.down();await page.waitForTimeout(650);await page.mouse.up();await page.waitForTimeout(600);
+ if(!sent.some(d=>d.action==='MOVE'&&d.direction==='FORWARD')||!sent.some(d=>d.action==='STOP'))throw Error('Wire commands changed with locale');
+ if(sent.filter(d=>d.action==='AUTH').length!==1)throw Error('Language switch recreated session');
+ await page.locator('#logout').click();await page.waitForTimeout(300);await page.locator('#open-admin').click();await page.locator('#password').fill('synthetic-only');await page.locator('#login-submit').click();
+ await page.waitForFunction(()=>document.body.dataset.role==='ADMIN'&&document.querySelectorAll('#operator-access input').length===4);
+ await page.locator('#language').selectOption('zh-CN');if(await page.locator('html').getAttribute('data-theme')!=='dark')await page.locator('#theme-toggle').click();
+ if(!(await page.locator('#events').innerText()).includes('模拟数据'))throw Error('Event log not localized');
+ await page.setViewportSize({width:390,height:844});if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Admin mobile overflow');
+ await page.screenshot({path:'output/playwright/admin-zh-dark-mobile-synthetic.png',fullPage:true});
+ return{languageChangeStopsMotion:true,ownershipPreserved:true,wireProtocolUnchanged:true,sessionPreserved:true,adminEventsTranslated:true,adminMobileOverflow:false};
+}
+)(page);
+```
+### Page
+- Page URL: http://127.0.0.1:8765/
+- Page Title: BFCS · 机器人集群控制
+- Console: 1 errors, 0 warnings

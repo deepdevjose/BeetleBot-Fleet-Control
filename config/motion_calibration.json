@@ -1,0 +1,126 @@
+{
+  "format": "BFCS-motion-calibration-v1",
+  "robots": [
+    {
+      "id": "BB-001",
+      "mac": "c0:cd:d6:cb:fc:cc",
+      "speed_turn": 90,
+      "speed_linear": 80,
+      "turn_left_45_ms": 600,
+      "turn_right_45_ms": 600,
+      "turn_left_90_ms": 1100,
+      "turn_right_90_ms": 1100,
+      "reverse_ms": 700,
+      "reverse_cm": 10,
+      "forward_ms": 700,
+      "forward_cm": 10,
+      "samples": [
+        {
+          "kind": "turn_left_45",
+          "reported_duration_ms": 600,
+          "observed_angle_deg": 45,
+          "source": "user_reported",
+          "recorded_at": "2026-11-23T09:07:51.633929+00:00"
+        },
+        {
+          "kind": "turn_left_90",
+          "reported_duration_ms": 1100,
+          "observed_angle_deg": 90,
+          "source": "user_reported",
+          "recorded_at": "2026-11-23T09:07:51.633964+00:00"
+        },
+        {
+          "kind": "turn_right_45",
+          "reported_duration_ms": 600,
+          "observed_angle_deg": 45,
+          "source": "user_reported",
+          "recorded_at": "2026-11-23T09:07:51.633971+00:00"
+        },
+        {
+          "kind": "turn_right_90",
+          "reported_duration_ms": 1100,
+          "observed_angle_deg": 90,
+          "source": "user_reported",
+          "recorded_at": "2026-11-23T09:07:51.633976+00:00"
+        },
+        {
+          "kind": "reverse",
+          "reported_duration_ms": 700,
+          "observed_distance_cm": 10,
+          "source": "user_reported",
+          "recorded_at": "2026-11-23T09:13:16.340265+00:00"
+        },
+        {
+          "kind": "forward",
+          "reported_duration_ms": 700,
+          "observed_distance_cm": 10,
+          "source": "user_reported",
+          "recorded_at": "2026-11-23T09:13:16.340265+00:00"
+        }
+      ],
+      "provisional": false,
+      "source": "user_reported"
+    },
+    {
+      "id": "BB-002",
+      "mac": "1c:c3:ab:cd:f6:9c",
+      "speed_turn": 90,
+      "speed_linear": 80,
+      "turn_left_45_ms": 600,
+      "turn_right_45_ms": 600,
+      "turn_left_90_ms": 1100,
+      "turn_right_90_ms": 1100,
+      "reverse_ms": 700,
+      "reverse_cm": 10,
+      "forward_ms": 700,
+      "forward_cm": 10,
+      "provisional": true,
+      "source": "copied_for_trial",
+      "source_robot": "BB-001",
+      "source_mac": "c0:cd:d6:cb:fc:cc",
+      "samples": [],
+      "copied_from": "BB-001"
+    },
+    {
+      "id": "BB-003",
+      "mac": "30:76:f5:e8:85:88",
+      "speed_turn": 90,
+      "speed_linear": 80,
+      "turn_left_45_ms": 600,
+      "turn_right_45_ms": 600,
+      "turn_left_90_ms": 1100,
+      "turn_right_90_ms": 1100,
+      "reverse_ms": 700,
+      "reverse_cm": 10,
+      "forward_ms": 700,
+      "forward_cm": 10,
+      "provisional": true,
+      "source": "copied_for_trial",
+      "source_robot": "BB-001",
+      "source_mac": "c0:cd:d6:cb:fc:cc",
+      "samples": [],
+      "copied_from": "BB-001"
+    },
+    {
+      "id": "BB-004",
+      "mac": "c0:cd:d6:cb:fb:68",
+      "speed_turn": 90,
+      "speed_linear": 80,
+      "turn_left_45_ms": 600,
+      "turn_right_45_ms": 600,
+      "turn_left_90_ms": 1100,
+      "turn_right_90_ms": 1100,
+      "reverse_ms": 700,
+      "reverse_cm": 10,
+      "forward_ms": 700,
+      "forward_cm": 10,
+      "provisional": true,
+      "source": "copied_for_trial",
+      "source_robot": "BB-001",
+      "source_mac": "c0:cd:d6:cb:fc:cc",
+      "samples": [],
+      "copied_from": "BB-001"
+    }
+  ],
+  "notes": "BB-001: medidas comunicadas por el usuario. BB-002, BB-003 y BB-004: valores copiados de BB-001 por petición del usuario para una prueba; pendientes de validación física."
+}

@@ -1,0 +1,54 @@
+### Page
+- Page URL: http://192.168.4.1/
+- Page Title: BFCS · Fleet Control
+### Snapshot
+```yaml
+- generic [active] [ref=f2e1]:
+  - banner [ref=f2e6]:
+    - link "BeetleBot Fleet" [ref=f2e7] [cursor=pointer]:
+      - /url: /
+      - img "XJTLU — School of Internet of Things" [ref=f2e8]
+    - generic [ref=f2e9]:
+      - generic [ref=f2e10]: Language
+      - combobox "Language" [ref=f2e11]:
+        - option "English" [selected]
+        - option "Español"
+        - option "简体中文"
+      - button "Switch to dark theme" [ref=f2e12] [cursor=pointer]
+    - button "Access" [ref=f2e15] [cursor=pointer]:
+      - generic [aria-hidden] [ref=f2e16]: ↗
+  - main [ref=f2e18]:
+    - region "Robots" [ref=f2e21]:
+      - heading "Choose your robot" [level=1] [ref=f2e23]
+      - generic "Robot selector" [ref=f2e24]:
+        - button "BB-001 · Available" [pressed] [ref=f2e30] [cursor=pointer]:
+          - generic [ref=f2e31]:
+            - strong [ref=f2e32]: BB-001
+            - generic [ref=f2e33]: Available
+          - generic [ref=f2e37]: Swipe to choose
+        - button "BB-002 · Offline" [ref=f2e39] [cursor=pointer]:
+          - generic [ref=f2e40]:
+            - strong [ref=f2e41]: BB-002
+            - generic [ref=f2e42]: Offline
+          - generic [ref=f2e46]: Turn on the robot to connect.
+        - button "BB-003 · Offline" [ref=f2e48] [cursor=pointer]:
+          - generic [ref=f2e49]:
+            - strong [ref=f2e50]: BB-003
+            - generic [ref=f2e51]: Offline
+          - generic [ref=f2e55]: Turn on the robot to connect.
+        - button "BB-004 · Offline" [ref=f2e57] [cursor=pointer]:
+          - generic [ref=f2e58]:
+            - strong [ref=f2e59]: BB-004
+            - generic [ref=f2e60]: Offline
+          - generic [ref=f2e64]: Turn on the robot to connect.
+      - status [ref=f2e25]: BB-001 · Available
+      - generic [ref=f2e26]:
+        - button "Previous robot" [ref=f2e27] [cursor=pointer]: ‹
+        - generic "Robots" [ref=f2e66]:
+          - button "Choose BB-001" [ref=f2e67] [cursor=pointer]
+          - button "Choose BB-002" [ref=f2e68] [cursor=pointer]
+          - button "Choose BB-003" [ref=f2e69] [cursor=pointer]
+          - button "Choose BB-004" [ref=f2e70] [cursor=pointer]
+        - button "Next robot" [ref=f2e28] [cursor=pointer]: ›
+      - button "Drive BB-001" [ref=f2e71] [cursor=pointer]: Drive
+```

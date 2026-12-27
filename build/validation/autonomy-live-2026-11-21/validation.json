@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-21",
+  "robot": "BB-001",
+  "mac": "c0:cd:d6:cb:fc:cc",
+  "finding": "Original failure to start was not reproduced after diagnostic firmware reload and page reload. No new movement-parameter changes were made in this follow-up.",
+  "changes": [
+    "ROBOT STATUS read-only USB diagnostic",
+    "sonar ping/echo/timeout counters",
+    "regression for read-only diagnostic"
+  ],
+  "live_direct_modes": [
+    "FOLLOW",
+    "AVOID"
+  ],
+  "live_web_modes": [
+    "FOLLOW",
+    "AVOID"
+  ],
+  "live_pwm": {
+    "follow": [
+      92,
+      93
+    ],
+    "avoid": [
+      100
+    ],
+    "manual_comparison": [
+      80,
+      150
+    ],
+    "stop": [
+      0
+    ]
+  },
+  "sonar_observed_cm": [
+    80,
+    81
+  ],
+  "user_confirmed_wheels_with_modes_and_pulses": true,
+  "user_confirmed_both_modes_start_after_web_reload": true,
+  "physical_floor_tracking_and_obstacle_navigation": "not verified",
+  "other_robots_uploaded": false,
+  "cleanup": {
+    "test_session_released": true,
+    "browser_closed": true,
+    "previous_wifi_restored": "XJTLU",
+    "temporary_wifi_profile_deleted": true
+  },
+  "firmware_sha256": "eaf028297d12e9a256da943d79efac5eaca90665bff5acedadc40c0d1d6b2f10",
+  "host_tests": {
+    "fleet": "PASS IDs 1-4, including status query preservation",
+    "original_firmware": "PASS IDs 1-4"
+  },
+  "compile": "PASS ESP32 Wi-Fi BB-001",
+  "upload": "PASS --verify"
+}

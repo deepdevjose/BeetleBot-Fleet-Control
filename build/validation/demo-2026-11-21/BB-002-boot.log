@@ -1,0 +1,33 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:4876
+ho 0 tail 12 room 4
+load:0x40078000,len:16532
+load:0x40080400,len:3500
+entry 0x400805b4
+
+========================================
+       BEETLEBOT IoT FLEET
+========================================
+[BOOT] Robot ID: 2
+[BOOT] Target: ESP32-WROOM-32
+[BOOT] Firmware: shared KS5002 / KE3059
+[MOTOR] DRV8833 outputs ready.
+[SERVO] GPIO4 calibration: left=1985 center=1141 right=500 us.
+[SERVO] Startup centering commanded at 1141 us; waiting 2000 ms (no angle feedback).
+[BOOT] Startup symbol: O (fixed on each boot).
+[MATRIX] HT16K33 initialized at I2C 0x70.
+[BFCS] BB-002 profile=KE3059-v1 fw=bfcs-1.5.0-demo; Wi-Fi connecting.
+[READY] Press '*' then robot ID 1..4.
+[READY] Press '#' for broadcast.
+[READY] Arrows move; OK stops.
+[READY] 1..6 showcase; 7/8/9/0 symbols.
+[READY] Servo centers automatically at boot; distance waits for settling. Radar 5: left 30, center, right 30, center.
+[READY] USB calibration: SERVO STATUS, PULSE <us>, CENTER <us>, POS <deg>, DIR <-1|1>, SAVE, TEST, CANCEL, OFF.
+[READY] Lab 6: solo pivots; broadcast keeps wheels stopped.
+[READY] Manual turns: effort 90/255, 200 ms ramp, 40 ms pause.
+[SERVO] Startup center wait complete at 1141 us; physical position is unmeasured.

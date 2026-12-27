@@ -1,0 +1,5 @@
+index.html: 2898 gzip bytes
+style.css: 4315 gzip bytes
+app.js: 7324 gzip bytes
+Sketch uses 996208 bytes (76%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 71344 bytes (21%) of dynamic memory, leaving 256336 bytes for local variables. Maximum is 327680 bytes.

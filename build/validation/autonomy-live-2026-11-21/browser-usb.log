@@ -1,0 +1,78 @@
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=19 pings=3455 echoes=3452 timeouts=3 width_us=4663 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=1 pings=3456 echoes=3453 timeouts=3 width_us=4658 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=206 pings=3456 echoes=3453 timeouts=3 width_us=4658 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=183 pings=3457 echoes=3454 timeouts=3 width_us=4660 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=164 pings=3458 echoes=3455 timeouts=3 width_us=4661 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=148 pings=3459 echoes=3456 timeouts=3 width_us=4665 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=130 pings=3460 echoes=3457 timeouts=3 width_us=4663 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=81 age=112 pings=3461 echoes=3458 timeouts=3 width_us=4685 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=96 pings=3462 echoes=3459 timeouts=3 width_us=4661 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=78 pings=3463 echoes=3460 timeouts=3 width_us=4660 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=61 pings=3464 echoes=3461 timeouts=3 width_us=4659 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=93 right_dir=0 right_pwm=93
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=81 age=44 pings=3465 echoes=3462 timeouts=3 width_us=4687 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=21 pings=3466 echoes=3463 timeouts=3 width_us=4661 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=3 pings=3467 echoes=3464 timeouts=3 width_us=4664 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=206 pings=3467 echoes=3464 timeouts=3 width_us=4664 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=184 pings=3468 echoes=3465 timeouts=3 width_us=4662 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=168 pings=3469 echoes=3466 timeouts=3 width_us=4662 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=93 right_dir=0 right_pwm=93
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=81 age=151 pings=3470 echoes=3467 timeouts=3 width_us=4687 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=133 pings=3471 echoes=3468 timeouts=3 width_us=4639 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=FOLLOW phase=FRONT motor_ready=1 left_dir=0 left_pwm=92 right_dir=0 right_pwm=92
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=116 pings=3472 echoes=3469 timeouts=3 width_us=4660 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=99 pings=3473 echoes=3470 timeouts=3 width_us=4661 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=81 pings=3474 echoes=3471 timeouts=3 width_us=4663 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=64 pings=3475 echoes=3472 timeouts=3 width_us=4661 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=47 pings=3476 echoes=3473 timeouts=3 width_us=4639 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=30 pings=3477 echoes=3474 timeouts=3 width_us=4638 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=13 pings=3478 echoes=3475 timeouts=3 width_us=4640 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=216 pings=3479 echoes=3475 timeouts=3 width_us=4640 echo_pin=1 line=1,1
+[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=81 age=198 pings=3479 echoes=3476 timeouts=3 width_us=4686 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=181 pings=3480 echoes=3477 timeouts=3 width_us=4639 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=163 pings=3481 echoes=3478 timeouts=3 width_us=4663 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=147 pings=3482 echoes=3479 timeouts=3 width_us=4661 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=130 pings=3483 echoes=3480 timeouts=3 width_us=4662 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=AVOID phase=FRONT motor_ready=1 left_dir=0 left_pwm=100 right_dir=0 right_pwm=100
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=114 pings=3484 echoes=3481 timeouts=3 width_us=4659 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=81 age=89 pings=3485 echoes=3482 timeouts=3 width_us=4690 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=72 pings=3486 echoes=3483 timeouts=3 width_us=4663 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=47 pings=3487 echoes=3484 timeouts=3 width_us=4660 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=88 age=29 pings=3488 echoes=3485 timeouts=3 width_us=5122 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=13 pings=3489 echoes=3486 timeouts=3 width_us=4661 echo_pin=0 line=1,1
+[ROBOT] id=1 mode=MANUAL phase=FRONT motor_ready=1 left_dir=0 left_pwm=0 right_dir=0 right_pwm=0
+[SENSORS] ready=1 settled=1 angle=0 valid=1 cm=80 age=216 pings=3490 echoes=3486 timeouts=3 width_us=4661 echo_pin=1 line=1,1

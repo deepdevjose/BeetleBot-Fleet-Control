@@ -1,0 +1,31 @@
+{
+  "measurement_kind": "deterministic_host_scheduler_simulation",
+  "physical_radio_measurement": false,
+  "show_mode": "visual_only",
+  "simulated_show_duration_ms": 61400,
+  "host_tick_ms": 20,
+  "robots": 4,
+  "method": "Simulated the previous one-command-per-robot 20 ms scheduler against the same compiled DemoChoreography frame outputs, including 24 setup/cleanup orders. Compared it with DemoCoordinator running through completion with immediate successful transport acknowledgements. No physical radio, Wi-Fi, hardware or UART was accessed.",
+  "previous": {
+    "total_command_datagrams": 7888,
+    "mean_command_datagrams_per_second": 128.46905537459284
+  },
+  "updated": {
+    "total_command_datagrams": 1805,
+    "mean_command_datagrams_per_second": 29.39739413680782,
+    "commands": {
+      "drive": 0,
+      "beep": 108,
+      "matrix": 862,
+      "brightness": 779,
+      "animation": 44,
+      "other_setup_and_cleanup": 12
+    }
+  },
+  "command_datagram_reduction_fraction": 0.7711713995943205,
+  "limitations": [
+    "Counts gateway command datagrams only; robot ACK, STATUS and HELLO/WELCOME traffic are additional.",
+    "Assumes immediate successful transport and no packet loss; it does not measure latency, RSSI, firmware execution time or actual radio load.",
+    "Counts refer to the visual choreography and scheduler revision inspected during this audit."
+  ]
+}

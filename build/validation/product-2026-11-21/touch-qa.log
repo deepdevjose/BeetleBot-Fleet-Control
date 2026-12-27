@@ -1,0 +1,25 @@
+### Result
+{"synthetic":true,"touchPoints":1,"colorTaps":3,"joystickTapReleases":3}
+### Ran Playwright code
+```js
+await (async page => {
+ if(await page.locator('#navigate-control').isVisible())await page.locator('#navigate-control').click();
+ await page.waitForFunction(()=>document.body.dataset.view==='control');
+ await page.locator('button[data-control-tab="effects"]').click();
+ await page.evaluate(()=>{window.touchFrames=[];const send=WebSocket.prototype.send;WebSocket.prototype.send=function(raw){const d=JSON.parse(raw);if(['EFFECT','STOP','DRIVE'].includes(d.action))window.touchFrames.push(d);return send.call(this,raw);};});
+ await page.locator('#color-wheel').scrollIntoViewIfNeeded();
+ const rect=await page.locator('#color-wheel').boundingBox();
+ for(const [x,y] of [[.8,.5],[.5,.2],[.2,.5]]){await page.touchscreen.tap(rect.x+rect.width*x,rect.y+rect.height*y);await page.waitForFunction(()=>colorPointer===null&&!effectSending&&effectQueue.size===0);}
+ const colors=await page.evaluate(()=>window.touchFrames.filter(d=>d.effect==='COLOR').length);
+ if(colors!==3)throw Error('Touch picker did not send exactly one color per tap');
+ if(await page.locator('#rgb-color').isVisible())throw Error('Native mobile color picker remains visible');
+ await page.locator('button[data-control-tab="drive"]').click();
+ const joy=await page.locator('#joystick').boundingBox();
+ for(let i=0;i<3;++i){await page.touchscreen.tap(joy.x+joy.width/2,joy.y+joy.height/2);await page.waitForFunction(()=>joystickPointer===null&&held===null);}
+ const result={synthetic:true,touchPoints:await page.evaluate(()=>navigator.maxTouchPoints),colorTaps:colors,joystickTapReleases:3};
+ await page.locator('#back-to-robots').click();return result;
+})(page);
+```
+### Page
+- Page URL: http://127.0.0.1:8765/#
+- Page Title: BFCS · Fleet Control

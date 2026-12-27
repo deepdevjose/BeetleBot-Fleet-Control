@@ -1,0 +1,11 @@
+{
+  "robot": "BB-003",
+  "mac": "30:76:f5:e8:85:88",
+  "startup_symbol": "T",
+  "policy": "Always use T at startup, regardless of saved symbol",
+  "upload_hash_verified": true,
+  "reset_checks_passed": 2,
+  "host_tests_passed": true,
+  "physical_display_visually_verified": false,
+  "firmware_sha256": "07bd16a0288c3f3b580e9b4177142c2d2fe858b13894e638ad31de0f9c03103f"
+}

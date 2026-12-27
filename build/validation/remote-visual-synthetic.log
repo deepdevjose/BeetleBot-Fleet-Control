@@ -1,0 +1,38 @@
+### Result
+{"combinations":12,"loader":true,"originalLogo":true,"noOverflow":true,"cancelStops":true,"lostCaptureStops":true,"blurStops":true,"languageChangeStops":true,"javascriptErrors":0}
+### Ran Playwright code
+```js
+await (async(page)=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));if(await page.locator('#logout').isVisible())await page.locator('#logout').click();
+ await page.route('**/api/fleet',async route=>{await new Promise(resolve=>setTimeout(resolve,1000));await route.continue();});
+ await page.goto('http://127.0.0.1:8765/');if(!await page.locator('#startup-loader').isVisible())throw Error('Loader missing');
+ await page.screenshot({path:'output/playwright/remote-startup-loader-synthetic.png',fullPage:true});await page.waitForFunction(()=>document.querySelector('#startup-loader').hidden);await page.unroute('**/api/fleet');
+ let combinations=0;
+ for(const width of [1440,390]){await page.setViewportSize({width,height:width===390?844:1000});for(const lang of ['es','en','zh-CN']){await page.locator('#language').selectOption(lang);for(const theme of ['light','dark']){
+  if(await page.locator('html').getAttribute('data-theme')!==theme)await page.locator('#theme-toggle').click();
+  if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Overflow '+width+lang+theme);
+  if(await page.locator('.fleet-summary').isVisible()||await page.locator('#admin-panel').isVisible()||await page.locator('.dpad').isVisible())throw Error('Public UI clutter');
+  if(!(await page.locator('.institution-logo').evaluate(el=>el.complete&&el.naturalWidth===1080)))throw Error('Logo missing');
+  if((width===1440&&lang==='es'&&theme==='light')||(width===390&&lang==='en'&&theme==='light'))await page.screenshot({path:`output/playwright/remote-public-${lang}-${theme}-${width}-synthetic.png`,fullPage:true});
+  combinations++;
+ }}}
+ await page.locator('#language').selectOption('es');await page.locator('#access-menu').click();await page.locator('#user').selectOption('operator04');await page.locator('#login-submit').click();await page.waitForFunction(()=>document.body.dataset.role==='OPERATOR');await page.locator('#remote-activate').click();await page.waitForFunction(()=>document.querySelector('#joystick').getAttribute('aria-disabled')==='false');
+ const frames=[];page.on('websocket',s=>s.on('framesent',f=>{try{frames.push(JSON.parse(f.payload));}catch{}}));
+ // Attach to the existing socket through the server's visible movement state.
+ for(const cause of ['pointercancel','lostpointercapture','blur','language']){
+  await page.locator('#joystick').scrollIntoViewIfNeeded();const rect=await page.locator('#joystick').boundingBox();await page.mouse.move(rect.x+rect.width/2,rect.y+rect.height/2);await page.mouse.down();await page.mouse.move(rect.x+rect.width/2,rect.y+30,{steps:5});await page.waitForTimeout(650);
+  if(cause==='pointercancel')await page.locator('#joystick').dispatchEvent('pointercancel',{pointerId:1});
+  if(cause==='lostpointercapture')await page.locator('#joystick').evaluate(el=>el.releasePointerCapture(1));
+  if(cause==='blur')await page.evaluate(()=>window.dispatchEvent(new Event('blur')));
+  if(cause==='language')await page.locator('#language').selectOption('en');
+  await page.mouse.up();await page.waitForTimeout(700);if(await page.locator('#joystick-speed').innerText()!=='0%')throw Error('Stop failed '+cause);
+  const fleet=await page.request.get('http://127.0.0.1:8765/api/fleet');const data=await fleet.json();if(data.robots[0].movement!=='STOP')throw Error('Movement renewed after '+cause);
+ }
+ await page.locator('#language').selectOption('zh-CN');await page.screenshot({path:'output/playwright/remote-operator-zh-dark-mobile-synthetic.png',fullPage:true});
+ await page.locator('#logout').click();
+ if(errors.length)throw Error(errors.join(';'));return{combinations,loader:true,originalLogo:true,noOverflow:true,cancelStops:true,lostCaptureStops:true,blurStops:true,languageChangeStops:true,javascriptErrors:errors.length};
+}
+)(page);
+```
+### Events
+- New console entries: .playwright-cli/console-2026-11-16T11-53-12-204Z.log#L3

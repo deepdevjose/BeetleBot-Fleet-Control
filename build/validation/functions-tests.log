@@ -1,0 +1,11 @@
+Fleet core: ownership races, authorization, disconnects, expiry, replay, deadlines and routine watchdog passed
+Wire protocol: HMAC, tampering, wrong keys, truncation, version and strict numeric validation passed
+Robot network adapter: signed registration, motor polarity, IR arbitration, routines, lease loss, STOP, replay and Wi-Fi loss passed ID=1
+Robot network adapter: signed registration, motor polarity, IR arbitration, routines, lease loss, STOP, replay and Wi-Fi loss passed ID=2
+Robot network adapter: signed registration, motor polarity, IR arbitration, routines, lease loss, STOP, replay and Wi-Fi loss passed ID=3
+Robot network adapter: signed registration, motor polarity, IR arbitration, routines, lease loss, STOP, replay and Wi-Fi loss passed ID=4
+Robot functions: interrupt echo/timeout, line truth table, light hysteresis, object distances, bounded obstacle scan, sound, servo, symbols and leased autonomy passed
+Dashboard: public observer, no control socket for guests, passwordless operators, blocked feedback, admin password and timeout recovery passed
+Provisioning: legacy migration preserves robot/network keys; new installs use open AP; contradictory Wi-Fi settings rejected; admin hash and private file permissions retained
+I18n: 3 languages, static catalog coverage, dynamic placeholders, translated states, local preference persistence, OS defaults and blocked storage passed
+Joystick: dead zone, monotonic radial speed, forward/reverse, pivots, curved differential drive and clamped wheel effort passed

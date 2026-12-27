@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Calibrador del servo · BeetleBot</title>
+    <style>
+      :root {
+        font-family:
+          Inter,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        color: #16243a;
+        background: #f2f4f8;
+        --surface: #fff;
+        --line: #dce2eb;
+        --muted: #607086;
+        --blue: #0f62fe;
+        --tint: #edf3ff;
+        --red: #c73843;
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color: #edf2fa;
+          background: #101722;
+          --surface: #1a2535;
+          --line: #334155;
+          --muted: #a9b7ca;
+          --blue: #77aaff;
+          --tint: #233750;
+          --red: #ff929b;
+          color-scheme: dark;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 38px 22px 48px;
+      }
+      main {
+        max-width: 860px;
+        margin: auto;
+      }
+      h1 {
+        font-size: clamp(28px, 5vw, 42px);
+        font-weight: 600;
+        letter-spacing: -1.4px;
+        margin: 0 0 10px;
+      }
+      p {
+        color: var(--muted);
+        line-height: 1.5;
+        margin: 0;
+      }
+      button,
+      select,
+      input {
+        font: inherit;
+      }
+      button,
+      select {
+        min-height: 46px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--surface);
+        color: inherit;
+        padding: 10px 16px;
+      }
+      button {
+        cursor: pointer;
+        font-weight: 550;
+      }
+      button:hover:enabled {
+        background: var(--tint);
+      }
+      button:disabled {
+        opacity: 0.4;
+        cursor: default;
+      }
+      button:focus-visible,
+      select:focus-visible,
+      input:focus-visible {
+        outline: 3px solid var(--blue);
+        outline-offset: 3px;
+      }
+      .primary {
+        background: var(--blue);
+        color: #fff;
+        border-color: transparent;
+      }
+      .primary:hover:enabled {
+        filter: brightness(0.94);
+        background: var(--blue);
+      }
+      @media (prefers-color-scheme: dark) {
+        .primary {
+          color: #071426;
+        }
+      }
+      .connection {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin: 28px 0 14px;
+      }
+      .connection label {
+        font-size: 14px;
+      }
+      .connection select {
+        flex: 1;
+        min-width: 200px;
+      }
+      .status {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--muted);
+        font-size: 14px;
+        min-height: 24px;
+      }
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #8290a4;
+        flex: none;
+      }
+      .dot.live {
+        background: #32a878;
+      }
+      .panel {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        margin-top: 24px;
+        padding: 28px;
+      }
+      .reading {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+      .reading label,
+      .actual small {
+        display: block;
+        color: var(--muted);
+        font-size: 14px;
+        margin-bottom: 8px;
+      }
+      .numeric {
+        display: flex;
+        align-items: baseline;
+        gap: 8px;
+      }
+      .numeric input {
+        width: 150px;
+        max-width: 100%;
+        font-size: 44px;
+        letter-spacing: -1.5px;
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+        border: 0;
+        border-bottom: 1px solid var(--line);
+        border-radius: 0;
+        background: transparent;
+        color: inherit;
+        padding: 0 0 5px;
+        appearance: textfield;
+      }
+      .numeric input::-webkit-inner-spin-button {
+        display: none;
+      }
+      .numeric span {
+        color: var(--muted);
+      }
+      .actual {
+        text-align: right;
+      }
+      .actual strong {
+        font-size: 24px;
+        font-weight: 550;
+        font-variant-numeric: tabular-nums;
+      }
+      .range {
+        margin: 30px 0 6px;
+        width: 100%;
+        height: 38px;
+        accent-color: var(--blue);
+        cursor: ew-resize;
+      }
+      .ticks {
+        display: flex;
+        justify-content: space-between;
+        color: var(--muted);
+        font-size: 12px;
+        font-variant-numeric: tabular-nums;
+      }
+      .adjust {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 8px;
+        max-width: 410px;
+        margin: 22px auto;
+      }
+      .adjust button {
+        min-width: 0;
+        padding: 10px 4px;
+      }
+      .actions {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+      .actions small {
+        color: var(--muted);
+      }
+      .off {
+        color: var(--red);
+        border-color: var(--red);
+      }
+      .marks {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        margin-top: 24px;
+      }
+      .mark {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 18px;
+        min-width: 0;
+      }
+      .mark h2 {
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--muted);
+        margin: 0;
+      }
+      .mark output {
+        display: block;
+        font-size: 26px;
+        font-weight: 550;
+        margin: 14px 0;
+        font-variant-numeric: tabular-nums;
+        min-height: 31px;
+      }
+      .mark output span {
+        font-size: 14px;
+        color: var(--muted);
+      }
+      .mark button {
+        width: 100%;
+        padding: 9px 6px;
+        min-height: 42px;
+        font-size: 14px;
+      }
+      .result {
+        margin-top: 24px;
+        padding-top: 22px;
+        border-top: 1px solid var(--line);
+      }
+      .result textarea {
+        width: 100%;
+        min-height: 106px;
+        resize: vertical;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--surface);
+        color: inherit;
+        padding: 14px;
+        font:
+          15px/1.7 ui-monospace,
+          SFMono-Regular,
+          Consolas,
+          monospace;
+      }
+      .result .actions {
+        margin-top: 12px;
+      }
+      .quiet {
+        background: transparent;
+        border-color: transparent;
+        color: var(--muted);
+      }
+      #message {
+        margin-top: 14px;
+        min-height: 23px;
+        color: var(--red);
+        font-size: 14px;
+      }
+      .hint {
+        font-size: 14px;
+        margin: 16px 2px 0;
+      }
+      footer {
+        margin-top: 26px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      @media (max-width: 570px) {
+        body {
+          padding: 24px 15px;
+        }
+        .panel {
+          padding: 21px 18px;
+        }
+        .marks {
+          gap: 8px;
+        }
+        .mark {
+          padding: 14px 9px;
+        }
+        .mark output {
+          font-size: 22px;
+        }
+        .mark button {
+          font-size: 12px;
+        }
+        .actual strong {
+          font-size: 21px;
+        }
+        .numeric input {
+          width: 130px;
+          font-size: 38px;
+        }
+        .connection select {
+          width: 100%;
+          flex-basis: 100%;
+        }
+        .actual {
+          text-align: left;
+        }
+        .connection button {
+          flex: 1;
+        }
+        .actions .off {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Prueba del servo</h1>
+      <p>
+        Mueve el control y marca las tres posiciones cuando el cabezal esté
+        quieto.
+      </p>
+      <div class="connection">
+        <label for="port">Puerto USB</label>
+        <select id="port" aria-label="Puerto USB del robot"></select>
+        <button id="refresh" type="button">Actualizar</button>
+        <button id="connect" class="primary" type="button">
+          Conectar robot
+        </button>
+      </div>
+      <div class="status" role="status">
+        <i id="dot" class="dot" aria-hidden="true"></i
+        ><span id="status">Buscando puertos USB…</span>
+      </div>
+      <section class="panel" aria-label="Control manual del servo">
+        <div class="reading">
+          <div>
+            <label for="pulse">Pulso objetivo</label>
+            <div class="numeric">
+              <input
+                id="pulse"
+                type="number"
+                min="500"
+                max="2500"
+                step="1"
+                value="1500"
+                inputmode="numeric"
+                disabled
+              /><span>µs</span>
+            </div>
+          </div>
+          <div class="actual">
+            <small>Pulso informado por el robot</small
+            ><strong id="actual">—</strong>
+          </div>
+        </div>
+        <input
+          class="range"
+          id="slider"
+          aria-label="Pulso del servo en microsegundos"
+          type="range"
+          min="500"
+          max="2500"
+          step="1"
+          value="1500"
+          disabled
+        />
+        <div class="ticks" aria-hidden="true">
+          <span>500</span><span>1000</span><span>1500</span><span>2000</span
+          ><span>2500 µs</span>
+        </div>
+        <div class="adjust" aria-label="Ajuste fino">
+          <button data-step="-10" disabled>−10 µs</button
+          ><button data-step="-1" disabled>−1 µs</button
+          ><button data-step="1" disabled>+1 µs</button
+          ><button data-step="10" disabled>+10 µs</button>
+        </div>
+        <div class="actions">
+          <small id="motion">Conecta el robot para empezar.</small
+          ><button id="activate" type="button" class="primary" disabled>
+            Activar pulso en G4
+          </button><button id="off" type="button" class="off" disabled>
+            Desactivar servo
+          </button>
+        </div>
+      </section>
+      <div class="marks" aria-label="Posiciones de calibración">
+        <section class="mark">
+          <h2>Izquierda</h2>
+          <output id="left-value">—</output
+          ><button data-mark="left" disabled>Marcar izquierda</button>
+        </section>
+        <section class="mark">
+          <h2>Centro</h2>
+          <output id="center-value">—</output
+          ><button data-mark="center" disabled>Marcar centro</button>
+        </section>
+        <section class="mark">
+          <h2>Derecha</h2>
+          <output id="right-value">—</output
+          ><button data-mark="right" disabled>Marcar derecha</button>
+        </section>
+      </div>
+      <p class="hint">
+        Los valores son pulsos en microsegundos. La orientación la compruebas
+        mirando el cabezal. Conectar por USB no mueve el servo: pulsa
+        «Activar pulso en G4» para aplicar el valor seleccionado. En un servo
+        sin calibrar, 1500 µs es un pulso nominal de partida, no un centro medido.
+      </p>
+      <section class="result" aria-label="Valores para compartir">
+        <textarea
+          id="result"
+          readonly
+          aria-label="Valores de izquierda, centro y derecha"
+        >
+Izquierda: —
+Centro: —
+Derecha: —</textarea>
+        <div class="actions">
+          <button id="copy" class="primary" disabled>Copiar valores</button
+          ><button id="clear" class="quiet">Borrar marcas</button>
+        </div>
+      </section>
+      <p id="message" role="alert"></p>
+      <footer>BeetleBot · Calibrador local por USB</footer>
+    </main>
+    <script>
+      "use strict";
+      const $ = (id) => document.getElementById(id);
+      let state = { connected: false, revision: 0 },
+        instance = "",
+        revision = 0,
+        goal = 1500,
+        generation = 0;
+      let pending = null,
+        sending = false,
+        busy = false,
+        polling = false,
+        requestingOff = false,
+        lastSend = 0;
+      let marks = { left: null, center: null, right: null };
+      try {
+        const saved = JSON.parse(localStorage.getItem("bfcs.servo.markers"));
+        if (saved && typeof saved === "object")
+          for (const key of Object.keys(marks))
+            if (
+              Number.isInteger(saved[key]) &&
+              saved[key] >= 500 &&
+              saved[key] <= 2500
+            )
+              marks[key] = saved[key];
+      } catch {}
+      const validPulse = (n) => Number.isInteger(n) && n >= 500 && n <= 2500;
+      function message(text = "") {
+        $("message").textContent = text;
+      }
+      async function api(path, body) {
+        const controller = new AbortController(),
+          timeout = setTimeout(() => controller.abort(), body ? 4500 : 1800);
+        try {
+          const response = await fetch(path, {
+            method: body ? "POST" : "GET",
+            cache: "no-store",
+            signal: controller.signal,
+            headers: body ? { "Content-Type": "application/json" } : {},
+            body: body ? JSON.stringify(body) : undefined,
+          });
+          const data = await response.json();
+          if (!response.ok)
+            throw Error(data.error || "No se pudo completar la solicitud.");
+          return data;
+        } catch (error) {
+          if (error.name === "AbortError")
+            throw Error("El calibrador no respondió a tiempo.");
+          if (error instanceof TypeError)
+            throw Error("El calibrador local no está disponible.");
+          throw error;
+        } finally {
+          clearTimeout(timeout);
+        }
+      }
+      function showGoal(value) {
+        goal = value;
+        $("pulse").value = value;
+        $("slider").value = value;
+      }
+      function accept(data) {
+        if (instance !== data.instance) {
+          instance = data.instance;
+          revision = 0;
+          ++generation;
+          pending = null;
+        }
+        if (data.revision < revision) return;
+        const wasConnected = state.connected;
+        revision = data.revision;
+        state = data;
+        if (data.connected && !wasConnected)
+          showGoal(
+            validPulse(data.target_us) ? data.target_us : data.current_us,
+          );
+        render();
+      }
+      function render() {
+        const connected = !!state.connected;
+        $("dot").className = "dot" + (connected ? " live" : "");
+        $("status").textContent = connected
+          ? `Conectado a ${state.port}`
+          : state.error || "Conecta tu BeetleBot por USB y selecciona su puerto.";
+        $("connect").textContent = connected ? "Desconectar" : "Conectar robot";
+        $("connect").disabled = busy || (!connected && !$("port").value);
+        $("port").disabled = connected || busy;
+        $("refresh").disabled = connected || busy;
+        const active = connected && !busy && !requestingOff;
+        $("activate").disabled = !active;
+        $("pulse").disabled = $("slider").disabled = !active;
+        document
+          .querySelectorAll("[data-step]")
+          .forEach((button) => (button.disabled = !active));
+        $("off").disabled = !connected || requestingOff;
+        $("actual").textContent =
+          connected && state.pulse_available ? `${state.current_us} µs` : "—";
+        const settled =
+          connected &&
+          state.pulse_available &&
+          state.stable &&
+          state.current_us === state.target_us;
+        $("motion").textContent = !connected
+          ? "Conecta el robot para empezar."
+          : !state.output_enabled
+            ? "Señal desactivada."
+            : settled
+              ? "Pulso estable."
+              : "Moviendo suavemente…";
+        document
+          .querySelectorAll("[data-mark]")
+          .forEach(
+            (button) =>
+              (button.disabled =
+                !connected || !settled || pending !== null || sending || busy),
+          );
+      }
+      async function ports() {
+        const selected = $("port").value;
+        try {
+          const list = await api("/api/ports");
+          $("port").replaceChildren();
+          if (!list.length) {
+            const option = new Option("Conecta el robot por USB", "");
+            $("port").add(option);
+          }
+          for (const item of list)
+            $("port").add(new Option(item.label, item.path));
+          if (list.some((item) => item.path === selected))
+            $("port").value = selected;
+          render();
+        } catch (error) {
+          message(error.message);
+        }
+      }
+      async function sendDesired() {
+        if (sending) return;
+        sending = true;
+        const turn = generation;
+        try {
+          while (
+            pending !== null &&
+            turn === generation &&
+            state.connected &&
+            !requestingOff
+          ) {
+            await new Promise((resolve) =>
+              setTimeout(
+                resolve,
+                Math.max(0, 100 - (performance.now() - lastSend)),
+              ),
+            );
+            if (turn !== generation || requestingOff) break;
+            const value = pending;
+            pending = null;
+            const data = await api("/api/pulse", { pulse_us: value, revision });
+            lastSend = performance.now();
+            if (turn === generation) accept(data);
+          }
+        } catch (error) {
+          if (turn === generation) {
+            pending = null;
+            message(error.message);
+          }
+        } finally {
+          sending = false;
+          render();
+          if (pending !== null && !requestingOff) sendDesired();
+        }
+      }
+      function choose(value) {
+        if (!state.connected || requestingOff || !validPulse(value)) return;
+        message();
+        showGoal(value);
+        pending = value;
+        render();
+        sendDesired();
+      }
+      async function off() {
+        if (!state.connected) return;
+        ++generation;
+        pending = null;
+        requestingOff = true;
+        render();
+        try {
+          const data = await api("/api/off", {});
+          accept(data);
+          showGoal(data.current_us);
+          message();
+        } catch (error) {
+          message(error.message);
+        } finally {
+          requestingOff = false;
+          render();
+        }
+      }
+      function renderMarks() {
+        const labels = {
+          left: "Izquierda",
+          center: "Centro",
+          right: "Derecha",
+        };
+        for (const key of Object.keys(marks))
+          $(key + "-value").textContent =
+            marks[key] === null ? "—" : `${marks[key]} µs`;
+        $("result").value = Object.keys(marks)
+          .map(
+            (key) =>
+              `${labels[key]}: ${marks[key] === null ? "—" : marks[key] + " µs"}`,
+          )
+          .join("\n");
+        $("copy").disabled = Object.values(marks).some(
+          (value) => value === null,
+        );
+        try {
+          localStorage.setItem("bfcs.servo.markers", JSON.stringify(marks));
+        } catch {}
+      }
+      $("connect").onclick = async () => {
+        if (busy) return;
+        busy = true;
+        ++generation;
+        pending = null;
+        message();
+        render();
+        try {
+          const data = await api(
+            state.connected ? "/api/disconnect" : "/api/connect",
+            state.connected ? {} : { port: $("port").value },
+          );
+          accept(data);
+        } catch (error) {
+          message(error.message);
+        } finally {
+          busy = false;
+          render();
+        }
+      };
+      $("refresh").onclick = ports;
+      $("activate").onclick = () => choose(goal);
+      $("slider").oninput = () => choose(Number($("slider").value));
+      $("pulse").onchange = () => {
+        const value = Number($("pulse").value);
+        if (validPulse(value)) choose(value);
+        else {
+          message("Usa un entero entre 500 y 2500 µs.");
+          showGoal(goal);
+        }
+      };
+      $("pulse").onkeydown = (event) => {
+        if (event.key === "Enter") $("pulse").blur();
+      };
+      document
+        .querySelectorAll("[data-step]")
+        .forEach(
+          (button) =>
+            (button.onclick = () =>
+              choose(
+                Math.max(
+                  500,
+                  Math.min(2500, goal + Number(button.dataset.step)),
+                ),
+              )),
+        );
+      $("off").onclick = off;
+      document.querySelectorAll("[data-mark]").forEach(
+        (button) =>
+          (button.onclick = () => {
+            if (!button.disabled && validPulse(state.current_us)) {
+              marks[button.dataset.mark] = state.current_us;
+              renderMarks();
+              message();
+            }
+          }),
+      );
+      $("clear").onclick = () => {
+        marks = { left: null, center: null, right: null };
+        renderMarks();
+        message();
+      };
+      $("copy").onclick = async () => {
+        try {
+          await navigator.clipboard.writeText($("result").value);
+          message("Valores copiados.");
+        } catch {
+          $("result").focus();
+          $("result").select();
+          message("Valores seleccionados. Pulsa Ctrl+C para copiarlos.");
+        }
+      };
+      window.addEventListener("pagehide", () => {
+        if (state.connected)
+          fetch("/api/off", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: "{}",
+            keepalive: true,
+          }).catch(() => {});
+      });
+      async function poll() {
+        if (polling) return;
+        polling = true;
+        try {
+          accept(await api("/api/state"));
+        } catch (error) {
+          state = { ...state, connected: false };
+          render();
+          message(error.message);
+        } finally {
+          polling = false;
+        }
+      }
+      renderMarks();
+      ports();
+      poll();
+      setInterval(poll, 250);
+    </script>
+  </body>
+</html>

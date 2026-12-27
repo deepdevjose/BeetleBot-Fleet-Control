@@ -1,0 +1,133 @@
+{
+  "created": "2026-11-16T12:03:31.629772+00:00",
+  "revision": "Minimal remote: overlapping robot gallery, proportional differential joystick, admin-only release and persistent user reservations",
+  "gateway_mac": "48:e7:29:99:50:38",
+  "gateway_deployed": true,
+  "robots_deployed": false,
+  "ap": {
+    "ssid": "BeetleBot-Fleet",
+    "security": "open",
+    "address": "192.168.4.1",
+    "physical_stations_tested": 1,
+    "nine_station_capacity_tested": false
+  },
+  "images": {
+    "gateway": {
+      "path": "build/gateway/BFCS_Gateway.ino.bin",
+      "sha256": "a8b946374d50b0bd7951a84cd09470607fe4e2307479b2db9cefa24acb9a2b7e",
+      "image_bytes": 1043424,
+      "deployed": true
+    },
+    "BB-001": {
+      "path": "build/BB-001/BeetleBot_IoT_Fleet.ino.bin",
+      "sha256": "06cadd4d99abe1981782f1af5d18f1236024b1d48d1c0fc313ddf0e50274386d",
+      "image_bytes": 980848,
+      "deployed": false
+    },
+    "BB-002": {
+      "path": "build/BB-002/BeetleBot_IoT_Fleet.ino.bin",
+      "sha256": "00475378891e3b3694ae48055f564b58757eeaff9276f8026493386d527d725d",
+      "image_bytes": 980960,
+      "deployed": false
+    },
+    "BB-003": {
+      "path": "build/BB-003/BeetleBot_IoT_Fleet.ino.bin",
+      "sha256": "9499ba537735f4451ef08d50c5cba396f69766959d09b545b78a463401006a52",
+      "image_bytes": 980960,
+      "deployed": false
+    },
+    "BB-004": {
+      "path": "build/BB-004/BeetleBot_IoT_Fleet.ino.bin",
+      "sha256": "0f8ee4abd8788aeae2e1489c172d28588d8d70060d6e96ca8c4345c2d9ae2e01",
+      "image_bytes": 980960,
+      "deployed": false
+    }
+  },
+  "assets_embedded_bytes": {
+    "Index": 4506,
+    "Style": 8384,
+    "Script": 10527,
+    "I18n": 10504,
+    "Logo": 24969
+  },
+  "source_sha256": {
+    "gateway/BFCS_Gateway/AuthenticationManager.h": "9a0b40173b6abc92dde74d7a06603b52d083e9275857a727dfdf9a488daddb3f",
+    "gateway/BFCS_Gateway/BFCS_Gateway.ino": "7f41feb87503115c82a273064c77e6e26e21af312f26ee9f92e6c9f9ad550e54",
+    "gateway/BFCS_Gateway/CommandRouter.h": "9a6f03b70e1453d45b02131ae0ba2f7b450f9919ecdfa66caae4d5e9fd60cfcb",
+    "gateway/BFCS_Gateway/FleetTelemetry.h": "9d8e69c7f9f523c584366eaf5e5a231ade85785a9d93d60aef540e693fbf7a93",
+    "gateway/BFCS_Gateway/GatewayState.h": "17e8b97efd681433a9528124613f8854efc5f4a6e61c3404e09a773352672ecf",
+    "gateway/BFCS_Gateway/ReservationStore.h": "dd6a0090f903ce89ed782af960495ea184b6265fdb05763d91a10dc184c99930",
+    "gateway/BFCS_Gateway/StatusLEDController.h": "2b2e6618135b3046a9eb86627cbca03231a03908fe465fb6375de1ad6c06a655",
+    "gateway/BFCS_Gateway/WebAssets.h": "1446ff715086d7bdf698042c8a761bc8fbbf7ad15ad0a46273d39023e70eb07a",
+    "gateway/BFCS_Gateway/WebServerManager.h": "20c3363c07abe8493f467dd2bdb7e9fb3ba7de7c8e92676877a5bf3587c85f22",
+    "gateway/BFCS_Gateway/WebSocketManager.h": "d49b348fb000907d81bbca2799ec417675fc18f86ec50e1fd716af321b3dad6a",
+    "iot.png": "4aa0d6a24374be041fb1dd5684462ecedd0a51a95d0227479f40ffc1a7d1bc21",
+    "src/IRCommandFilter.h": "415a463738cbc98c42db13f70a8100169a5b3af81f174d0a979ce5caaa342db8",
+    "src/LightingController.h": "87827e16c69a033bde96c8ec81da11b35d8d348ee43f76f250bae9a849d809d6",
+    "src/MatrixController.h": "64ad46e3b2add49557ac62499aca18bebe35ee7bfbfb38772635f150b998f6e6",
+    "src/MatrixFrames.h": "9ba96b5698154d1761cc6e870077ef6539e701cbb35b1b0f84a16c9a0564ba2a",
+    "src/MatrixRotation.h": "882a40b5cd2fbf400ca6d11d2ffdbe41f93f41f0e028d93d9424ee622c8c8c82",
+    "src/MotorController.h": "c7ac5d4730d1862179818ce7f43c962b20865b806483793d0327d6a6a03e4d14",
+    "src/RadarScan.h": "a67a5326457738f7a20e9cd0f663d245bec68035a1b1c617a78a2e792ff7780b",
+    "src/RadarServoController.h": "982ca64cb55385eb001949940984df0c179018e71102cc191cff1fc73b58747b",
+    "src/RoutineController.h": "8110c7c03193bb6b101d652bf05c393c6504eb0ad704a9b2422776e28cc1c0e8",
+    "src/ShowcaseController.h": "3cae99464f878b867cca042aba8810c7a6ae46b9aaba3aea3eb1cc8016bb1905",
+    "src/ShowcaseFrames.h": "df17b2cc6f1f589a9643d3d543191c901a808e9e1d2578db5ef6afa00e025d02",
+    "src/fleet/FleetCore.h": "871b2c86eda700f87c75d103df46b16226b6397408d2fbf3b9e453f6a909fca8",
+    "src/fleet/ProvisionedConfig.h": "15bfb781a17a83f23ecb98416c472d07e692d32c0054eec57b3e31093c92c292",
+    "src/fleet/RobotFleetClient.h": "ae5a36d26c00b374fb95a3ab5e07123a514a87e20d33b2d91bfdd0f2c628778c",
+    "src/fleet/WireProtocol.h": "8df8b38099733492bf172f858d550f28fd02806073f233d401f7487882f32e97",
+    "tests/dashboard_auth_test.cjs": "62a9b46aa8515c3c6d64071a1fd0b805be450a173a4e3015e4fa42b090a5277f",
+    "tests/fakes/Adafruit_NeoPixel.h": "7a90e4d82dcc27bfc3354caa453632ae854a88066ddef4c72ba94cd5b359ecc0",
+    "tests/fakes/Arduino.h": "c9272ff4da7feb603b30723869b32e7535b551b95ec66b34947c05d246572836",
+    "tests/fakes/HT16K33_Lib_For_ESP32.h": "f3efe603734c142dc5ef666981fd39871069933b3e075a3eda94a227888214bb",
+    "tests/fakes/Preferences.h": "4f6d6d3d69113168245cb77efbe83b5cf35996634c5d19889884503558e059ed",
+    "tests/fakes/WiFi.h": "4b7109e72b5e37002ae53a1e7dab2aecf011617d7c6ae2a9af1266825525a618",
+    "tests/fakes/WiFiUdp.h": "5487c0ef23c10678b69652f05798a7dec577addc7f32bd10b6e1efcc9483d85f",
+    "tests/fakes/Wire.h": "a19dff586fcd84371459e727833ef517a243a4de7a90aba033056537d19b4ff2",
+    "tests/fakes/esp_system.h": "c0e1b1cb6e75846e151bd0c17a021f4847329b99a728adeba15a6d807c275138",
+    "tests/firmware_test.cpp": "69bd8fd4f9073525891545faac3c4a9c94388966b7e39b4893448c0069a60120",
+    "tests/fleet_core_test.cpp": "ee1095514f8ba402b8ae7cf82d4d3c06f2ccedb447be5824ad04eca63c8fc0e0",
+    "tests/i18n_test.cjs": "601ce57f4c870bbae6436cb0ba7c755acfaddf7c60a36c609a6f4c8ef648ba04",
+    "tests/joystick_test.cjs": "d45a253e08f6f81b6ae89f34608acea967b180f32946b5e67f0493067405a6fb",
+    "tests/manual_turn_test.cpp": "7f0c79e0927b4171c01d6ca5c9ff47f3e89fd5b70e4a37c13f764b4f66617a3a",
+    "tests/matrix_rotation_test.cpp": "b8fe4974ce57fee546487d6aad340b5107dc439fe4799632ac940f564883f187",
+    "tests/mock_gateway.py": "d8341a90e34c4cd57ccc89f5b134dfacafbcb047b18ae05b58faf8d60c982c7c",
+    "tests/provisioning_test.py": "4b693dbc89db1c51387f45cfd460ce43bb68414a5a9735713fa888e69b1d27b5",
+    "tests/radar_servo_test.cpp": "968ce0751dcdfe45e3964f8109f148e9d09db799b3ddf4f27142cccd4b9c6388",
+    "tests/robot_network_test.cpp": "9ca4e4f437df4d8235064444e94f80ddb7cc187e07eeac9ebb6a61c5d4ba4829",
+    "tests/run_fleet_tests.sh": "8c21ce852fbeb1fb8e6cdfd0885573fe4d528db8eb696ade968a95d525ff57f4",
+    "tests/run_tests.sh": "51011eb7223a74e09df0a048a39b9000bf1680004b7f8e5c85bc81d3114073af",
+    "tests/showcase_frames_test.cpp": "4e18aaa39426106a3a8a75180b03371ec1efb74c217cfc6dc2ad88cef83b3e42",
+    "tests/wire_protocol_test.cpp": "a098a7e726a502b6ed19d78f37ff12e20dd45db070e4cb310768e0e349c2512e",
+    "tools/build_assets.py": "0f37aee231978a29710e95a76393c7bfbf855c2703ed899a10a09bc517726351",
+    "tools/build_firmware.sh": "5c984f7182215b1aad7d26ff3431ff8221dca0a8a15b8091718d97a47dfd352f",
+    "tools/check_gateway_login.py": "5d059a6c2b7f4d4bbe17236d35bdeb33d886a4b7c032fb4cfb52499f1563a8a5",
+    "tools/provision.py": "01bdd054a3ca11282959328991711230f67d6978eebd8b5cc6fb14bbfe4c2673",
+    "web/app.js": "d656a7a704fa1919ffa7e6101443b37ac00cfc21f3066b6389c62e0c8a81a032",
+    "web/i18n.js": "922dd6cbc627f9b39fde5dac67979d2728d432487600790dd66da3af3bd091cf",
+    "web/index.html": "d66c58656c6681593e843c19121bfaadf948d9ea0a846ee2ef4329b79cba5b0d",
+    "web/style.css": "a2dcbffdf62d74dbb8929b87ce8f1b6dab7ce1c46386c85d75a4686ce31bc8ea"
+  },
+  "validation": {
+    "host": "PASS core, signed DRIVE, four robot adapters, IR, auth, i18n and joystick mapping",
+    "synthetic_browser": "PASS gallery swipe, proportional speed, differential curve, pointer cancellation, lock/unlock, reservation across logout, operator denied claim, admin release and preserved panels",
+    "real_gateway": "PASS hash verified upload, boot OPEN, association without password, identical assets, HTTP/WS access policies, 12 language/theme/viewport combinations with no errors",
+    "motor_commands_sent_to_physical_robots": 0,
+    "physical_joystick_driving": "PENDING robot uploads and wheel acceptance",
+    "reservation_nvs_power_cycle_with_owned_robot": "PENDING; restore validation covered by portable tests"
+  },
+  "evidence": [
+    "remote-upload.log",
+    "remote-boot.log",
+    "remote-network-live.json",
+    "remote-browser-live.log",
+    "remote-access-live.json",
+    "remote-browser-synthetic.log",
+    "remote-visual-synthetic.log",
+    "remote-tests.log",
+    "remote-ir-tests.log",
+    "remote-all-build.log",
+    "remote-gateway-build.log"
+  ]
+}

@@ -1,0 +1,27 @@
+esptool v5.3.1
+Serial port /dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0:
+Connecting....
+Traceback (most recent call last):
+  File "esptool.py", line 37, in <module>
+  File "esptool/__init__.py", line 1363, in _main
+  File "esptool/__init__.py", line 1257, in main
+  File "esptool/cli_util.py", line 346, in __call__
+  File "rich_click/rich_command.py", line 402, in __call__
+  File "click/core.py", line 1569, in __call__
+  File "rich_click/rich_command.py", line 216, in main
+  File "click/core.py", line 1970, in invoke
+  File "click/core.py", line 1353, in invoke
+  File "click/core.py", line 907, in invoke
+  File "click/decorators.py", line 34, in new_func
+  File "esptool/__init__.py", line 1032, in read_flash_cli
+  File "esptool/__init__.py", line 542, in prepare_esp_object
+  File "esptool/__init__.py", line 1342, in get_default_connected_device
+  File "esptool/cmds.py", line 138, in detect_chip
+  File "esptool/loader.py", line 897, in connect
+  File "esptool/loader.py", line 788, in _connect_attempt
+  File "esptool/loader.py", line 688, in flush_input
+  File "serial/serialutil.py", line 588, in flushInput
+  File "serial/serialposix.py", line 683, in reset_input_buffer
+  File "serial/serialposix.py", line 677, in _reset_input_buffer
+termios.error: (5, 'Input/output error')
+[PYI-68527:ERROR] Failed to execute script 'esptool' due to unhandled exception!

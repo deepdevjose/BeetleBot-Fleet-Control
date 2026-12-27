@@ -1,0 +1,18 @@
+{
+  "served_assets_sha256": {
+    "web/index.html": "8172fd388653ed64c23f8102b489e894df25edb2f316a4d27109528c747549f8",
+    "web/app.js": "024f6c2ff12c4113bfbf3cdcd3ba631b6d65f7151af5398c0e00dabdaa69c8bb",
+    "web/style.css": "a0cfaa15f1efca1ba7cf5f283cc80a50f09aade8bf4e664b846d6fa9f11af437",
+    "web/i18n.js": "71a35b0c540cf6c1b461c6c03f7f0e4a74984a8ea067c66888c9249c38792d24",
+    "web/midi.js": "98b3cac489999f363fc13fe6c1af41fd83612dc8a5d4c79ec168063064dd638e",
+    "web/assets/music/thriller.mid": "23dea848baac885122b49896e5caa9846fa81dc11f00dd9a8dd9b8e0f1cc660a"
+  },
+  "pass": true,
+  "confirmedModeLease": {
+    "allowLease": true,
+    "mode": "LIGHT",
+    "watchdog": 0
+  },
+  "toggleOff": true,
+  "previous_wifi_restored": "XJTLU"
+}

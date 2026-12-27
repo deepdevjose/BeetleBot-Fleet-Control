@@ -1,0 +1,137 @@
+{
+  "created": "2026-11-16T11:14:00.862549+00:00",
+  "revision": "Open AP with English/Spanish/Simplified Chinese, light/dark and original XJTLU logo",
+  "gateway_deployed": true,
+  "robots_deployed": false,
+  "hardware_validation": "Gateway upload, boot, open Wi-Fi association, HTTP assets, login, role/block policies and WebSocket verified. Four robot deployment, physical motors and nine-station capacity remain pending.",
+  "previous_multilingual_upload": "Completed and hash verified before disconnection; still used password-protected AP",
+  "historical_live_evidence": "manifest-public-access-deployed.json and earlier access-live.json; does not validate open AP revision",
+  "ap": {
+    "ssid": "BeetleBot-Fleet",
+    "security": "open",
+    "password_required": false,
+    "address": "192.168.4.1",
+    "max_stations_configured": 10,
+    "capacity_physically_verified": false
+  },
+  "images": {
+    "gateway": {
+      "path": "build/gateway/BFCS_Gateway.ino.bin",
+      "sha256": "fcac738c35b3c4d231a4250581b022e79ef29dcdf26165502637faa82763262e",
+      "image_bytes": 1033584,
+      "deployed": true
+    },
+    "BB-001": {
+      "path": "build/BB-001/BeetleBot_IoT_Fleet.ino.bin",
+      "sha256": "82316d9ec0e32805b6efe70905eaf6760c0d876670cf04ce32ad72303375d638",
+      "image_bytes": 979376,
+      "deployed": false
+    },
+    "BB-002": {
+      "path": "build/BB-002/BeetleBot_IoT_Fleet.ino.bin",
+      "sha256": "c3780cdf45787d7aaba94a0596d7ae93e74c811c5970cd71e10a7b1dfb49c051",
+      "image_bytes": 979440,
+      "deployed": false
+    },
+    "BB-003": {
+      "path": "build/BB-003/BeetleBot_IoT_Fleet.ino.bin",
+      "sha256": "4bd59ae0c337d183c8f92e9cca630f472f31e9c28547b574cede63f5ee9c9866",
+      "image_bytes": 979440,
+      "deployed": false
+    },
+    "BB-004": {
+      "path": "build/BB-004/BeetleBot_IoT_Fleet.ino.bin",
+      "sha256": "42ab9297930a5acc128bba0b63e53374d90edc897ddcf7fb554dfc338cd16d15",
+      "image_bytes": 979440,
+      "deployed": false
+    }
+  },
+  "assets_embedded_bytes": {
+    "Index": 3689,
+    "Style": 5631,
+    "Script": 8135,
+    "I18n": 9250,
+    "Logo": 24969
+  },
+  "source_sha256": {
+    "gateway/BFCS_Gateway/AuthenticationManager.h": "9a0b40173b6abc92dde74d7a06603b52d083e9275857a727dfdf9a488daddb3f",
+    "gateway/BFCS_Gateway/BFCS_Gateway.ino": "85404fe592bc1ef2849a23bd4703db4f12287e390012472a89b1c7c580133c12",
+    "gateway/BFCS_Gateway/CommandRouter.h": "cff026511c0b2a436078dac8f6eb1d4fd3c30449170007f545b5992bf982be97",
+    "gateway/BFCS_Gateway/FleetTelemetry.h": "995795a9aeae7d39b2245be79f0b1246520286511cadfdd881d75d942e586906",
+    "gateway/BFCS_Gateway/GatewayState.h": "17e8b97efd681433a9528124613f8854efc5f4a6e61c3404e09a773352672ecf",
+    "gateway/BFCS_Gateway/StatusLEDController.h": "2b2e6618135b3046a9eb86627cbca03231a03908fe465fb6375de1ad6c06a655",
+    "gateway/BFCS_Gateway/WebAssets.h": "d2279fe7637a084caee735a05c70273d2f5ed8f4f2843f0b8edd71e9bd8bd638",
+    "gateway/BFCS_Gateway/WebServerManager.h": "20c3363c07abe8493f467dd2bdb7e9fb3ba7de7c8e92676877a5bf3587c85f22",
+    "gateway/BFCS_Gateway/WebSocketManager.h": "e04e07d25a4a253880b4909d8108d5d5e95a100316361fc6aaa9c53e7437c864",
+    "iot.png": "4aa0d6a24374be041fb1dd5684462ecedd0a51a95d0227479f40ffc1a7d1bc21",
+    "src/IRCommandFilter.h": "415a463738cbc98c42db13f70a8100169a5b3af81f174d0a979ce5caaa342db8",
+    "src/LightingController.h": "87827e16c69a033bde96c8ec81da11b35d8d348ee43f76f250bae9a849d809d6",
+    "src/MatrixController.h": "64ad46e3b2add49557ac62499aca18bebe35ee7bfbfb38772635f150b998f6e6",
+    "src/MatrixFrames.h": "9ba96b5698154d1761cc6e870077ef6539e701cbb35b1b0f84a16c9a0564ba2a",
+    "src/MatrixRotation.h": "882a40b5cd2fbf400ca6d11d2ffdbe41f93f41f0e028d93d9424ee622c8c8c82",
+    "src/MotorController.h": "5bde5538f76e9fdb6e0d46c137a74adaf23c44782f12018663525745a34f4cd3",
+    "src/RadarScan.h": "a67a5326457738f7a20e9cd0f663d245bec68035a1b1c617a78a2e792ff7780b",
+    "src/RadarServoController.h": "982ca64cb55385eb001949940984df0c179018e71102cc191cff1fc73b58747b",
+    "src/RoutineController.h": "8110c7c03193bb6b101d652bf05c393c6504eb0ad704a9b2422776e28cc1c0e8",
+    "src/ShowcaseController.h": "3cae99464f878b867cca042aba8810c7a6ae46b9aaba3aea3eb1cc8016bb1905",
+    "src/ShowcaseFrames.h": "df17b2cc6f1f589a9643d3d543191c901a808e9e1d2578db5ef6afa00e025d02",
+    "src/fleet/FleetCore.h": "9ec73040e199f01b538d060cb036f67398be0ded78ecc58c6553cab0eb7df0e9",
+    "src/fleet/ProvisionedConfig.h": "15bfb781a17a83f23ecb98416c472d07e692d32c0054eec57b3e31093c92c292",
+    "src/fleet/RobotFleetClient.h": "49a8a98dd92f675fd91a96fa0bc64068033f9e02329b1c92e260fe41f36fce5a",
+    "src/fleet/WireProtocol.h": "cfc43a4ceae8c9e1287908866baf8f0d10b20300fe4fb030599e4f73303b3548",
+    "tests/dashboard_auth_test.cjs": "fd59fc96cf05f9ba797bc07465138a1ca939df8460b301b192c8e5d8a6c5d75d",
+    "tests/fakes/Adafruit_NeoPixel.h": "7a90e4d82dcc27bfc3354caa453632ae854a88066ddef4c72ba94cd5b359ecc0",
+    "tests/fakes/Arduino.h": "c9272ff4da7feb603b30723869b32e7535b551b95ec66b34947c05d246572836",
+    "tests/fakes/HT16K33_Lib_For_ESP32.h": "f3efe603734c142dc5ef666981fd39871069933b3e075a3eda94a227888214bb",
+    "tests/fakes/Preferences.h": "4f6d6d3d69113168245cb77efbe83b5cf35996634c5d19889884503558e059ed",
+    "tests/fakes/WiFi.h": "4b7109e72b5e37002ae53a1e7dab2aecf011617d7c6ae2a9af1266825525a618",
+    "tests/fakes/WiFiUdp.h": "5487c0ef23c10678b69652f05798a7dec577addc7f32bd10b6e1efcc9483d85f",
+    "tests/fakes/Wire.h": "a19dff586fcd84371459e727833ef517a243a4de7a90aba033056537d19b4ff2",
+    "tests/fakes/esp_system.h": "c0e1b1cb6e75846e151bd0c17a021f4847329b99a728adeba15a6d807c275138",
+    "tests/firmware_test.cpp": "69bd8fd4f9073525891545faac3c4a9c94388966b7e39b4893448c0069a60120",
+    "tests/fleet_core_test.cpp": "f9820d48c881490cdd4f9f1dbb3ce91881cf4d247a2b65681ad2cf0d0fe0a466",
+    "tests/i18n_test.cjs": "601ce57f4c870bbae6436cb0ba7c755acfaddf7c60a36c609a6f4c8ef648ba04",
+    "tests/manual_turn_test.cpp": "7f0c79e0927b4171c01d6ca5c9ff47f3e89fd5b70e4a37c13f764b4f66617a3a",
+    "tests/matrix_rotation_test.cpp": "b8fe4974ce57fee546487d6aad340b5107dc439fe4799632ac940f564883f187",
+    "tests/mock_gateway.py": "21ba4b71d56c904de23d869fb60276ed0a1571688c2bcd50f081a9c03950cc95",
+    "tests/provisioning_test.py": "4b693dbc89db1c51387f45cfd460ce43bb68414a5a9735713fa888e69b1d27b5",
+    "tests/radar_servo_test.cpp": "968ce0751dcdfe45e3964f8109f148e9d09db799b3ddf4f27142cccd4b9c6388",
+    "tests/robot_network_test.cpp": "aa866120954b1ba517b4c7edee9a7b98af7f870c27d223caa1aa00d1da401b17",
+    "tests/run_fleet_tests.sh": "55dd1e3324b6bb24a2d338d07479458d0be04d766eb76b3cc7225663609d6de6",
+    "tests/run_tests.sh": "51011eb7223a74e09df0a048a39b9000bf1680004b7f8e5c85bc81d3114073af",
+    "tests/showcase_frames_test.cpp": "4e18aaa39426106a3a8a75180b03371ec1efb74c217cfc6dc2ad88cef83b3e42",
+    "tests/wire_protocol_test.cpp": "5030a179099bc229154d30ba82adc1b05ca635b2ce3b156d0bfc161ea2e0fc00",
+    "tools/build_assets.py": "0f37aee231978a29710e95a76393c7bfbf855c2703ed899a10a09bc517726351",
+    "tools/build_firmware.sh": "5c984f7182215b1aad7d26ff3431ff8221dca0a8a15b8091718d97a47dfd352f",
+    "tools/check_gateway_login.py": "5d059a6c2b7f4d4bbe17236d35bdeb33d886a4b7c032fb4cfb52499f1563a8a5",
+    "tools/provision.py": "01bdd054a3ca11282959328991711230f67d6978eebd8b5cc6fb14bbfe4c2673",
+    "web/app.js": "62dc133c0843d7b13354c9a1e20bc92c3288357687272305d6b6d04bd1ff22c6",
+    "web/i18n.js": "4e028f0434a661520cfe2cf2935c8d56b67c17d2d8b72763fe8cd22a64a7d52b",
+    "web/index.html": "4bca3cc201b69696cb6f906edfd333de5e6070ce81133bd5d535ec76b2b29888",
+    "web/style.css": "24260a5bbdbca305881ce66790e028f861a53e170becffb1ccca622ec2c826cf"
+  },
+  "validation": {
+    "host_fleet_tests": "PASS",
+    "browser": "PASS synthetic fixture only: 12 language/theme/viewport combinations and session/STOP regression",
+    "asset_roundtrip": "PASS all embedded assets identical to canonical sources",
+    "open_ap_association": "PASS real laptop association without password; previous network restored",
+    "robot_motor_acceptance": "NOT TESTED"
+  },
+  "deployment": {
+    "timestamp": "2026-11-16T11:22:58.213857+00:00",
+    "mac": "48:e7:29:99:50:38",
+    "port": "/dev/ttyUSB0",
+    "upload_hash_verified": true,
+    "boot_ready": true,
+    "open_ap_association": true,
+    "http_assets_identical": true,
+    "http_websocket_access_suite": "PASS",
+    "motor_commands_sent": 0,
+    "evidence": [
+      "open-ap-upload.log",
+      "open-ap-boot.log",
+      "open-ap-network-live.json",
+      "open-ap-access-live.json"
+    ]
+  }
+}

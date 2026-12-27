@@ -1,0 +1,20 @@
+### Ran Playwright code
+```js
+await (async (page) => {
+  await page.getByRole('button',{name:'Drive BB-001',exact:true}).click();
+  await page.getByRole('button',{name:'Customize',exact:true}).click();
+  await page.locator('#midi-file').setInputFiles('/home/deepdevjose/Downloads/Michael Jackson - Thriller.mid');
+  await page.waitForFunction(()=>document.querySelector('#midi-track').options.length===13);
+  await page.locator('#midi-track').selectOption('5');
+  await page.getByRole('button',{name:'Upload and play',exact:true}).click();
+  await page.waitForFunction(()=>document.querySelector('#midi-status').textContent.startsWith('Playing on the robot'),{},{timeout:20000});
+  await page.screenshot({path:'output/playwright/idle-midi-mobile.png',fullPage:true});
+  console.log(await page.locator('#midi-info').innerText());
+  await page.waitForFunction(()=>document.body.getAttribute('data-view')==='gallery',{},{timeout:12000});
+  console.log('Synthetic upload passed; idle returned to gallery:',await page.locator('#notice').innerText());
+  if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Horizontal overflow');
+})(page);
+```
+### Page
+- Page URL: http://127.0.0.1:8765/
+- Page Title: BFCS · Fleet Control

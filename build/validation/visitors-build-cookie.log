@@ -1,0 +1,10 @@
+index.html: 6328 embedded bytes
+style.css: 10771 embedded bytes
+app.js: 12756 embedded bytes
+i18n.js: 13241 embedded bytes
+assets/xjtlu-navy.webp: 23080 embedded bytes
+assets/xjtlu-white.webp: 29962 embedded bytes
+assets/beetlebot.webp: 74786 embedded bytes
+assets/control-qr.svg: 2312 embedded bytes
+Sketch uses 1166052 bytes (88%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 76280 bytes (23%) of dynamic memory, leaving 251400 bytes for local variables. Maximum is 327680 bytes.

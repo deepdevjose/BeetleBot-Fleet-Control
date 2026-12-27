@@ -1,0 +1,405 @@
+{
+  "motor_test_requested": true,
+  "wheels_raised_confirmed_by_user": true,
+  "samples": [
+    {
+      "stage": "SERVO_0",
+      "elapsed_ms": 381,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 6,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3118,
+        "light_right": 3277,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 2
+    },
+    {
+      "stage": "SERVO_5",
+      "elapsed_ms": 897,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 5,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3091,
+        "light_right": 3274,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 3
+    },
+    {
+      "stage": "SERVO_5",
+      "elapsed_ms": 1405,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 6,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3087,
+        "light_right": 3271,
+        "servo_deg": 5
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 3
+    },
+    {
+      "stage": "SERVO_-5",
+      "elapsed_ms": 1906,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3088,
+        "light_right": 3269,
+        "servo_deg": -2
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 4
+    },
+    {
+      "stage": "SERVO_0",
+      "elapsed_ms": 2414,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3088,
+        "light_right": 3274,
+        "servo_deg": -5
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 4
+    },
+    {
+      "stage": "SERVO_0",
+      "elapsed_ms": 2915,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 9,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3088,
+        "light_right": 3279,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 5
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 3425,
+      "mode": "LIGHT",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 6,
+        "line_left": true,
+        "line_right": false,
+        "light_left": 3085,
+        "light_right": 3264,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 7
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 3926,
+      "mode": "LIGHT",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 8,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3098,
+        "light_right": 3175,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 12
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 4421,
+      "mode": "LIGHT",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 30,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2959,
+        "light_right": 3279,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 17
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 4921,
+      "mode": "LIGHT",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 130,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3035,
+        "light_right": 3283,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 22
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 5424,
+      "mode": "LIGHT",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 8,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3024,
+        "light_right": 3227,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 27
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 5925,
+      "mode": "LIGHT",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": 126,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2989,
+        "light_right": 3212,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 32
+    },
+    {
+      "stage": "LIGHT",
+      "elapsed_ms": 6385,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2989,
+        "light_right": 3235,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 36
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 6885,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2987,
+        "light_right": 3228,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 38
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 7425,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2977,
+        "light_right": 3228,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 43
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 7892,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2996,
+        "light_right": 3235,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 48
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 8383,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3024,
+        "light_right": 3247,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 53
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 8943,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3024,
+        "light_right": 3174,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 58
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 9404,
+      "mode": "LINE",
+      "movement": "AUTO",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 2995,
+        "light_right": 3239,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 63
+    },
+    {
+      "stage": "LINE",
+      "elapsed_ms": 9893,
+      "mode": "MANUAL",
+      "movement": "STOP",
+      "sensors": {
+        "ready": true,
+        "distance_cm": null,
+        "line_left": true,
+        "line_right": true,
+        "light_left": 3106,
+        "light_right": 3344,
+        "servo_deg": 0
+      },
+      "watchdog_stops": 0,
+      "ack_sequence": 68
+    }
+  ],
+  "results": [
+    {
+      "stage": "CONNECT",
+      "action": "CLAIM",
+      "result": "OK"
+    },
+    {
+      "stage": "SERVO_0",
+      "action": "EFFECT",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "SERVO_5",
+      "action": "EFFECT",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "SERVO_-5",
+      "action": "EFFECT",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "SERVO_0",
+      "action": "EFFECT",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "LIGHT",
+      "action": "MODE",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "LIGHT",
+      "action": "STOP",
+      "result": "STOP_REQUESTED"
+    },
+    {
+      "stage": "LINE",
+      "action": "MODE",
+      "result": "ROUTED"
+    },
+    {
+      "stage": "LINE",
+      "action": "STOP",
+      "result": "STOP_REQUESTED"
+    },
+    {
+      "stage": "LINE",
+      "action": "STOP",
+      "result": "STOP_REQUESTED"
+    },
+    {
+      "stage": "LINE",
+      "action": "RELEASE",
+      "result": "STOP_REQUESTED"
+    }
+  ],
+  "commands_completed": true,
+  "previous_network_restored": true
+}

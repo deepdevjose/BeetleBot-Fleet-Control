@@ -1,0 +1,7 @@
+index.html: 4506 embedded bytes
+style.css: 8384 embedded bytes
+app.js: 10527 embedded bytes
+i18n.js: 10504 embedded bytes
+iot.png: 24969 embedded bytes
+Sketch uses 1043280 bytes (79%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 71360 bytes (21%) of dynamic memory, leaving 256320 bytes for local variables. Maximum is 327680 bytes.

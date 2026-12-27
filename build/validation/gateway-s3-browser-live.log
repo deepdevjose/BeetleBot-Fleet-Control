@@ -1,0 +1,9 @@
+### Ran Playwright code
+```js
+await page.goto('http://192.168.4.1/');
+```
+### Page
+- Page URL: http://192.168.4.1/
+- Page Title: BFCS · Fleet Control
+### Snapshot
+- [Snapshot](.playwright-cli/page-2026-11-17T14-13-57-944Z.yml)

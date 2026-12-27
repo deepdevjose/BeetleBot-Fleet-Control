@@ -1,0 +1,20 @@
+{
+  "id": "BB-004",
+  "hardware": "KS5002-v1",
+  "mac": "c0:cd:d6:cb:fb:68",
+  "servo_enabled": false,
+  "calibration": "pending physical measurement",
+  "robot_flash_backup_bytes": 4194304,
+  "sha256": {
+    "BeetleBot_IoT_Fleet.ino.bin": "497adeeea06bcffe35ddf872eca3cdb884bbeb32788121a5b1826488babfc182",
+    "BeetleBot_IoT_Fleet.ino.bootloader.bin": "47bbbfca119fe87190f63a67af9d85adff6433bcf3812ec92a9b9c9416a53ad1",
+    "BeetleBot_IoT_Fleet.ino.partitions.bin": "148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1",
+    "robot-before.bin": "f3272f4231f7eb0799ee8521a07b0bc60c746171fa052e5636069e0b9ab75802"
+  },
+  "upload_verified": true,
+  "boot_verified": true,
+  "ir_tests_passed": true,
+  "fleet_tests_passed": true,
+  "network_registration_verified": true,
+  "physical_movement_tested": false
+}

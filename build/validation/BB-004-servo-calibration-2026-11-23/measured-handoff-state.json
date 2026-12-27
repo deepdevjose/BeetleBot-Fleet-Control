@@ -1,0 +1,13 @@
+{
+  "instance": "7b0432ed05b4444a",
+  "revision": 5,
+  "connected": true,
+  "port": "/dev/ttyUSB0",
+  "current_us": 1430,
+  "target_us": 1430,
+  "output_enabled": true,
+  "error": "",
+  "pulse_available": true,
+  "stable": false,
+  "age_ms": 0
+}

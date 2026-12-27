@@ -1,0 +1,7 @@
+Servo: measured bounds, boot centering, settling, bounded scan, NVS migration and rollover passed ID=1
+Servo: measured bounds, boot centering, settling, bounded scan, NVS migration and rollover passed ID=2
+Manual turns: ramp, balanced effort, stop, direction changes, PWM failure and rollover passed
+Firmware scenarios passed for ROBOT_ID=1
+Firmware scenarios passed for ROBOT_ID=2
+Firmware scenarios passed for ROBOT_ID=3
+Firmware scenarios passed for ROBOT_ID=4

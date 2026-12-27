@@ -1,0 +1,15 @@
+{
+  "source": "real ESP32 HTTP/WS",
+  "motor_commands_sent": 0,
+  "checks": {
+    "discovery": {
+      "status": 401,
+      "body": {
+        "result": "AUTH_REQUIRED"
+      },
+      "elapsed_ms": 746
+    }
+  },
+  "error": "TimeoutError: timed out",
+  "previous_network_restored": true
+}

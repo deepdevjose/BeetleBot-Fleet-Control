@@ -1,0 +1,22 @@
+{
+  "source": "physical BB-001 and S3 gateway",
+  "motor_commands_sent": 0,
+  "assets_verified": true,
+  "midi": {
+    "file": "Michael Jackson - Thriller.mid",
+    "track": 1,
+    "channel": 12,
+    "uploaded_events": 43,
+    "play_acknowledged": true
+  },
+  "idle_release": {
+    "elapsed_observed_s": 63.01,
+    "background_pongs": 625,
+    "session_invalidated": true,
+    "stop_acknowledged": true,
+    "expired_session_rejected": true
+  },
+  "second_device_claim_without_reload": true,
+  "pass": true,
+  "previous_network_restored": true
+}

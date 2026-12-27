@@ -1,0 +1,67 @@
+### Page
+- Page URL: http://127.0.0.1:8790/
+- Page Title: Calibración de movimiento · BeetleBot
+### Snapshot
+```yaml
+- main [ref=e2]:
+  - text: BEETLEBOT · CALIBRACIÓN POR USB
+  - heading "Giros y recorridos, medidos por ti." [level=1] [ref=e3]
+  - paragraph [ref=e4]: Un robot cada vez. Pruebas cortas con duración limitada, identificación de la placa y exportación de las medidas para la Demo.
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - combobox "Puerto USB del robot" [ref=e7]:
+        - option "ttyUSB0 · USB Serial"
+        - option "ttyUSB1 · CP2102 USB to UART Bridge Controller" [selected]
+      - button "Actualizar puertos" [ref=e8] [cursor=pointer]
+      - button "Conectar robot" [ref=e9] [cursor=pointer]
+    - paragraph [ref=e10]: Conectar consulta el estado; no pone las ruedas en marcha.
+  - generic [ref=e11]:
+    - generic [ref=e12]:
+      - heading "1. Prepara un ensayo" [level=2] [ref=e13]
+      - paragraph [ref=e14]: Coloca el robot en el suelo de la presentación, con espacio libre. Marca su posición y orientación inicial.
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - text: Qué quieres medir
+          - combobox "Qué quieres medir" [ref=e17]:
+            - option "Izquierda · 45° en su eje" [selected]
+            - option "Izquierda · 90° en su eje"
+            - option "Derecha · 45° en su eje"
+            - option "Derecha · 90° en su eje"
+            - option "Reversa"
+            - option "Avance"
+        - generic [ref=e18]:
+          - text: Duración del ensayo (ms)
+          - spinbutton "Duración del ensayo (ms)" [ref=e19]: "300"
+      - paragraph [ref=e20]: "Potencia de giro: 90/255, igual que la Demo. Las ruedas giran en sentidos opuestos."
+      - generic [ref=e21]:
+        - button "Ejecutar ensayo" [disabled] [ref=e22]
+        - button "■ STOP" [disabled] [ref=e23]
+      - paragraph [ref=e24]: El ensayo termina por tiempo en el propio robot. Cerrar u ocultar la página, perder USB o dejar de recibir latidos solicita STOP. OK del mando IR también cancela.
+    - generic [ref=e25]:
+      - heading "2. Observa y confirma" [level=2] [ref=e26]
+      - generic [ref=e27]:
+        - generic [ref=e28]: Sin ensayo
+        - generic [ref=e29]: — ms reales
+      - progressbar [ref=e30]
+      - paragraph [ref=e31]: Ajusta la duración hasta alcanzar el resultado deseado.
+      - generic [ref=e32]:
+        - checkbox "He comprobado visualmente que alcanzó el ángulo elegido." [disabled] [ref=e33]
+        - generic [ref=e34]: He comprobado visualmente que alcanzó el ángulo elegido.
+      - button "Guardar medida" [disabled] [ref=e35]
+      - paragraph [ref=e36]: Solo se guarda un ensayo que terminó normalmente (DONE). Una parada o corte de watchdog no se convierte en calibración. 45° y 90° se miden por separado.
+  - alert [ref=e37]
+  - generic [ref=e38]:
+    - generic [ref=e39]:
+      - generic [ref=e40]:
+        - heading "3. Comparte las medidas" [level=2] [ref=e41]
+        - paragraph [ref=e42]: Se guardan en este navegador por MAC de la placa, no por el nombre del puerto USB.
+      - generic [ref=e43]: 0 robots
+    - paragraph [ref=e44]: Todavía no hay medidas confirmadas. Las casillas sin medir se exportan como null; no se calcula un ángulo a partir de otro.
+    - generic [ref=e45]:
+      - button "Descargar JSON para la Demo" [disabled] [ref=e46]
+      - button "Copiar valores" [disabled] [ref=e47]
+    - generic [ref=e48]:
+      - text: Valores para compartir
+      - textbox "Valores para compartir" [ref=e49]
+  - generic [ref=e50]: Control local · Puerto 8790 · Los ángulos y distancias los observas tú; el robot informa el tiempo del ensayo.
+```
